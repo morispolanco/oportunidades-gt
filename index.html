@@ -89,6 +89,12 @@
   .pasos{margin:0 0 14px;padding-left:20px;color:var(--text);font-size:13px;line-height:1.7}
   footer{border-top:1px solid var(--border);color:var(--dim);font-size:11.5px;padding:16px 0 30px}
   footer a{color:var(--muted)}
+  .legal{background:rgba(148,163,184,.06);border:1px solid var(--border);border-left:3px solid var(--muted);
+    border-radius:12px;padding:16px 18px;margin:0 0 34px}
+  .legal h3{margin:0 0 8px;font-size:13px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted)}
+  .legal ul{margin:0;padding-left:18px;color:var(--text);font-size:12.5px;line-height:1.65}
+  .legal li{margin:0 0 7px}
+  .legal b{color:#e2e8f0}
 </style>
 </head>
 <body>
@@ -147,6 +153,24 @@
       <li>Recibe el plan de negocios detallado o la página web del negocio.</li>
     </ol>
     <a class="btn wa" data-wa href="https://wa.me/50237648910" target="_blank" rel="noopener">Solicitar por WhatsApp</a>
+  </section>
+
+  <section class="legal" aria-labelledby="legalTitulo">
+    <h3 id="legalTitulo">Aviso importante sobre estas ideas</h3>
+    <ul>
+      <li><b>Cómo se generan.</b> Las oportunidades de este repositorio las generó un sistema de
+        inteligencia artificial a partir de datos reales del mercado en <span class="pais">Guatemala</span>.
+        Son ideas plausibles y verosímiles, no estudios de mercado, ni asesoría financiera, ni una
+        recomendación de inversión.</li>
+      <li><b>Las cifras son estimaciones.</b> Inversión, ganancia del año 1 y retorno son proyecciones
+        ilustrativas para micro y pequeña empresa; cambian según la zona, los precios y la ejecución.
+        Compruébalas antes de invertir.</li>
+      <li><b>Qué hacemos.</b> A partir de cualquiera de estas ideas podemos desarrollar un plan de
+        negocios detallado, trabajando junto al cliente.</li>
+      <li><b>Qué no hacemos.</b> Nuestro campo es la inteligencia artificial, no los negocios. No
+        respondemos por el éxito de la idea ni por los resultados de ponerla en marcha: la decisión,
+        la inversión y la operación del negocio son de quien emprende.</li>
+    </ul>
   </section>
 </main>
 
@@ -236,8 +260,9 @@ async function cargar() {
     $("#titulo").textContent = `Oportunidades de negocio en ${pais}`;
     $("#sub").textContent = `Repositorio abierto · cifras en ${estado.monedaNombre} · ${estado.areas.length} áreas de negocio`;
     $("#hero").textContent = `Las ${datos.total} ideas de negocio de la serie, con inversión inicial, ganancia estimada del año 1 y el problema de mercado que resuelven.`;
-    $("#pie").textContent = `Cifras en ${estado.monedaNombre}, proyecciones ilustrativas para micro y pequeña empresa en ${pais}.`;
+    $("#pie").textContent = `Cifras en ${estado.monedaNombre}, proyecciones ilustrativas para micro y pequeña empresa en ${pais}. Las ideas se generaron con inteligencia artificial: no respondemos por el resultado de ponerlas en marcha.`;
     $("#tel").textContent = estado.tel;
+    for (const s of document.querySelectorAll(".pais")) s.textContent = pais;
     for (const a of document.querySelectorAll("a[data-wa]")) a.href = `https://wa.me/${estado.admin}`;
     $("#waAdmin").textContent = `Escribir al administrador · ${estado.tel}`;
   } catch (e) {
