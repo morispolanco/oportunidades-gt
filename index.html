@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Oportunidades de negocio en Guatemala · repositorio</title>
+<meta name="description" content="Repositorio de oportunidades de negocio en Guatemala: 150 ideas con inversión inicial, ganancia estimada y el problema que resuelven. Episodios diarios por WhatsApp." />
+<meta property="og:title" content="Oportunidades de negocio en Guatemala" />
+<meta property="og:description" content="150 oportunidades con cifras, explicadas en episodios diarios por el canal de WhatsApp." />
+<meta property="og:type" content="website" />
+<style>
+  :root{
+    --bg:#070b14; --panel:#0d1524; --panel2:#111c2e; --border:#1e293b;
+    --emerald:#10b981; --emerald2:#34d399; --text:#e2e8f0; --muted:#94a3b8; --dim:#64748b;
+    --wa:#25d366; --wa-oscuro:#0f7a3d;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);min-height:100vh;
+       font-family:"Segoe UI",system-ui,-apple-system,sans-serif;font-size:14px;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  button,input,select{font-family:inherit}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+  header{border-bottom:1px solid var(--border);background:rgba(10,16,28,.92);position:sticky;top:0;z-index:20;backdrop-filter:blur(8px)}
+  .hrow{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:10px}
+  .logo{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;font-weight:800;
+        background:linear-gradient(150deg,#0ea472,#14b8a6);color:#04120c;letter-spacing:.5px}
+  .brand h1{font-size:15px;margin:0;font-weight:700}
+  .brand p{margin:1px 0 0;font-size:11.5px;color:var(--muted)}
+  .btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--border);background:var(--panel2);
+       color:var(--text);padding:9px 13px;border-radius:9px;font-size:12.5px;font-weight:650;text-decoration:none}
+  .btn:hover{border-color:#334155;background:#16233a}
+  .btn.wa{background:linear-gradient(180deg,#25d366,#12a34d);border-color:var(--wa-oscuro);color:#04220f}
+  .btn.wa:hover{filter:brightness(1.06)}
+  .btn.suave{background:transparent}
+  .btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+    outline:2px solid var(--emerald2);outline-offset:2px}
+
+  /* Hero */
+  .hero{padding:26px 0 8px}
+  .hero h2{margin:0 0 8px;font-size:26px;line-height:1.2;letter-spacing:-.3px}
+  .hero p{margin:0 0 14px;color:var(--muted);font-size:14px;line-height:1.6;max-width:780px}
+  .aviso{display:flex;gap:14px;align-items:flex-start;flex-wrap:wrap;justify-content:space-between;
+         background:linear-gradient(120deg,rgba(37,211,102,.12),rgba(16,185,129,.06));
+         border:1px solid rgba(37,211,102,.35);border-radius:14px;padding:16px;margin:14px 0 8px}
+  .aviso div{min-width:260px;flex:1}
+  .aviso b{color:#d1fae5}
+  .aviso p{margin:4px 0 0;font-size:12.5px;color:#a7f3d0;line-height:1.55}
+  .aviso .acciones{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+
+  /* Filtros */
+  .filtros{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end;background:var(--panel);
+           border:1px solid var(--border);border-radius:14px;padding:14px;margin:18px 0 10px;position:sticky;top:64px;z-index:10}
+  label{display:flex;flex-direction:column;gap:6px;font-size:11px;letter-spacing:.6px;text-transform:uppercase;color:var(--muted)}
+  input[type=search],select{background:var(--panel2);border:1px solid var(--border);color:var(--text);
+       border-radius:9px;padding:10px 12px;font-size:13.5px;min-width:220px}
+  input[type=search]{flex:1;min-width:260px}
+  .cuenta{font-size:12.5px;color:var(--muted);margin:0 0 14px}
+  .cuenta b{color:var(--text)}
+
+  /* Rejilla de oportunidades */
+  .rejilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;padding-bottom:40px}
+  .op{background:var(--panel);border:1px solid var(--border);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+  .op .foto{aspect-ratio:4/3;background:linear-gradient(140deg,#12233a,#0b1220);position:relative;overflow:hidden}
+  .op .foto img{width:100%;height:100%;object-fit:cover;display:block}
+  .op .foto span{position:absolute;left:10px;top:10px;font-size:10.5px;letter-spacing:.5px;
+                 background:rgba(4,18,12,.75);color:#6ee7b7;border:1px solid rgba(16,185,129,.4);
+                 border-radius:999px;padding:3px 9px;text-transform:uppercase}
+  .op .cuerpo{padding:13px 14px 15px;display:flex;flex-direction:column;gap:7px;flex:1}
+  .op h3{margin:0;font-size:14.5px;line-height:1.32}
+  .op .problema{margin:0;font-size:12.5px;color:var(--muted);line-height:1.5}
+  .cifras{display:flex;gap:14px;flex-wrap:wrap;margin-top:2px}
+  .cifra{font-size:11px;letter-spacing:.4px;text-transform:uppercase;color:var(--dim)}
+  .cifra b{display:block;font-size:13.5px;letter-spacing:0;text-transform:none;color:var(--text);font-weight:700}
+  .cifra.gan b{color:var(--emerald2)}
+  .acciones{margin-top:auto;display:flex;gap:8px;flex-wrap:wrap;padding-top:6px}
+  .mini{border:1px solid var(--border);background:var(--panel2);color:var(--text);border-radius:8px;
+        padding:7px 10px;font-size:11.5px;font-weight:650;text-decoration:none;display:inline-flex;gap:6px;align-items:center}
+  .mini:hover{border-color:#334155;background:#16233a}
+  .mini.wa{border-color:var(--wa-oscuro);color:#bbf7d0}
+  .mini.wa:hover{background:rgba(37,211,102,.12)}
+  .vacio{background:var(--panel);border:1px dashed #334155;border-radius:14px;padding:18px;color:var(--muted);font-size:13px}
+
+  /* Cierre */
+  .cierre{background:var(--panel);border:1px solid var(--border);border-radius:16px;padding:20px;margin:10px 0 40px}
+  .cierre h3{margin:0 0 8px;font-size:16px}
+  .cierre p{margin:0 0 12px;color:var(--muted);font-size:13px;line-height:1.6}
+  .pasos{margin:0 0 14px;padding-left:20px;color:var(--text);font-size:13px;line-height:1.7}
+  footer{border-top:1px solid var(--border);color:var(--dim);font-size:11.5px;padding:16px 0 30px}
+  footer a{color:var(--muted)}
+</style>
+</head>
+<body>
+<header>
+  <div class="hrow wrap">
+    <div class="brand">
+      <div class="logo">GT</div>
+      <div>
+        <h1>Oportunidades de negocio en Guatemala</h1>
+        <p>Repositorio abierto · cifras en quetzales · 30 áreas de negocio</p>
+      </div>
+    </div>
+    <a class="btn" href="https://wa.me/50237648910" target="_blank" rel="noopener">Pedir un plan ▶</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h2>Todas las oportunidades, en un solo lugar</h2>
+    <p>Las 150 ideas de negocio de la serie, con inversión inicial, ganancia estimada del año 1 y el
+      problema de mercado que resuelven. Cada episodio las explica en video vertical con voz y fotografías.</p>
+
+    <div class="aviso">
+      <div>
+        <b>¿Quieres llevar una de estas oportunidades a la práctica?</b>
+        <p>Escríbele al administrador y pide un <b>plan de negocios detallado</b> de cualquier
+          oportunidad del repositorio, o la <b>página web</b> del negocio que se haya publicitado.</p>
+      </div>
+      <div class="acciones">
+        <a class="btn wa" id="waAdmin" href="https://wa.me/50237648910" target="_blank" rel="noopener">
+          Escribir al administrador · 3764 8910</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="filtros">
+    <label for="buscar">Buscar
+      <input id="buscar" type="search" placeholder="Ej. drones, café, cisternas, mascotas…" autocomplete="off" />
+    </label>
+    <label for="area">Área
+      <select id="area"></select>
+    </label>
+  </div>
+
+  <p class="cuenta" id="cuenta"></p>
+  <section id="lista" class="rejilla" aria-live="polite"></section>
+  <p id="vacio" class="vacio" hidden></p>
+
+  <section class="cierre">
+    <h3>¿Quieres el plan de negocios completo?</h3>
+    <p>El repositorio da la idea y las cifras; el plan detallado incluye costos desglosados, equipo,
+      proceso operativo, precios, clientes objetivo y un plan de arranque por semanas.</p>
+    <ol class="pasos">
+      <li>Identifica en el repositorio la oportunidad que te interesa.</li>
+      <li>Escríbele al administrador (3764 8910) con el nombre de la oportunidad.</li>
+      <li>Recibe el plan de negocios detallado o la página web del negocio.</li>
+    </ol>
+    <a class="btn wa" href="https://wa.me/50237648910" target="_blank" rel="noopener">Solicitar por WhatsApp</a>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">Cifras en quetzales, proyecciones ilustrativas para micro y pequeña empresa en Guatemala.</div>
+</footer>
+
+<script>
+"use strict";
+const ADMIN = "50237648910";
+const estado = { oportunidades: [], areas: [] };
+const $ = (s) => document.querySelector(s);
+const q = new Intl.NumberFormat("es-GT");
+
+const waPlan = (titulo) => `https://wa.me/${ADMIN}?text=` + encodeURIComponent(
+  `Hola, vi en Oportunidades de Negocio Guatemala la oportunidad «${titulo}» y quiero un plan de negocios detallado.`);
+const waWeb = (titulo) => `https://wa.me/${ADMIN}?text=` + encodeURIComponent(
+  `Hola, vi en Oportunidades de Negocio Guatemala la oportunidad «${titulo}» y quiero la página web del negocio.`);
+
+function tarjeta(o, indice) {
+  const art = document.createElement("article");
+  art.className = "op";
+  // las primeras se cargan de inmediato; el resto, al acercarse (lazy)
+  const carga = indice < 8 ? "eager" : "lazy";
+  const foto = o.foto
+    ? `<img src="${o.foto}" alt="${o.titulo}" loading="${carga}">`
+    : `<span>${o.area}</span>`;
+  art.innerHTML = `
+    <div class="foto">${o.foto ? `<span>${o.area}</span>${foto}` : foto}</div>
+    <div class="cuerpo">
+      <h3>${o.titulo}</h3>
+      <p class="problema">${o.brecha || ""}</p>
+      <div class="cifras">
+        <div class="cifra">Inversión<b>Q${q.format(o.inversion)}</b></div>
+        <div class="cifra gan">Ganancia año 1<b>Q${q.format(o.ganancia)}</b></div>
+        <div class="cifra">Retorno<b>${o.retorno}x</b></div>
+      </div>
+      <div class="acciones">
+        <a class="mini wa" href="${waPlan(o.titulo)}" target="_blank" rel="noopener">Pedir plan</a>
+        <a class="mini wa" href="${waWeb(o.titulo)}" target="_blank" rel="noopener">Pedir página web</a>
+      </div>
+    </div>`;
+  return art;
+}
+
+function pintar() {
+  const texto = $("#buscar").value.trim().toLowerCase();
+  const area = $("#area").value;
+  const lista = estado.oportunidades.filter((o) => {
+    if (area && o.area !== area) return false;
+    if (!texto) return true;
+    return (o.titulo + " " + o.brecha + " " + o.area).toLowerCase().includes(texto);
+  });
+  const cont = $("#lista");
+  cont.innerHTML = "";
+  for (let i = 0; i < lista.length; i++) cont.appendChild(tarjeta(lista[i], i));
+
+  $("#cuenta").innerHTML = `<b>${lista.length}</b> de ${estado.oportunidades.length} oportunidades`
+    + (area ? ` en «${area}»` : "") + (texto ? ` que mencionan «${$("#buscar").value.trim()}»` : "");
+  $("#vacio").hidden = lista.length > 0;
+  if (!lista.length) {
+    $("#vacio").textContent = "Ninguna oportunidad coincide. Prueba con otra palabra (drones, café, cisternas) o quita el filtro de área.";
+  }
+}
+
+async function cargar() {
+  try {
+    const r = await fetch("oportunidades.json", { cache: "no-store" });
+    if (!r.ok) throw new Error(`HTTP ${r.status}`);
+    const datos = await r.json();
+    estado.oportunidades = datos.oportunidades || [];
+    estado.areas = datos.areas || [];
+  } catch (e) {
+    $("#vacio").hidden = false;
+    $("#vacio").textContent = "No pude leer oportunidades.json: " + e.message;
+    return;
+  }
+  const sel = $("#area");
+  sel.innerHTML = `<option value="">Todas las áreas</option>`;
+  for (const a of estado.areas) {
+    const o = document.createElement("option");
+    o.value = a.nombre;
+    o.textContent = `${a.nombre} (${a.cuantas})`;
+    sel.appendChild(o);
+  }
+  sel.addEventListener("change", pintar);
+  $("#buscar").addEventListener("input", pintar);
+  pintar();
+}
+
+cargar();
+</script>
+</body>
+</html>
