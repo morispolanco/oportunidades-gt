@@ -1,5 +1,12 @@
 {
  "pais": "Guatemala",
+ "marca": "GT",
+ "moneda": "Q",
+ "moneda_nombre": "quetzales",
+ "locale": "es-GT",
+ "contacto": "50237648910",
+ "contacto_etiqueta": "3764 8910",
+ "marca_whatsapp": "Oportunidades de Negocio Guatemala",
  "total": 150,
  "areas": [
   {
@@ -163,8 +170,8 @@
    "inversion": 12000,
    "ganancia": 115000,
    "retorno": 9.6,
-   "foto": "oportunidades/negocios-gt-ep01-1.jpg",
-   "origen": "negocios-gt · episodio 01"
+   "origen": "negocios-gt · episodio 01",
+   "foto": "oportunidades/negocios-gt-ep01-1.jpg"
   },
   {
    "area": "Servicios Técnicos Urbanos de Alta Demanda",
@@ -175,8 +182,8 @@
    "inversion": 18000,
    "ganancia": 145000,
    "retorno": 8.1,
-   "foto": "oportunidades/negocios-gt-ep01-2.jpg",
-   "origen": "negocios-gt · episodio 01"
+   "origen": "negocios-gt · episodio 01",
+   "foto": "oportunidades/negocios-gt-ep01-2.jpg"
   },
   {
    "area": "Servicios Técnicos Urbanos de Alta Demanda",
@@ -187,8 +194,8 @@
    "inversion": 25000,
    "ganancia": 130000,
    "retorno": 5.2,
-   "foto": "oportunidades/negocios-gt-ep01-3.jpg",
-   "origen": "negocios-gt · episodio 01"
+   "origen": "negocios-gt · episodio 01",
+   "foto": "oportunidades/negocios-gt-ep01-3.jpg"
   },
   {
    "area": "Servicios Técnicos Urbanos de Alta Demanda",
@@ -199,8 +206,8 @@
    "inversion": 22000,
    "ganancia": 180000,
    "retorno": 8.2,
-   "foto": "oportunidades/negocios-gt-ep01-4.jpg",
-   "origen": "negocios-gt · episodio 01"
+   "origen": "negocios-gt · episodio 01",
+   "foto": "oportunidades/negocios-gt-ep01-4.jpg"
   },
   {
    "area": "Servicios Técnicos Urbanos de Alta Demanda",
@@ -211,8 +218,8 @@
    "inversion": 45000,
    "ganancia": 165000,
    "retorno": 3.7,
-   "foto": "oportunidades/negocios-gt-ep01-5.jpg",
-   "origen": "negocios-gt · episodio 01"
+   "origen": "negocios-gt · episodio 01",
+   "foto": "oportunidades/negocios-gt-ep01-5.jpg"
   },
   {
    "area": "Mantenimiento Residencial Especializado",
@@ -223,8 +230,8 @@
    "inversion": 16000,
    "ganancia": 140000,
    "retorno": 8.8,
-   "foto": "oportunidades/negocios-gt-ep02-1.jpg",
-   "origen": "negocios-gt · episodio 02"
+   "origen": "negocios-gt · episodio 02",
+   "foto": "oportunidades/negocios-gt-ep02-1.jpg"
   },
   {
    "area": "Mantenimiento Residencial Especializado",
@@ -235,8 +242,8 @@
    "inversion": 20000,
    "ganancia": 155000,
    "retorno": 7.8,
-   "foto": "oportunidades/negocios-gt-ep02-2.jpg",
-   "origen": "negocios-gt · episodio 02"
+   "origen": "negocios-gt · episodio 02",
+   "foto": "oportunidades/negocios-gt-ep02-2.jpg"
   },
   {
    "area": "Mantenimiento Residencial Especializado",
@@ -247,8 +254,8 @@
    "inversion": 14000,
    "ganancia": 110000,
    "retorno": 7.9,
-   "foto": "oportunidades/negocios-gt-ep02-3.jpg",
-   "origen": "negocios-gt · episodio 02"
+   "origen": "negocios-gt · episodio 02",
+   "foto": "oportunidades/negocios-gt-ep02-3.jpg"
   },
   {
    "area": "Mantenimiento Residencial Especializado",
@@ -259,8 +266,8 @@
    "inversion": 15000,
    "ganancia": 120000,
    "retorno": 8.0,
-   "foto": "oportunidades/negocios-gt-ep02-4.jpg",
-   "origen": "negocios-gt · episodio 02"
+   "origen": "negocios-gt · episodio 02",
+   "foto": "oportunidades/negocios-gt-ep02-4.jpg"
   },
   {
    "area": "Mantenimiento Residencial Especializado",
@@ -271,8 +278,8 @@
    "inversion": 12000,
    "ganancia": 135000,
    "retorno": 11.2,
-   "foto": "oportunidades/negocios-gt-ep02-5.jpg",
-   "origen": "negocios-gt · episodio 02"
+   "origen": "negocios-gt · episodio 02",
+   "foto": "oportunidades/negocios-gt-ep02-5.jpg"
   },
   {
    "area": "Agroindustria y Valor Agregado Rural",
@@ -283,8 +290,8 @@
    "inversion": 30000,
    "ganancia": 150000,
    "retorno": 5.0,
-   "foto": "oportunidades/negocios-gt-ep03-1.jpg",
-   "origen": "negocios-gt · episodio 03"
+   "origen": "negocios-gt · episodio 03",
+   "foto": "oportunidades/negocios-gt-ep03-1.jpg"
   },
   {
    "area": "Agroindustria y Valor Agregado Rural",
@@ -295,8 +302,8 @@
    "inversion": 85000,
    "ganancia": 260000,
    "retorno": 3.1,
-   "foto": "oportunidades/negocios-gt-ep03-2.jpg",
-   "origen": "negocios-gt · episodio 03"
+   "origen": "negocios-gt · episodio 03",
+   "foto": "oportunidades/negocios-gt-ep03-2.jpg"
   },
   {
    "area": "Agroindustria y Valor Agregado Rural",
@@ -307,8 +314,8 @@
    "inversion": 22000,
    "ganancia": 125000,
    "retorno": 5.7,
-   "foto": "oportunidades/negocios-gt-ep03-3.jpg",
-   "origen": "negocios-gt · episodio 03"
+   "origen": "negocios-gt · episodio 03",
+   "foto": "oportunidades/negocios-gt-ep03-3.jpg"
   },
   {
    "area": "Agroindustria y Valor Agregado Rural",
@@ -319,8 +326,8 @@
    "inversion": 75000,
    "ganancia": 240000,
    "retorno": 3.2,
-   "foto": "oportunidades/negocios-gt-ep03-4.jpg",
-   "origen": "negocios-gt · episodio 03"
+   "origen": "negocios-gt · episodio 03",
+   "foto": "oportunidades/negocios-gt-ep03-4.jpg"
   },
   {
    "area": "Agroindustria y Valor Agregado Rural",
@@ -331,8 +338,8 @@
    "inversion": 35000,
    "ganancia": 145000,
    "retorno": 4.1,
-   "foto": "oportunidades/negocios-gt-ep03-5.jpg",
-   "origen": "negocios-gt · episodio 03"
+   "origen": "negocios-gt · episodio 03",
+   "foto": "oportunidades/negocios-gt-ep03-5.jpg"
   },
   {
    "area": "Economía de Mascotas en Crecimiento",
@@ -343,8 +350,8 @@
    "inversion": 18000,
    "ganancia": 135000,
    "retorno": 7.5,
-   "foto": "oportunidades/negocios-gt-ep04-1.jpg",
-   "origen": "negocios-gt · episodio 04"
+   "origen": "negocios-gt · episodio 04",
+   "foto": "oportunidades/negocios-gt-ep04-1.jpg"
   },
   {
    "area": "Economía de Mascotas en Crecimiento",
@@ -355,8 +362,8 @@
    "inversion": 65000,
    "ganancia": 210000,
    "retorno": 3.2,
-   "foto": "oportunidades/negocios-gt-ep04-2.jpg",
-   "origen": "negocios-gt · episodio 04"
+   "origen": "negocios-gt · episodio 04",
+   "foto": "oportunidades/negocios-gt-ep04-2.jpg"
   },
   {
    "area": "Economía de Mascotas en Crecimiento",
@@ -367,8 +374,8 @@
    "inversion": 40000,
    "ganancia": 170000,
    "retorno": 4.2,
-   "foto": "oportunidades/negocios-gt-ep04-3.jpg",
-   "origen": "negocios-gt · episodio 04"
+   "origen": "negocios-gt · episodio 04",
+   "foto": "oportunidades/negocios-gt-ep04-3.jpg"
   },
   {
    "area": "Economía de Mascotas en Crecimiento",
@@ -379,8 +386,8 @@
    "inversion": 55000,
    "ganancia": 190000,
    "retorno": 3.5,
-   "foto": "oportunidades/negocios-gt-ep04-4.jpg",
-   "origen": "negocios-gt · episodio 04"
+   "origen": "negocios-gt · episodio 04",
+   "foto": "oportunidades/negocios-gt-ep04-4.jpg"
   },
   {
    "area": "Economía de Mascotas en Crecimiento",
@@ -391,8 +398,8 @@
    "inversion": 8000,
    "ganancia": 85000,
    "retorno": 10.6,
-   "foto": "oportunidades/negocios-gt-ep04-5.jpg",
-   "origen": "negocios-gt · episodio 04"
+   "origen": "negocios-gt · episodio 04",
+   "foto": "oportunidades/negocios-gt-ep04-5.jpg"
   },
   {
    "area": "Turismo Experiencial y Airbnb",
@@ -403,8 +410,8 @@
    "inversion": 10000,
    "ganancia": 160000,
    "retorno": 16.0,
-   "foto": "oportunidades/negocios-gt-ep05-1.jpg",
-   "origen": "negocios-gt · episodio 05"
+   "origen": "negocios-gt · episodio 05",
+   "foto": "oportunidades/negocios-gt-ep05-1.jpg"
   },
   {
    "area": "Turismo Experiencial y Airbnb",
@@ -415,8 +422,8 @@
    "inversion": 42000,
    "ganancia": 175000,
    "retorno": 4.2,
-   "foto": "oportunidades/negocios-gt-ep05-2.jpg",
-   "origen": "negocios-gt · episodio 05"
+   "origen": "negocios-gt · episodio 05",
+   "foto": "oportunidades/negocios-gt-ep05-2.jpg"
   },
   {
    "area": "Turismo Experiencial y Airbnb",
@@ -427,8 +434,8 @@
    "inversion": 32000,
    "ganancia": 140000,
    "retorno": 4.4,
-   "foto": "oportunidades/negocios-gt-ep05-3.jpg",
-   "origen": "negocios-gt · episodio 05"
+   "origen": "negocios-gt · episodio 05",
+   "foto": "oportunidades/negocios-gt-ep05-3.jpg"
   },
   {
    "area": "Turismo Experiencial y Airbnb",
@@ -439,8 +446,8 @@
    "inversion": 24000,
    "ganancia": 130000,
    "retorno": 5.4,
-   "foto": "oportunidades/negocios-gt-ep05-4.jpg",
-   "origen": "negocios-gt · episodio 05"
+   "origen": "negocios-gt · episodio 05",
+   "foto": "oportunidades/negocios-gt-ep05-4.jpg"
   },
   {
    "area": "Turismo Experiencial y Airbnb",
@@ -451,8 +458,8 @@
    "inversion": 38000,
    "ganancia": 185000,
    "retorno": 4.9,
-   "foto": "oportunidades/negocios-gt-ep05-5.jpg",
-   "origen": "negocios-gt · episodio 05"
+   "origen": "negocios-gt · episodio 05",
+   "foto": "oportunidades/negocios-gt-ep05-5.jpg"
   },
   {
    "area": "Servicios B2B para Pymes Guatemaltecas",
@@ -463,8 +470,8 @@
    "inversion": 18000,
    "ganancia": 145000,
    "retorno": 8.1,
-   "foto": "oportunidades/negocios-gt-ep06-1.jpg",
-   "origen": "negocios-gt · episodio 06"
+   "origen": "negocios-gt · episodio 06",
+   "foto": "oportunidades/negocios-gt-ep06-1.jpg"
   },
   {
    "area": "Servicios B2B para Pymes Guatemaltecas",
@@ -475,8 +482,8 @@
    "inversion": 25000,
    "ganancia": 165000,
    "retorno": 6.6,
-   "foto": "oportunidades/negocios-gt-ep06-2.jpg",
-   "origen": "negocios-gt · episodio 06"
+   "origen": "negocios-gt · episodio 06",
+   "foto": "oportunidades/negocios-gt-ep06-2.jpg"
   },
   {
    "area": "Servicios B2B para Pymes Guatemaltecas",
@@ -487,8 +494,8 @@
    "inversion": 28000,
    "ganancia": 175000,
    "retorno": 6.2,
-   "foto": "oportunidades/negocios-gt-ep06-3.jpg",
-   "origen": "negocios-gt · episodio 06"
+   "origen": "negocios-gt · episodio 06",
+   "foto": "oportunidades/negocios-gt-ep06-3.jpg"
   },
   {
    "area": "Servicios B2B para Pymes Guatemaltecas",
@@ -499,8 +506,8 @@
    "inversion": 22000,
    "ganancia": 150000,
    "retorno": 6.8,
-   "foto": "oportunidades/negocios-gt-ep06-4.jpg",
-   "origen": "negocios-gt · episodio 06"
+   "origen": "negocios-gt · episodio 06",
+   "foto": "oportunidades/negocios-gt-ep06-4.jpg"
   },
   {
    "area": "Servicios B2B para Pymes Guatemaltecas",
@@ -511,8 +518,8 @@
    "inversion": 20000,
    "ganancia": 155000,
    "retorno": 7.8,
-   "foto": "oportunidades/negocios-gt-ep06-5.jpg",
-   "origen": "negocios-gt · episodio 06"
+   "origen": "negocios-gt · episodio 06",
+   "foto": "oportunidades/negocios-gt-ep06-5.jpg"
   },
   {
    "area": "Economía Circular y Reciclaje Rentable",
@@ -523,8 +530,8 @@
    "inversion": 20000,
    "ganancia": 135000,
    "retorno": 6.8,
-   "foto": "oportunidades/negocios-gt-ep07-1.jpg",
-   "origen": "negocios-gt · episodio 07"
+   "origen": "negocios-gt · episodio 07",
+   "foto": "oportunidades/negocios-gt-ep07-1.jpg"
   },
   {
    "area": "Economía Circular y Reciclaje Rentable",
@@ -535,8 +542,8 @@
    "inversion": 24000,
    "ganancia": 160000,
    "retorno": 6.7,
-   "foto": "oportunidades/negocios-gt-ep07-2.jpg",
-   "origen": "negocios-gt · episodio 07"
+   "origen": "negocios-gt · episodio 07",
+   "foto": "oportunidades/negocios-gt-ep07-2.jpg"
   },
   {
    "area": "Economía Circular y Reciclaje Rentable",
@@ -547,8 +554,8 @@
    "inversion": 30000,
    "ganancia": 170000,
    "retorno": 5.7,
-   "foto": "oportunidades/negocios-gt-ep07-3.jpg",
-   "origen": "negocios-gt · episodio 07"
+   "origen": "negocios-gt · episodio 07",
+   "foto": "oportunidades/negocios-gt-ep07-3.jpg"
   },
   {
    "area": "Economía Circular y Reciclaje Rentable",
@@ -559,8 +566,8 @@
    "inversion": 65000,
    "ganancia": 220000,
    "retorno": 3.4,
-   "foto": "oportunidades/negocios-gt-ep07-4.jpg",
-   "origen": "negocios-gt · episodio 07"
+   "origen": "negocios-gt · episodio 07",
+   "foto": "oportunidades/negocios-gt-ep07-4.jpg"
   },
   {
    "area": "Economía Circular y Reciclaje Rentable",
@@ -571,8 +578,8 @@
    "inversion": 26000,
    "ganancia": 155000,
    "retorno": 6.0,
-   "foto": "oportunidades/negocios-gt-ep07-5.jpg",
-   "origen": "negocios-gt · episodio 07"
+   "origen": "negocios-gt · episodio 07",
+   "foto": "oportunidades/negocios-gt-ep07-5.jpg"
   },
   {
    "area": "Cuidado del Adulto Mayor y Salud Preventiva",
@@ -583,8 +590,8 @@
    "inversion": 12000,
    "ganancia": 105000,
    "retorno": 8.8,
-   "foto": "oportunidades/negocios-gt-ep08-1.jpg",
-   "origen": "negocios-gt · episodio 08"
+   "origen": "negocios-gt · episodio 08",
+   "foto": "oportunidades/negocios-gt-ep08-1.jpg"
   },
   {
    "area": "Cuidado del Adulto Mayor y Salud Preventiva",
@@ -595,8 +602,8 @@
    "inversion": 18000,
    "ganancia": 140000,
    "retorno": 7.8,
-   "foto": "oportunidades/negocios-gt-ep08-2.jpg",
-   "origen": "negocios-gt · episodio 08"
+   "origen": "negocios-gt · episodio 08",
+   "foto": "oportunidades/negocios-gt-ep08-2.jpg"
   },
   {
    "area": "Cuidado del Adulto Mayor y Salud Preventiva",
@@ -607,8 +614,8 @@
    "inversion": 15000,
    "ganancia": 130000,
    "retorno": 8.7,
-   "foto": "oportunidades/negocios-gt-ep08-3.jpg",
-   "origen": "negocios-gt · episodio 08"
+   "origen": "negocios-gt · episodio 08",
+   "foto": "oportunidades/negocios-gt-ep08-3.jpg"
   },
   {
    "area": "Cuidado del Adulto Mayor y Salud Preventiva",
@@ -619,8 +626,8 @@
    "inversion": 16000,
    "ganancia": 125000,
    "retorno": 7.8,
-   "foto": "oportunidades/negocios-gt-ep08-4.jpg",
-   "origen": "negocios-gt · episodio 08"
+   "origen": "negocios-gt · episodio 08",
+   "foto": "oportunidades/negocios-gt-ep08-4.jpg"
   },
   {
    "area": "Cuidado del Adulto Mayor y Salud Preventiva",
@@ -631,8 +638,8 @@
    "inversion": 45000,
    "ganancia": 185000,
    "retorno": 4.1,
-   "foto": "oportunidades/negocios-gt-ep08-5.jpg",
-   "origen": "negocios-gt · episodio 08"
+   "origen": "negocios-gt · episodio 08",
+   "foto": "oportunidades/negocios-gt-ep08-5.jpg"
   },
   {
    "area": "Automotriz y Movilidad Urbana",
@@ -643,8 +650,8 @@
    "inversion": 14000,
    "ganancia": 130000,
    "retorno": 9.3,
-   "foto": "oportunidades/negocios-gt-ep09-1.jpg",
-   "origen": "negocios-gt · episodio 09"
+   "origen": "negocios-gt · episodio 09",
+   "foto": "oportunidades/negocios-gt-ep09-1.jpg"
   },
   {
    "area": "Automotriz y Movilidad Urbana",
@@ -655,8 +662,8 @@
    "inversion": 10000,
    "ganancia": 115000,
    "retorno": 11.5,
-   "foto": "oportunidades/negocios-gt-ep09-2.jpg",
-   "origen": "negocios-gt · episodio 09"
+   "origen": "negocios-gt · episodio 09",
+   "foto": "oportunidades/negocios-gt-ep09-2.jpg"
   },
   {
    "area": "Automotriz y Movilidad Urbana",
@@ -667,8 +674,8 @@
    "inversion": 12000,
    "ganancia": 120000,
    "retorno": 10.0,
-   "foto": "oportunidades/negocios-gt-ep09-3.jpg",
-   "origen": "negocios-gt · episodio 09"
+   "origen": "negocios-gt · episodio 09",
+   "foto": "oportunidades/negocios-gt-ep09-3.jpg"
   },
   {
    "area": "Automotriz y Movilidad Urbana",
@@ -679,8 +686,8 @@
    "inversion": 16000,
    "ganancia": 140000,
    "retorno": 8.8,
-   "foto": "oportunidades/negocios-gt-ep09-4.jpg",
-   "origen": "negocios-gt · episodio 09"
+   "origen": "negocios-gt · episodio 09",
+   "foto": "oportunidades/negocios-gt-ep09-4.jpg"
   },
   {
    "area": "Automotriz y Movilidad Urbana",
@@ -691,8 +698,8 @@
    "inversion": 11000,
    "ganancia": 100000,
    "retorno": 9.1,
-   "foto": "oportunidades/negocios-gt-ep09-5.jpg",
-   "origen": "negocios-gt · episodio 09"
+   "origen": "negocios-gt · episodio 09",
+   "foto": "oportunidades/negocios-gt-ep09-5.jpg"
   },
   {
    "area": "Gastronomía de Nicho y Alimentos Especiales",
@@ -703,8 +710,8 @@
    "inversion": 38000,
    "ganancia": 165000,
    "retorno": 4.3,
-   "foto": "oportunidades/negocios-gt-ep10-1.jpg",
-   "origen": "negocios-gt · episodio 10"
+   "origen": "negocios-gt · episodio 10",
+   "foto": "oportunidades/negocios-gt-ep10-1.jpg"
   },
   {
    "area": "Gastronomía de Nicho y Alimentos Especiales",
@@ -715,8 +722,8 @@
    "inversion": 15000,
    "ganancia": 125000,
    "retorno": 8.3,
-   "foto": "oportunidades/negocios-gt-ep10-2.jpg",
-   "origen": "negocios-gt · episodio 10"
+   "origen": "negocios-gt · episodio 10",
+   "foto": "oportunidades/negocios-gt-ep10-2.jpg"
   },
   {
    "area": "Gastronomía de Nicho y Alimentos Especiales",
@@ -727,8 +734,8 @@
    "inversion": 22000,
    "ganancia": 135000,
    "retorno": 6.1,
-   "foto": "oportunidades/negocios-gt-ep10-3.jpg",
-   "origen": "negocios-gt · episodio 10"
+   "origen": "negocios-gt · episodio 10",
+   "foto": "oportunidades/negocios-gt-ep10-3.jpg"
   },
   {
    "area": "Gastronomía de Nicho y Alimentos Especiales",
@@ -739,8 +746,8 @@
    "inversion": 18000,
    "ganancia": 120000,
    "retorno": 6.7,
-   "foto": "oportunidades/negocios-gt-ep10-4.jpg",
-   "origen": "negocios-gt · episodio 10"
+   "origen": "negocios-gt · episodio 10",
+   "foto": "oportunidades/negocios-gt-ep10-4.jpg"
   },
   {
    "area": "Gastronomía de Nicho y Alimentos Especiales",
@@ -751,8 +758,8 @@
    "inversion": 40000,
    "ganancia": 175000,
    "retorno": 4.4,
-   "foto": "oportunidades/negocios-gt-ep10-5.jpg",
-   "origen": "negocios-gt · episodio 10"
+   "origen": "negocios-gt · episodio 10",
+   "foto": "oportunidades/negocios-gt-ep10-5.jpg"
   },
   {
    "area": "Construcción Ligera y Remodelación Exprés",
@@ -763,8 +770,8 @@
    "inversion": 20000,
    "ganancia": 155000,
    "retorno": 7.8,
-   "foto": "oportunidades/negocios-gt-ep11-1.jpg",
-   "origen": "negocios-gt · episodio 11"
+   "origen": "negocios-gt · episodio 11",
+   "foto": "oportunidades/negocios-gt-ep11-1.jpg"
   },
   {
    "area": "Construcción Ligera y Remodelación Exprés",
@@ -775,8 +782,8 @@
    "inversion": 15000,
    "ganancia": 145000,
    "retorno": 9.7,
-   "foto": "oportunidades/negocios-gt-ep11-2.jpg",
-   "origen": "negocios-gt · episodio 11"
+   "origen": "negocios-gt · episodio 11",
+   "foto": "oportunidades/negocios-gt-ep11-2.jpg"
   },
   {
    "area": "Construcción Ligera y Remodelación Exprés",
@@ -787,8 +794,8 @@
    "inversion": 32000,
    "ganancia": 165000,
    "retorno": 5.2,
-   "foto": "oportunidades/negocios-gt-ep11-3.jpg",
-   "origen": "negocios-gt · episodio 11"
+   "origen": "negocios-gt · episodio 11",
+   "foto": "oportunidades/negocios-gt-ep11-3.jpg"
   },
   {
    "area": "Construcción Ligera y Remodelación Exprés",
@@ -799,8 +806,8 @@
    "inversion": 14000,
    "ganancia": 125000,
    "retorno": 8.9,
-   "foto": "oportunidades/negocios-gt-ep11-4.jpg",
-   "origen": "negocios-gt · episodio 11"
+   "origen": "negocios-gt · episodio 11",
+   "foto": "oportunidades/negocios-gt-ep11-4.jpg"
   },
   {
    "area": "Construcción Ligera y Remodelación Exprés",
@@ -811,8 +818,8 @@
    "inversion": 22000,
    "ganancia": 160000,
    "retorno": 7.3,
-   "foto": "oportunidades/negocios-gt-ep11-5.jpg",
-   "origen": "negocios-gt · episodio 11"
+   "origen": "negocios-gt · episodio 11",
+   "foto": "oportunidades/negocios-gt-ep11-5.jpg"
   },
   {
    "area": "Educación Práctica y Capacitación",
@@ -823,8 +830,8 @@
    "inversion": 10000,
    "ganancia": 135000,
    "retorno": 13.5,
-   "foto": "oportunidades/negocios-gt-ep12-1.jpg",
-   "origen": "negocios-gt · episodio 12"
+   "origen": "negocios-gt · episodio 12",
+   "foto": "oportunidades/negocios-gt-ep12-1.jpg"
   },
   {
    "area": "Educación Práctica y Capacitación",
@@ -835,8 +842,8 @@
    "inversion": 8000,
    "ganancia": 115000,
    "retorno": 14.4,
-   "foto": "oportunidades/negocios-gt-ep12-2.jpg",
-   "origen": "negocios-gt · episodio 12"
+   "origen": "negocios-gt · episodio 12",
+   "foto": "oportunidades/negocios-gt-ep12-2.jpg"
   },
   {
    "area": "Educación Práctica y Capacitación",
@@ -847,8 +854,8 @@
    "inversion": 9000,
    "ganancia": 120000,
    "retorno": 13.3,
-   "foto": "oportunidades/negocios-gt-ep12-3.jpg",
-   "origen": "negocios-gt · episodio 12"
+   "origen": "negocios-gt · episodio 12",
+   "foto": "oportunidades/negocios-gt-ep12-3.jpg"
   },
   {
    "area": "Educación Práctica y Capacitación",
@@ -859,8 +866,8 @@
    "inversion": 28000,
    "ganancia": 165000,
    "retorno": 5.9,
-   "foto": "oportunidades/negocios-gt-ep12-4.jpg",
-   "origen": "negocios-gt · episodio 12"
+   "origen": "negocios-gt · episodio 12",
+   "foto": "oportunidades/negocios-gt-ep12-4.jpg"
   },
   {
    "area": "Educación Práctica y Capacitación",
@@ -871,8 +878,8 @@
    "inversion": 35000,
    "ganancia": 170000,
    "retorno": 4.9,
-   "foto": "oportunidades/negocios-gt-ep12-5.jpg",
-   "origen": "negocios-gt · episodio 12"
+   "origen": "negocios-gt · episodio 12",
+   "foto": "oportunidades/negocios-gt-ep12-5.jpg"
   },
   {
    "area": "Tecnología Local y Digitalización Práctica",
@@ -883,8 +890,8 @@
    "inversion": 8000,
    "ganancia": 145000,
    "retorno": 18.1,
-   "foto": "oportunidades/negocios-gt-ep13-1.jpg",
-   "origen": "negocios-gt · episodio 13"
+   "origen": "negocios-gt · episodio 13",
+   "foto": "oportunidades/negocios-gt-ep13-1.jpg"
   },
   {
    "area": "Tecnología Local y Digitalización Práctica",
@@ -895,8 +902,8 @@
    "inversion": 6000,
    "ganancia": 110000,
    "retorno": 18.3,
-   "foto": "oportunidades/negocios-gt-ep13-2.jpg",
-   "origen": "negocios-gt · episodio 13"
+   "origen": "negocios-gt · episodio 13",
+   "foto": "oportunidades/negocios-gt-ep13-2.jpg"
   },
   {
    "area": "Tecnología Local y Digitalización Práctica",
@@ -907,8 +914,8 @@
    "inversion": 14000,
    "ganancia": 130000,
    "retorno": 9.3,
-   "foto": "oportunidades/negocios-gt-ep13-3.jpg",
-   "origen": "negocios-gt · episodio 13"
+   "origen": "negocios-gt · episodio 13",
+   "foto": "oportunidades/negocios-gt-ep13-3.jpg"
   },
   {
    "area": "Tecnología Local y Digitalización Práctica",
@@ -919,8 +926,8 @@
    "inversion": 24000,
    "ganancia": 140000,
    "retorno": 5.8,
-   "foto": "oportunidades/negocios-gt-ep13-4.jpg",
-   "origen": "negocios-gt · episodio 13"
+   "origen": "negocios-gt · episodio 13",
+   "foto": "oportunidades/negocios-gt-ep13-4.jpg"
   },
   {
    "area": "Tecnología Local y Digitalización Práctica",
@@ -931,8 +938,8 @@
    "inversion": 9000,
    "ganancia": 115000,
    "retorno": 12.8,
-   "foto": "oportunidades/negocios-gt-ep13-5.jpg",
-   "origen": "negocios-gt · episodio 13"
+   "origen": "negocios-gt · episodio 13",
+   "foto": "oportunidades/negocios-gt-ep13-5.jpg"
   },
   {
    "area": "Eventos, Bodas y Experiencias Privadas",
@@ -943,8 +950,8 @@
    "inversion": 75000,
    "ganancia": 240000,
    "retorno": 3.2,
-   "foto": "oportunidades/negocios-gt-ep14-1.jpg",
-   "origen": "negocios-gt · episodio 14"
+   "origen": "negocios-gt · episodio 14",
+   "foto": "oportunidades/negocios-gt-ep14-1.jpg"
   },
   {
    "area": "Eventos, Bodas y Experiencias Privadas",
@@ -955,8 +962,8 @@
    "inversion": 16000,
    "ganancia": 120000,
    "retorno": 7.5,
-   "foto": "oportunidades/negocios-gt-ep14-2.jpg",
-   "origen": "negocios-gt · episodio 14"
+   "origen": "negocios-gt · episodio 14",
+   "foto": "oportunidades/negocios-gt-ep14-2.jpg"
   },
   {
    "area": "Eventos, Bodas y Experiencias Privadas",
@@ -967,8 +974,8 @@
    "inversion": 12000,
    "ganancia": 110000,
    "retorno": 9.2,
-   "foto": "oportunidades/negocios-gt-ep14-3.jpg",
-   "origen": "negocios-gt · episodio 14"
+   "origen": "negocios-gt · episodio 14",
+   "foto": "oportunidades/negocios-gt-ep14-3.jpg"
   },
   {
    "area": "Eventos, Bodas y Experiencias Privadas",
@@ -979,8 +986,8 @@
    "inversion": 28000,
    "ganancia": 150000,
    "retorno": 5.4,
-   "foto": "oportunidades/negocios-gt-ep14-4.jpg",
-   "origen": "negocios-gt · episodio 14"
+   "origen": "negocios-gt · episodio 14",
+   "foto": "oportunidades/negocios-gt-ep14-4.jpg"
   },
   {
    "area": "Eventos, Bodas y Experiencias Privadas",
@@ -991,8 +998,8 @@
    "inversion": 10000,
    "ganancia": 105000,
    "retorno": 10.5,
-   "foto": "oportunidades/negocios-gt-ep14-5.jpg",
-   "origen": "negocios-gt · episodio 14"
+   "origen": "negocios-gt · episodio 14",
+   "foto": "oportunidades/negocios-gt-ep14-5.jpg"
   },
   {
    "area": "Logística de Última Milla y Almacenamiento",
@@ -1003,8 +1010,8 @@
    "inversion": 30000,
    "ganancia": 165000,
    "retorno": 5.5,
-   "foto": "oportunidades/negocios-gt-ep15-1.jpg",
-   "origen": "negocios-gt · episodio 15"
+   "origen": "negocios-gt · episodio 15",
+   "foto": "oportunidades/negocios-gt-ep15-1.jpg"
   },
   {
    "area": "Logística de Última Milla y Almacenamiento",
@@ -1015,8 +1022,8 @@
    "inversion": 35000,
    "ganancia": 160000,
    "retorno": 4.6,
-   "foto": "oportunidades/negocios-gt-ep15-2.jpg",
-   "origen": "negocios-gt · episodio 15"
+   "origen": "negocios-gt · episodio 15",
+   "foto": "oportunidades/negocios-gt-ep15-2.jpg"
   },
   {
    "area": "Logística de Última Milla y Almacenamiento",
@@ -1027,8 +1034,8 @@
    "inversion": 65000,
    "ganancia": 215000,
    "retorno": 3.3,
-   "foto": "oportunidades/negocios-gt-ep15-3.jpg",
-   "origen": "negocios-gt · episodio 15"
+   "origen": "negocios-gt · episodio 15",
+   "foto": "oportunidades/negocios-gt-ep15-3.jpg"
   },
   {
    "area": "Logística de Última Milla y Almacenamiento",
@@ -1039,8 +1046,8 @@
    "inversion": 14000,
    "ganancia": 95000,
    "retorno": 6.8,
-   "foto": "oportunidades/negocios-gt-ep15-4.jpg",
-   "origen": "negocios-gt · episodio 15"
+   "origen": "negocios-gt · episodio 15",
+   "foto": "oportunidades/negocios-gt-ep15-4.jpg"
   },
   {
    "area": "Logística de Última Milla y Almacenamiento",
@@ -1051,8 +1058,8 @@
    "inversion": 18000,
    "ganancia": 120000,
    "retorno": 6.7,
-   "foto": "oportunidades/negocios-gt-ep15-5.jpg",
-   "origen": "negocios-gt · episodio 15"
+   "origen": "negocios-gt · episodio 15",
+   "foto": "oportunidades/negocios-gt-ep15-5.jpg"
   },
   {
    "area": "Moda Circular, Textil y Calzado",
@@ -1063,8 +1070,8 @@
    "inversion": 12000,
    "ganancia": 125000,
    "retorno": 10.4,
-   "foto": "oportunidades/negocios-gt-ep16-1.jpg",
-   "origen": "negocios-gt · episodio 16"
+   "origen": "negocios-gt · episodio 16",
+   "foto": "oportunidades/negocios-gt-ep16-1.jpg"
   },
   {
    "area": "Moda Circular, Textil y Calzado",
@@ -1075,8 +1082,8 @@
    "inversion": 14000,
    "ganancia": 115000,
    "retorno": 8.2,
-   "foto": "oportunidades/negocios-gt-ep16-2.jpg",
-   "origen": "negocios-gt · episodio 16"
+   "origen": "negocios-gt · episodio 16",
+   "foto": "oportunidades/negocios-gt-ep16-2.jpg"
   },
   {
    "area": "Moda Circular, Textil y Calzado",
@@ -1087,8 +1094,8 @@
    "inversion": 42000,
    "ganancia": 175000,
    "retorno": 4.2,
-   "foto": "oportunidades/negocios-gt-ep16-3.jpg",
-   "origen": "negocios-gt · episodio 16"
+   "origen": "negocios-gt · episodio 16",
+   "foto": "oportunidades/negocios-gt-ep16-3.jpg"
   },
   {
    "area": "Moda Circular, Textil y Calzado",
@@ -1099,8 +1106,8 @@
    "inversion": 25000,
    "ganancia": 155000,
    "retorno": 6.2,
-   "foto": "oportunidades/negocios-gt-ep16-4.jpg",
-   "origen": "negocios-gt · episodio 16"
+   "origen": "negocios-gt · episodio 16",
+   "foto": "oportunidades/negocios-gt-ep16-4.jpg"
   },
   {
    "area": "Moda Circular, Textil y Calzado",
@@ -1111,8 +1118,8 @@
    "inversion": 15000,
    "ganancia": 110000,
    "retorno": 7.3,
-   "foto": "oportunidades/negocios-gt-ep16-5.jpg",
-   "origen": "negocios-gt · episodio 16"
+   "origen": "negocios-gt · episodio 16",
+   "foto": "oportunidades/negocios-gt-ep16-5.jpg"
   },
   {
    "area": "Energía, Agua y Sostenibilidad Práctica",
@@ -1123,8 +1130,8 @@
    "inversion": 24000,
    "ganancia": 150000,
    "retorno": 6.2,
-   "foto": "oportunidades/negocios-gt-ep17-1.jpg",
-   "origen": "negocios-gt · episodio 17"
+   "origen": "negocios-gt · episodio 17",
+   "foto": "oportunidades/negocios-gt-ep17-1.jpg"
   },
   {
    "area": "Energía, Agua y Sostenibilidad Práctica",
@@ -1135,8 +1142,8 @@
    "inversion": 35000,
    "ganancia": 180000,
    "retorno": 5.1,
-   "foto": "oportunidades/negocios-gt-ep17-2.jpg",
-   "origen": "negocios-gt · episodio 17"
+   "origen": "negocios-gt · episodio 17",
+   "foto": "oportunidades/negocios-gt-ep17-2.jpg"
   },
   {
    "area": "Energía, Agua y Sostenibilidad Práctica",
@@ -1147,8 +1154,8 @@
    "inversion": 28000,
    "ganancia": 160000,
    "retorno": 5.7,
-   "foto": "oportunidades/negocios-gt-ep17-3.jpg",
-   "origen": "negocios-gt · episodio 17"
+   "origen": "negocios-gt · episodio 17",
+   "foto": "oportunidades/negocios-gt-ep17-3.jpg"
   },
   {
    "area": "Energía, Agua y Sostenibilidad Práctica",
@@ -1159,8 +1166,8 @@
    "inversion": 30000,
    "ganancia": 155000,
    "retorno": 5.2,
-   "foto": "oportunidades/negocios-gt-ep17-4.jpg",
-   "origen": "negocios-gt · episodio 17"
+   "origen": "negocios-gt · episodio 17",
+   "foto": "oportunidades/negocios-gt-ep17-4.jpg"
   },
   {
    "area": "Energía, Agua y Sostenibilidad Práctica",
@@ -1171,8 +1178,8 @@
    "inversion": 14000,
    "ganancia": 110000,
    "retorno": 7.9,
-   "foto": "oportunidades/negocios-gt-ep17-5.jpg",
-   "origen": "negocios-gt · episodio 17"
+   "origen": "negocios-gt · episodio 17",
+   "foto": "oportunidades/negocios-gt-ep17-5.jpg"
   },
   {
    "area": "Servicios para la Diáspora Guatemalteca en EE. UU.",
@@ -1183,8 +1190,8 @@
    "inversion": 10000,
    "ganancia": 165000,
    "retorno": 16.5,
-   "foto": "oportunidades/negocios-gt-ep18-1.jpg",
-   "origen": "negocios-gt · episodio 18"
+   "origen": "negocios-gt · episodio 18",
+   "foto": "oportunidades/negocios-gt-ep18-1.jpg"
   },
   {
    "area": "Servicios para la Diáspora Guatemalteca en EE. UU.",
@@ -1195,8 +1202,8 @@
    "inversion": 12000,
    "ganancia": 140000,
    "retorno": 11.7,
-   "foto": "oportunidades/negocios-gt-ep18-2.jpg",
-   "origen": "negocios-gt · episodio 18"
+   "origen": "negocios-gt · episodio 18",
+   "foto": "oportunidades/negocios-gt-ep18-2.jpg"
   },
   {
    "area": "Servicios para la Diáspora Guatemalteca en EE. UU.",
@@ -1207,8 +1214,8 @@
    "inversion": 15000,
    "ganancia": 170000,
    "retorno": 11.3,
-   "foto": "oportunidades/negocios-gt-ep18-3.jpg",
-   "origen": "negocios-gt · episodio 18"
+   "origen": "negocios-gt · episodio 18",
+   "foto": "oportunidades/negocios-gt-ep18-3.jpg"
   },
   {
    "area": "Servicios para la Diáspora Guatemalteca en EE. UU.",
@@ -1219,8 +1226,8 @@
    "inversion": 16000,
    "ganancia": 135000,
    "retorno": 8.4,
-   "foto": "oportunidades/negocios-gt-ep18-4.jpg",
-   "origen": "negocios-gt · episodio 18"
+   "origen": "negocios-gt · episodio 18",
+   "foto": "oportunidades/negocios-gt-ep18-4.jpg"
   },
   {
    "area": "Servicios para la Diáspora Guatemalteca en EE. UU.",
@@ -1231,8 +1238,8 @@
    "inversion": 14000,
    "ganancia": 125000,
    "retorno": 8.9,
-   "foto": "oportunidades/negocios-gt-ep18-5.jpg",
-   "origen": "negocios-gt · episodio 18"
+   "origen": "negocios-gt · episodio 18",
+   "foto": "oportunidades/negocios-gt-ep18-5.jpg"
   },
   {
    "area": "Deporte, Bienestar y Tiempo Libre",
@@ -1243,8 +1250,8 @@
    "inversion": 14000,
    "ganancia": 120000,
    "retorno": 8.6,
-   "foto": "oportunidades/negocios-gt-ep19-1.jpg",
-   "origen": "negocios-gt · episodio 19"
+   "origen": "negocios-gt · episodio 19",
+   "foto": "oportunidades/negocios-gt-ep19-1.jpg"
   },
   {
    "area": "Deporte, Bienestar y Tiempo Libre",
@@ -1255,8 +1262,8 @@
    "inversion": 26000,
    "ganancia": 145000,
    "retorno": 5.6,
-   "foto": "oportunidades/negocios-gt-ep19-2.jpg",
-   "origen": "negocios-gt · episodio 19"
+   "origen": "negocios-gt · episodio 19",
+   "foto": "oportunidades/negocios-gt-ep19-2.jpg"
   },
   {
    "area": "Deporte, Bienestar y Tiempo Libre",
@@ -1267,8 +1274,8 @@
    "inversion": 38000,
    "ganancia": 175000,
    "retorno": 4.6,
-   "foto": "oportunidades/negocios-gt-ep19-3.jpg",
-   "origen": "negocios-gt · episodio 19"
+   "origen": "negocios-gt · episodio 19",
+   "foto": "oportunidades/negocios-gt-ep19-3.jpg"
   },
   {
    "area": "Deporte, Bienestar y Tiempo Libre",
@@ -1279,8 +1286,8 @@
    "inversion": 48000,
    "ganancia": 165000,
    "retorno": 3.4,
-   "foto": "oportunidades/negocios-gt-ep19-4.jpg",
-   "origen": "negocios-gt · episodio 19"
+   "origen": "negocios-gt · episodio 19",
+   "foto": "oportunidades/negocios-gt-ep19-4.jpg"
   },
   {
    "area": "Deporte, Bienestar y Tiempo Libre",
@@ -1291,8 +1298,8 @@
    "inversion": 12000,
    "ganancia": 130000,
    "retorno": 10.8,
-   "foto": "oportunidades/negocios-gt-ep19-5.jpg",
-   "origen": "negocios-gt · episodio 19"
+   "origen": "negocios-gt · episodio 19",
+   "foto": "oportunidades/negocios-gt-ep19-5.jpg"
   },
   {
    "area": "Infancia, Familia y Padres Ocupados",
@@ -1303,8 +1310,8 @@
    "inversion": 11000,
    "ganancia": 100000,
    "retorno": 9.1,
-   "foto": "oportunidades/negocios-gt-ep20-1.jpg",
-   "origen": "negocios-gt · episodio 20"
+   "origen": "negocios-gt · episodio 20",
+   "foto": "oportunidades/negocios-gt-ep20-1.jpg"
   },
   {
    "area": "Infancia, Familia y Padres Ocupados",
@@ -1315,8 +1322,8 @@
    "inversion": 24000,
    "ganancia": 130000,
    "retorno": 5.4,
-   "foto": "oportunidades/negocios-gt-ep20-2.jpg",
-   "origen": "negocios-gt · episodio 20"
+   "origen": "negocios-gt · episodio 20",
+   "foto": "oportunidades/negocios-gt-ep20-2.jpg"
   },
   {
    "area": "Infancia, Familia y Padres Ocupados",
@@ -1327,8 +1334,8 @@
    "inversion": 16000,
    "ganancia": 135000,
    "retorno": 8.4,
-   "foto": "oportunidades/negocios-gt-ep20-3.jpg",
-   "origen": "negocios-gt · episodio 20"
+   "origen": "negocios-gt · episodio 20",
+   "foto": "oportunidades/negocios-gt-ep20-3.jpg"
   },
   {
    "area": "Infancia, Familia y Padres Ocupados",
@@ -1339,8 +1346,8 @@
    "inversion": 10000,
    "ganancia": 115000,
    "retorno": 11.5,
-   "foto": "oportunidades/negocios-gt-ep20-4.jpg",
-   "origen": "negocios-gt · episodio 20"
+   "origen": "negocios-gt · episodio 20",
+   "foto": "oportunidades/negocios-gt-ep20-4.jpg"
   },
   {
    "area": "Infancia, Familia y Padres Ocupados",
@@ -1351,8 +1358,8 @@
    "inversion": 60000,
    "ganancia": 195000,
    "retorno": 3.2,
-   "foto": "oportunidades/negocios-gt-ep20-5.jpg",
-   "origen": "negocios-gt · episodio 20"
+   "origen": "negocios-gt · episodio 20",
+   "foto": "oportunidades/negocios-gt-ep20-5.jpg"
   },
   {
    "area": "Comercio Exterior y Exportación Artesanal",
@@ -1363,8 +1370,8 @@
    "inversion": 18000,
    "ganancia": 140000,
    "retorno": 7.8,
-   "foto": "oportunidades/negocios-gt-ep21-1.jpg",
-   "origen": "negocios-gt · episodio 21"
+   "origen": "negocios-gt · episodio 21",
+   "foto": "oportunidades/negocios-gt-ep21-1.jpg"
   },
   {
    "area": "Comercio Exterior y Exportación Artesanal",
@@ -1375,8 +1382,8 @@
    "inversion": 30000,
    "ganancia": 165000,
    "retorno": 5.5,
-   "foto": "oportunidades/negocios-gt-ep21-2.jpg",
-   "origen": "negocios-gt · episodio 21"
+   "origen": "negocios-gt · episodio 21",
+   "foto": "oportunidades/negocios-gt-ep21-2.jpg"
   },
   {
    "area": "Comercio Exterior y Exportación Artesanal",
@@ -1387,8 +1394,8 @@
    "inversion": 20000,
    "ganancia": 135000,
    "retorno": 6.8,
-   "foto": "oportunidades/negocios-gt-ep21-3.jpg",
-   "origen": "negocios-gt · episodio 21"
+   "origen": "negocios-gt · episodio 21",
+   "foto": "oportunidades/negocios-gt-ep21-3.jpg"
   },
   {
    "area": "Comercio Exterior y Exportación Artesanal",
@@ -1399,8 +1406,8 @@
    "inversion": 8000,
    "ganancia": 115000,
    "retorno": 14.4,
-   "foto": "oportunidades/negocios-gt-ep21-4.jpg",
-   "origen": "negocios-gt · episodio 21"
+   "origen": "negocios-gt · episodio 21",
+   "foto": "oportunidades/negocios-gt-ep21-4.jpg"
   },
   {
    "area": "Comercio Exterior y Exportación Artesanal",
@@ -1411,8 +1418,8 @@
    "inversion": 25000,
    "ganancia": 155000,
    "retorno": 6.2,
-   "foto": "oportunidades/negocios-gt-ep21-5.jpg",
-   "origen": "negocios-gt · episodio 21"
+   "origen": "negocios-gt · episodio 21",
+   "foto": "oportunidades/negocios-gt-ep21-5.jpg"
   },
   {
    "area": "Mantenimiento Industrial y Comercial",
@@ -1423,8 +1430,8 @@
    "inversion": 35000,
    "ganancia": 190000,
    "retorno": 5.4,
-   "foto": "oportunidades/negocios-gt-ep22-1.jpg",
-   "origen": "negocios-gt · episodio 22"
+   "origen": "negocios-gt · episodio 22",
+   "foto": "oportunidades/negocios-gt-ep22-1.jpg"
   },
   {
    "area": "Mantenimiento Industrial y Comercial",
@@ -1435,8 +1442,8 @@
    "inversion": 55000,
    "ganancia": 220000,
    "retorno": 4.0,
-   "foto": "oportunidades/negocios-gt-ep22-2.jpg",
-   "origen": "negocios-gt · episodio 22"
+   "origen": "negocios-gt · episodio 22",
+   "foto": "oportunidades/negocios-gt-ep22-2.jpg"
   },
   {
    "area": "Mantenimiento Industrial y Comercial",
@@ -1447,8 +1454,8 @@
    "inversion": 26000,
    "ganancia": 175000,
    "retorno": 6.7,
-   "foto": "oportunidades/negocios-gt-ep22-3.jpg",
-   "origen": "negocios-gt · episodio 22"
+   "origen": "negocios-gt · episodio 22",
+   "foto": "oportunidades/negocios-gt-ep22-3.jpg"
   },
   {
    "area": "Mantenimiento Industrial y Comercial",
@@ -1459,8 +1466,8 @@
    "inversion": 28000,
    "ganancia": 150000,
    "retorno": 5.4,
-   "foto": "oportunidades/negocios-gt-ep22-4.jpg",
-   "origen": "negocios-gt · episodio 22"
+   "origen": "negocios-gt · episodio 22",
+   "foto": "oportunidades/negocios-gt-ep22-4.jpg"
   },
   {
    "area": "Mantenimiento Industrial y Comercial",
@@ -1471,8 +1478,8 @@
    "inversion": 22000,
    "ganancia": 165000,
    "retorno": 7.5,
-   "foto": "oportunidades/negocios-gt-ep22-5.jpg",
-   "origen": "negocios-gt · episodio 22"
+   "origen": "negocios-gt · episodio 22",
+   "foto": "oportunidades/negocios-gt-ep22-5.jpg"
   },
   {
    "area": "Inmobiliaria y Propiedades",
@@ -1483,8 +1490,8 @@
    "inversion": 45000,
    "ganancia": 195000,
    "retorno": 4.3,
-   "foto": "oportunidades/negocios-gt-ep23-1.jpg",
-   "origen": "negocios-gt · episodio 23"
+   "origen": "negocios-gt · episodio 23",
+   "foto": "oportunidades/negocios-gt-ep23-1.jpg"
   },
   {
    "area": "Inmobiliaria y Propiedades",
@@ -1495,8 +1502,8 @@
    "inversion": 12000,
    "ganancia": 130000,
    "retorno": 10.8,
-   "foto": "oportunidades/negocios-gt-ep23-2.jpg",
-   "origen": "negocios-gt · episodio 23"
+   "origen": "negocios-gt · episodio 23",
+   "foto": "oportunidades/negocios-gt-ep23-2.jpg"
   },
   {
    "area": "Inmobiliaria y Propiedades",
@@ -1507,8 +1514,8 @@
    "inversion": 18000,
    "ganancia": 155000,
    "retorno": 8.6,
-   "foto": "oportunidades/negocios-gt-ep23-3.jpg",
-   "origen": "negocios-gt · episodio 23"
+   "origen": "negocios-gt · episodio 23",
+   "foto": "oportunidades/negocios-gt-ep23-3.jpg"
   },
   {
    "area": "Inmobiliaria y Propiedades",
@@ -1519,8 +1526,8 @@
    "inversion": 26000,
    "ganancia": 150000,
    "retorno": 5.8,
-   "foto": "oportunidades/negocios-gt-ep23-4.jpg",
-   "origen": "negocios-gt · episodio 23"
+   "origen": "negocios-gt · episodio 23",
+   "foto": "oportunidades/negocios-gt-ep23-4.jpg"
   },
   {
    "area": "Inmobiliaria y Propiedades",
@@ -1531,8 +1538,8 @@
    "inversion": 10000,
    "ganancia": 145000,
    "retorno": 14.5,
-   "foto": "oportunidades/negocios-gt-ep23-5.jpg",
-   "origen": "negocios-gt · episodio 23"
+   "origen": "negocios-gt · episodio 23",
+   "foto": "oportunidades/negocios-gt-ep23-5.jpg"
   },
   {
    "area": "Belleza, Estética y Cuidado Personal Moderno",
@@ -1543,8 +1550,8 @@
    "inversion": 25000,
    "ganancia": 160000,
    "retorno": 6.4,
-   "foto": "oportunidades/negocios-gt-ep24-1.jpg",
-   "origen": "negocios-gt · episodio 24"
+   "origen": "negocios-gt · episodio 24",
+   "foto": "oportunidades/negocios-gt-ep24-1.jpg"
   },
   {
    "area": "Belleza, Estética y Cuidado Personal Moderno",
@@ -1555,8 +1562,8 @@
    "inversion": 10000,
    "ganancia": 115000,
    "retorno": 11.5,
-   "foto": "oportunidades/negocios-gt-ep24-2.jpg",
-   "origen": "negocios-gt · episodio 24"
+   "origen": "negocios-gt · episodio 24",
+   "foto": "oportunidades/negocios-gt-ep24-2.jpg"
   },
   {
    "area": "Belleza, Estética y Cuidado Personal Moderno",
@@ -1567,8 +1574,8 @@
    "inversion": 22000,
    "ganancia": 140000,
    "retorno": 6.4,
-   "foto": "oportunidades/negocios-gt-ep24-3.jpg",
-   "origen": "negocios-gt · episodio 24"
+   "origen": "negocios-gt · episodio 24",
+   "foto": "oportunidades/negocios-gt-ep24-3.jpg"
   },
   {
    "area": "Belleza, Estética y Cuidado Personal Moderno",
@@ -1579,8 +1586,8 @@
    "inversion": 38000,
    "ganancia": 180000,
    "retorno": 4.7,
-   "foto": "oportunidades/negocios-gt-ep24-4.jpg",
-   "origen": "negocios-gt · episodio 24"
+   "origen": "negocios-gt · episodio 24",
+   "foto": "oportunidades/negocios-gt-ep24-4.jpg"
   },
   {
    "area": "Belleza, Estética y Cuidado Personal Moderno",
@@ -1591,8 +1598,8 @@
    "inversion": 16000,
    "ganancia": 110000,
    "retorno": 6.9,
-   "foto": "oportunidades/negocios-gt-ep24-5.jpg",
-   "origen": "negocios-gt · episodio 24"
+   "origen": "negocios-gt · episodio 24",
+   "foto": "oportunidades/negocios-gt-ep24-5.jpg"
   },
   {
    "area": "Oficios Técnicos Modernizados",
@@ -1603,8 +1610,8 @@
    "inversion": 18000,
    "ganancia": 165000,
    "retorno": 9.2,
-   "foto": "oportunidades/negocios-gt-ep25-1.jpg",
-   "origen": "negocios-gt · episodio 25"
+   "origen": "negocios-gt · episodio 25",
+   "foto": "oportunidades/negocios-gt-ep25-1.jpg"
   },
   {
    "area": "Oficios Técnicos Modernizados",
@@ -1615,8 +1622,8 @@
    "inversion": 42000,
    "ganancia": 195000,
    "retorno": 4.6,
-   "foto": "oportunidades/negocios-gt-ep25-2.jpg",
-   "origen": "negocios-gt · episodio 25"
+   "origen": "negocios-gt · episodio 25",
+   "foto": "oportunidades/negocios-gt-ep25-2.jpg"
   },
   {
    "area": "Oficios Técnicos Modernizados",
@@ -1627,8 +1634,8 @@
    "inversion": 22000,
    "ganancia": 160000,
    "retorno": 7.3,
-   "foto": "oportunidades/negocios-gt-ep25-3.jpg",
-   "origen": "negocios-gt · episodio 25"
+   "origen": "negocios-gt · episodio 25",
+   "foto": "oportunidades/negocios-gt-ep25-3.jpg"
   },
   {
    "area": "Oficios Técnicos Modernizados",
@@ -1639,8 +1646,8 @@
    "inversion": 20000,
    "ganancia": 145000,
    "retorno": 7.2,
-   "foto": "oportunidades/negocios-gt-ep25-4.jpg",
-   "origen": "negocios-gt · episodio 25"
+   "origen": "negocios-gt · episodio 25",
+   "foto": "oportunidades/negocios-gt-ep25-4.jpg"
   },
   {
    "area": "Oficios Técnicos Modernizados",
@@ -1651,8 +1658,8 @@
    "inversion": 14000,
    "ganancia": 115000,
    "retorno": 8.2,
-   "foto": "oportunidades/negocios-gt-ep25-5.jpg",
-   "origen": "negocios-gt · episodio 25"
+   "origen": "negocios-gt · episodio 25",
+   "foto": "oportunidades/negocios-gt-ep25-5.jpg"
   },
   {
    "area": "Economía Creativa y Contenido Local",
@@ -1663,8 +1670,8 @@
    "inversion": 38000,
    "ganancia": 170000,
    "retorno": 4.5,
-   "foto": "oportunidades/negocios-gt-ep26-1.jpg",
-   "origen": "negocios-gt · episodio 26"
+   "origen": "negocios-gt · episodio 26",
+   "foto": "oportunidades/negocios-gt-ep26-1.jpg"
   },
   {
    "area": "Economía Creativa y Contenido Local",
@@ -1675,8 +1682,8 @@
    "inversion": 18000,
    "ganancia": 155000,
    "retorno": 8.6,
-   "foto": "oportunidades/negocios-gt-ep26-2.jpg",
-   "origen": "negocios-gt · episodio 26"
+   "origen": "negocios-gt · episodio 26",
+   "foto": "oportunidades/negocios-gt-ep26-2.jpg"
   },
   {
    "area": "Economía Creativa y Contenido Local",
@@ -1687,8 +1694,8 @@
    "inversion": 10000,
    "ganancia": 120000,
    "retorno": 12.0,
-   "foto": "oportunidades/negocios-gt-ep26-3.jpg",
-   "origen": "negocios-gt · episodio 26"
+   "origen": "negocios-gt · episodio 26",
+   "foto": "oportunidades/negocios-gt-ep26-3.jpg"
   },
   {
    "area": "Economía Creativa y Contenido Local",
@@ -1699,8 +1706,8 @@
    "inversion": 24000,
    "ganancia": 135000,
    "retorno": 5.6,
-   "foto": "oportunidades/negocios-gt-ep26-4.jpg",
-   "origen": "negocios-gt · episodio 26"
+   "origen": "negocios-gt · episodio 26",
+   "foto": "oportunidades/negocios-gt-ep26-4.jpg"
   },
   {
    "area": "Economía Creativa y Contenido Local",
@@ -1711,8 +1718,8 @@
    "inversion": 28000,
    "ganancia": 160000,
    "retorno": 5.7,
-   "foto": "oportunidades/negocios-gt-ep26-5.jpg",
-   "origen": "negocios-gt · episodio 26"
+   "origen": "negocios-gt · episodio 26",
+   "foto": "oportunidades/negocios-gt-ep26-5.jpg"
   },
   {
    "area": "Oportunidades en Departamentos y Ciudades Intermedias",
@@ -1723,8 +1730,8 @@
    "inversion": 48000,
    "ganancia": 180000,
    "retorno": 3.8,
-   "foto": "oportunidades/negocios-gt-ep27-1.jpg",
-   "origen": "negocios-gt · episodio 27"
+   "origen": "negocios-gt · episodio 27",
+   "foto": "oportunidades/negocios-gt-ep27-1.jpg"
   },
   {
    "area": "Oportunidades en Departamentos y Ciudades Intermedias",
@@ -1735,8 +1742,8 @@
    "inversion": 85000,
    "ganancia": 235000,
    "retorno": 2.8,
-   "foto": "oportunidades/negocios-gt-ep27-2.jpg",
-   "origen": "negocios-gt · episodio 27"
+   "origen": "negocios-gt · episodio 27",
+   "foto": "oportunidades/negocios-gt-ep27-2.jpg"
   },
   {
    "area": "Oportunidades en Departamentos y Ciudades Intermedias",
@@ -1747,8 +1754,8 @@
    "inversion": 22000,
    "ganancia": 135000,
    "retorno": 6.1,
-   "foto": "oportunidades/negocios-gt-ep27-3.jpg",
-   "origen": "negocios-gt · episodio 27"
+   "origen": "negocios-gt · episodio 27",
+   "foto": "oportunidades/negocios-gt-ep27-3.jpg"
   },
   {
    "area": "Oportunidades en Departamentos y Ciudades Intermedias",
@@ -1759,8 +1766,8 @@
    "inversion": 40000,
    "ganancia": 165000,
    "retorno": 4.1,
-   "foto": "oportunidades/negocios-gt-ep27-4.jpg",
-   "origen": "negocios-gt · episodio 27"
+   "origen": "negocios-gt · episodio 27",
+   "foto": "oportunidades/negocios-gt-ep27-4.jpg"
   },
   {
    "area": "Oportunidades en Departamentos y Ciudades Intermedias",
@@ -1771,8 +1778,8 @@
    "inversion": 26000,
    "ganancia": 155000,
    "retorno": 6.0,
-   "foto": "oportunidades/negocios-gt-ep27-5.jpg",
-   "origen": "negocios-gt · episodio 27"
+   "origen": "negocios-gt · episodio 27",
+   "foto": "oportunidades/negocios-gt-ep27-5.jpg"
   },
   {
    "area": "Seguridad, Prevención y Protección",
@@ -1783,8 +1790,8 @@
    "inversion": 16000,
    "ganancia": 140000,
    "retorno": 8.8,
-   "foto": "oportunidades/negocios-gt-ep28-1.jpg",
-   "origen": "negocios-gt · episodio 28"
+   "origen": "negocios-gt · episodio 28",
+   "foto": "oportunidades/negocios-gt-ep28-1.jpg"
   },
   {
    "area": "Seguridad, Prevención y Protección",
@@ -1795,8 +1802,8 @@
    "inversion": 15000,
    "ganancia": 135000,
    "retorno": 9.0,
-   "foto": "oportunidades/negocios-gt-ep28-2.jpg",
-   "origen": "negocios-gt · episodio 28"
+   "origen": "negocios-gt · episodio 28",
+   "foto": "oportunidades/negocios-gt-ep28-2.jpg"
   },
   {
    "area": "Seguridad, Prevención y Protección",
@@ -1807,8 +1814,8 @@
    "inversion": 20000,
    "ganancia": 150000,
    "retorno": 7.5,
-   "foto": "oportunidades/negocios-gt-ep28-3.jpg",
-   "origen": "negocios-gt · episodio 28"
+   "origen": "negocios-gt · episodio 28",
+   "foto": "oportunidades/negocios-gt-ep28-3.jpg"
   },
   {
    "area": "Seguridad, Prevención y Protección",
@@ -1819,8 +1826,8 @@
    "inversion": 10000,
    "ganancia": 120000,
    "retorno": 12.0,
-   "foto": "oportunidades/negocios-gt-ep28-4.jpg",
-   "origen": "negocios-gt · episodio 28"
+   "origen": "negocios-gt · episodio 28",
+   "foto": "oportunidades/negocios-gt-ep28-4.jpg"
   },
   {
    "area": "Seguridad, Prevención y Protección",
@@ -1831,8 +1838,8 @@
    "inversion": 14000,
    "ganancia": 125000,
    "retorno": 8.9,
-   "foto": "oportunidades/negocios-gt-ep28-5.jpg",
-   "origen": "negocios-gt · episodio 28"
+   "origen": "negocios-gt · episodio 28",
+   "foto": "oportunidades/negocios-gt-ep28-5.jpg"
   },
   {
    "area": "Negocios de Bajo Capital (Menos de Q15,000)",
@@ -1843,8 +1850,8 @@
    "inversion": 8500,
    "ganancia": 105000,
    "retorno": 12.4,
-   "foto": "oportunidades/negocios-gt-ep29-1.jpg",
-   "origen": "negocios-gt · episodio 29"
+   "origen": "negocios-gt · episodio 29",
+   "foto": "oportunidades/negocios-gt-ep29-1.jpg"
   },
   {
    "area": "Negocios de Bajo Capital (Menos de Q15,000)",
@@ -1855,8 +1862,8 @@
    "inversion": 6500,
    "ganancia": 95000,
    "retorno": 14.6,
-   "foto": "oportunidades/negocios-gt-ep29-2.jpg",
-   "origen": "negocios-gt · episodio 29"
+   "origen": "negocios-gt · episodio 29",
+   "foto": "oportunidades/negocios-gt-ep29-2.jpg"
   },
   {
    "area": "Negocios de Bajo Capital (Menos de Q15,000)",
@@ -1867,8 +1874,8 @@
    "inversion": 11000,
    "ganancia": 115000,
    "retorno": 10.5,
-   "foto": "oportunidades/negocios-gt-ep29-3.jpg",
-   "origen": "negocios-gt · episodio 29"
+   "origen": "negocios-gt · episodio 29",
+   "foto": "oportunidades/negocios-gt-ep29-3.jpg"
   },
   {
    "area": "Negocios de Bajo Capital (Menos de Q15,000)",
@@ -1879,8 +1886,8 @@
    "inversion": 12000,
    "ganancia": 120000,
    "retorno": 10.0,
-   "foto": "oportunidades/negocios-gt-ep29-4.jpg",
-   "origen": "negocios-gt · episodio 29"
+   "origen": "negocios-gt · episodio 29",
+   "foto": "oportunidades/negocios-gt-ep29-4.jpg"
   },
   {
    "area": "Negocios de Bajo Capital (Menos de Q15,000)",
@@ -1891,8 +1898,8 @@
    "inversion": 7000,
    "ganancia": 110000,
    "retorno": 15.7,
-   "foto": "oportunidades/negocios-gt-ep29-5.jpg",
-   "origen": "negocios-gt · episodio 29"
+   "origen": "negocios-gt · episodio 29",
+   "foto": "oportunidades/negocios-gt-ep29-5.jpg"
   },
   {
    "area": "Tendencias del Futuro Próximo en Guatemala",
@@ -1903,8 +1910,8 @@
    "inversion": 28000,
    "ganancia": 175000,
    "retorno": 6.2,
-   "foto": "oportunidades/negocios-gt-ep30-1.jpg",
-   "origen": "negocios-gt · episodio 30"
+   "origen": "negocios-gt · episodio 30",
+   "foto": "oportunidades/negocios-gt-ep30-1.jpg"
   },
   {
    "area": "Tendencias del Futuro Próximo en Guatemala",
@@ -1915,8 +1922,8 @@
    "inversion": 22000,
    "ganancia": 155000,
    "retorno": 7.0,
-   "foto": "oportunidades/negocios-gt-ep30-2.jpg",
-   "origen": "negocios-gt · episodio 30"
+   "origen": "negocios-gt · episodio 30",
+   "foto": "oportunidades/negocios-gt-ep30-2.jpg"
   },
   {
    "area": "Tendencias del Futuro Próximo en Guatemala",
@@ -1927,8 +1934,8 @@
    "inversion": 50000,
    "ganancia": 195000,
    "retorno": 3.9,
-   "foto": "oportunidades/negocios-gt-ep30-3.jpg",
-   "origen": "negocios-gt · episodio 30"
+   "origen": "negocios-gt · episodio 30",
+   "foto": "oportunidades/negocios-gt-ep30-3.jpg"
   },
   {
    "area": "Tendencias del Futuro Próximo en Guatemala",
@@ -1939,8 +1946,8 @@
    "inversion": 18000,
    "ganancia": 145000,
    "retorno": 8.1,
-   "foto": "oportunidades/negocios-gt-ep30-4.jpg",
-   "origen": "negocios-gt · episodio 30"
+   "origen": "negocios-gt · episodio 30",
+   "foto": "oportunidades/negocios-gt-ep30-4.jpg"
   },
   {
    "area": "Tendencias del Futuro Próximo en Guatemala",
@@ -1951,8 +1958,8 @@
    "inversion": 10000,
    "ganancia": 165000,
    "retorno": 16.5,
-   "foto": "oportunidades/negocios-gt-ep30-5.jpg",
-   "origen": "negocios-gt · episodio 30"
+   "origen": "negocios-gt · episodio 30",
+   "foto": "oportunidades/negocios-gt-ep30-5.jpg"
   }
  ]
 }

@@ -97,18 +97,18 @@
     <div class="brand">
       <div class="logo">GT</div>
       <div>
-        <h1>Oportunidades de negocio en Guatemala</h1>
-        <p>Repositorio abierto · cifras en quetzales · 30 áreas de negocio</p>
+        <h1 id="titulo">Oportunidades de negocio en Guatemala</h1>
+        <p id="sub">Repositorio abierto · cifras en quetzales · 30 áreas de negocio</p>
       </div>
     </div>
-    <a class="btn" href="https://wa.me/50237648910" target="_blank" rel="noopener">Pedir un plan ▶</a>
+    <a class="btn" data-wa href="https://wa.me/50237648910" target="_blank" rel="noopener">Pedir un plan ▶</a>
   </div>
 </header>
 
 <main class="wrap">
   <section class="hero">
     <h2>Todas las oportunidades, en un solo lugar</h2>
-    <p>Las 150 ideas de negocio de la serie, con inversión inicial, ganancia estimada del año 1 y el
+    <p id="hero">Las 150 ideas de negocio de la serie, con inversión inicial, ganancia estimada del año 1 y el
       problema de mercado que resuelven. Cada episodio las explica en video vertical con voz y fotografías.</p>
 
     <div class="aviso">
@@ -118,7 +118,7 @@
           oportunidad del repositorio, o la <b>página web</b> del negocio que se haya publicitado.</p>
       </div>
       <div class="acciones">
-        <a class="btn wa" id="waAdmin" href="https://wa.me/50237648910" target="_blank" rel="noopener">
+        <a class="btn wa" id="waAdmin" data-wa href="https://wa.me/50237648910" target="_blank" rel="noopener">
           Escribir al administrador · 3764 8910</a>
       </div>
     </div>
@@ -143,28 +143,29 @@
       proceso operativo, precios, clientes objetivo y un plan de arranque por semanas.</p>
     <ol class="pasos">
       <li>Identifica en el repositorio la oportunidad que te interesa.</li>
-      <li>Escríbele al administrador (3764 8910) con el nombre de la oportunidad.</li>
+      <li>Escríbele al administrador (<span id="tel">3764 8910</span>) con el nombre de la oportunidad.</li>
       <li>Recibe el plan de negocios detallado o la página web del negocio.</li>
     </ol>
-    <a class="btn wa" href="https://wa.me/50237648910" target="_blank" rel="noopener">Solicitar por WhatsApp</a>
+    <a class="btn wa" data-wa href="https://wa.me/50237648910" target="_blank" rel="noopener">Solicitar por WhatsApp</a>
   </section>
 </main>
 
 <footer>
-  <div class="wrap">Cifras en quetzales, proyecciones ilustrativas para micro y pequeña empresa en Guatemala.</div>
+  <div class="wrap" id="pie">Cifras en quetzales, proyecciones ilustrativas para micro y pequeña empresa en Guatemala.</div>
 </footer>
 
 <script>
 "use strict";
-const ADMIN = "50237648910";
-const estado = { oportunidades: [], areas: [] };
+const estado = { oportunidades: [], areas: [], admin: "50237648910", moneda: "Q",
+                 monedaNombre: "quetzales", marcaWhatsapp: "Oportunidades de Negocio Guatemala",
+                 tel: "3764 8910" };
 const $ = (s) => document.querySelector(s);
-const q = new Intl.NumberFormat("es-GT");
+let q = new Intl.NumberFormat("es-GT");
 
-const waPlan = (titulo) => `https://wa.me/${ADMIN}?text=` + encodeURIComponent(
-  `Hola, vi en Oportunidades de Negocio Guatemala la oportunidad «${titulo}» y quiero un plan de negocios detallado.`);
-const waWeb = (titulo) => `https://wa.me/${ADMIN}?text=` + encodeURIComponent(
-  `Hola, vi en Oportunidades de Negocio Guatemala la oportunidad «${titulo}» y quiero la página web del negocio.`);
+const waPlan = (titulo) => `https://wa.me/${estado.admin}?text=` + encodeURIComponent(
+  `Hola, vi en ${estado.marcaWhatsapp} la oportunidad «${titulo}» y quiero un plan de negocios detallado.`);
+const waWeb = (titulo) => `https://wa.me/${estado.admin}?text=` + encodeURIComponent(
+  `Hola, vi en ${estado.marcaWhatsapp} la oportunidad «${titulo}» y quiero la página web del negocio.`);
 
 function tarjeta(o, indice) {
   const art = document.createElement("article");
@@ -180,8 +181,8 @@ function tarjeta(o, indice) {
       <h3>${o.titulo}</h3>
       <p class="problema">${o.brecha || ""}</p>
       <div class="cifras">
-        <div class="cifra">Inversión<b>Q${q.format(o.inversion)}</b></div>
-        <div class="cifra gan">Ganancia año 1<b>Q${q.format(o.ganancia)}</b></div>
+        <div class="cifra">Inversión<b>${estado.moneda}${q.format(o.inversion)}</b></div>
+        <div class="cifra gan">Ganancia año 1<b>${estado.moneda}${q.format(o.ganancia)}</b></div>
         <div class="cifra">Retorno<b>${o.retorno}x</b></div>
       </div>
       <div class="acciones">
@@ -219,6 +220,26 @@ async function cargar() {
     const datos = await r.json();
     estado.oportunidades = datos.oportunidades || [];
     estado.areas = datos.areas || [];
+    // país, moneda y contacto salen del JSON: la misma página sirve para cualquier país
+    estado.admin = datos.contacto || estado.admin;
+    estado.tel = datos.contacto_etiqueta || estado.tel;
+    estado.moneda = datos.moneda || estado.moneda;
+    estado.monedaNombre = datos.moneda_nombre || estado.monedaNombre;
+    estado.marcaWhatsapp = datos.marca_whatsapp || estado.marcaWhatsapp;
+    q = new Intl.NumberFormat(datos.locale || "es-GT");
+    const pais = datos.pais || "Guatemala";
+    const marca = datos.marca || "GT";
+    document.title = `Oportunidades de negocio en ${pais} · repositorio`;
+    const desc = document.querySelector('meta[name="description"]');
+    if (desc) desc.content = `Repositorio de oportunidades de negocio en ${pais}: ${datos.total} ideas con inversión inicial, ganancia estimada y el problema que resuelven.`;
+    $(".logo").textContent = marca;
+    $("#titulo").textContent = `Oportunidades de negocio en ${pais}`;
+    $("#sub").textContent = `Repositorio abierto · cifras en ${estado.monedaNombre} · ${estado.areas.length} áreas de negocio`;
+    $("#hero").textContent = `Las ${datos.total} ideas de negocio de la serie, con inversión inicial, ganancia estimada del año 1 y el problema de mercado que resuelven.`;
+    $("#pie").textContent = `Cifras en ${estado.monedaNombre}, proyecciones ilustrativas para micro y pequeña empresa en ${pais}.`;
+    $("#tel").textContent = estado.tel;
+    for (const a of document.querySelectorAll("a[data-wa]")) a.href = `https://wa.me/${estado.admin}`;
+    $("#waAdmin").textContent = `Escribir al administrador · ${estado.tel}`;
   } catch (e) {
     $("#vacio").hidden = false;
     $("#vacio").textContent = "No pude leer oportunidades.json: " + e.message;
