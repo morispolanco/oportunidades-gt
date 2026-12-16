@@ -119,18 +119,6 @@
     <h2>Todas las oportunidades, en un solo lugar</h2>
     <p id="hero">Las 150 ideas de negocio de la serie, con inversión inicial, ganancia estimada del año 1 y el
       problema de mercado que resuelven. Cada episodio las explica en video vertical con voz y fotografías.</p>
-
-    <div class="aviso">
-      <div>
-        <b>¿Quieres llevar una de estas oportunidades a la práctica?</b>
-        <p>Escríbele al administrador y pide un <b>plan de negocios detallado</b> de cualquier
-          oportunidad del repositorio, o la <b>landing page</b> del negocio que se haya publicitado.</p>
-      </div>
-      <div class="acciones">
-        <a class="btn wa" id="waAdmin" data-wa href="https://wa.me/50237648910" target="_blank" rel="noopener">
-          Escribir al administrador · +502 3764 8910</a>
-      </div>
-    </div>
   </section>
 
   <div class="filtros">
@@ -259,11 +247,10 @@ async function cargar() {
     $("#titulo").textContent = `Oportunidades de negocio en ${pais}`;
     $("#sub").textContent = `Repositorio abierto · cifras en ${estado.monedaNombre} · ${estado.areas.length} áreas de negocio`;
     $("#hero").textContent = `Las ${datos.total} ideas de negocio de la serie, con inversión inicial, ganancia estimada del año 1 y el problema de mercado que resuelven.`;
-    $("#pie").textContent = `Cifras en ${estado.monedaNombre}, proyecciones ilustrativas para micro y pequeña empresa en ${pais}. Las ideas se generaron con inteligencia artificial: no respondemos por el resultado de ponerlas en marcha.`;
+    $("#pie").textContent = `Cifras en ${estado.monedaNombre}, estimadas para micro y pequeña empresa en ${pais}. Ideas realistas, con fundamento real: las ordena y proyecta un sistema de inteligencia artificial. No respondemos por los resultados de ponerlas en marcha.`;
     $("#tel").textContent = estado.tel;
     for (const s of document.querySelectorAll(".pais")) s.textContent = pais;
     for (const a of document.querySelectorAll("a[data-wa]")) a.href = `https://wa.me/${estado.admin}`;
-    $("#waAdmin").textContent = `Escribir al administrador · ${estado.tel}`;
   } catch (e) {
     $("#vacio").hidden = false;
     $("#vacio").textContent = "No pude leer oportunidades.json: " + e.message;
