@@ -8,6 +8,11 @@
  "contacto_etiqueta": "+502 3764 8910",
  "marca_whatsapp": "Oportunidades de Negocio Guatemala",
  "plan_completo": "https://sites.google.com/view/stratplan-studio/",
+ "precios": {
+  "plan_completo": 250,
+  "landing": 750,
+  "paquete_5": 1200
+ },
  "total": 150,
  "areas": [
   {
@@ -174,7 +179,7 @@
    "origen": "negocios-gt · episodio 01",
    "foto": "oportunidades/negocios-gt-ep01-1.jpg",
    "plan": "planes/negocios-gt-ep01-1.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=1"
+   "plan_completo": null
   },
   {
    "area": "Servicios Técnicos Urbanos de Alta Demanda",
@@ -188,7 +193,7 @@
    "origen": "negocios-gt · episodio 01",
    "foto": "oportunidades/negocios-gt-ep01-2.jpg",
    "plan": "planes/negocios-gt-ep01-2.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=2"
+   "plan_completo": null
   },
   {
    "area": "Servicios Técnicos Urbanos de Alta Demanda",
@@ -202,7 +207,7 @@
    "origen": "negocios-gt · episodio 01",
    "foto": "oportunidades/negocios-gt-ep01-3.jpg",
    "plan": "planes/negocios-gt-ep01-3.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=3"
+   "plan_completo": null
   },
   {
    "area": "Servicios Técnicos Urbanos de Alta Demanda",
@@ -216,7 +221,7 @@
    "origen": "negocios-gt · episodio 01",
    "foto": "oportunidades/negocios-gt-ep01-4.jpg",
    "plan": "planes/negocios-gt-ep01-4.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=4"
+   "plan_completo": null
   },
   {
    "area": "Servicios Técnicos Urbanos de Alta Demanda",
@@ -230,7 +235,7 @@
    "origen": "negocios-gt · episodio 01",
    "foto": "oportunidades/negocios-gt-ep01-5.jpg",
    "plan": "planes/negocios-gt-ep01-5.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=5"
+   "plan_completo": null
   },
   {
    "area": "Mantenimiento Residencial Especializado",
@@ -244,7 +249,7 @@
    "origen": "negocios-gt · episodio 02",
    "foto": "oportunidades/negocios-gt-ep02-1.jpg",
    "plan": "planes/negocios-gt-ep02-1.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=6"
+   "plan_completo": null
   },
   {
    "area": "Mantenimiento Residencial Especializado",
@@ -258,7 +263,7 @@
    "origen": "negocios-gt · episodio 02",
    "foto": "oportunidades/negocios-gt-ep02-2.jpg",
    "plan": "planes/negocios-gt-ep02-2.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=7"
+   "plan_completo": null
   },
   {
    "area": "Mantenimiento Residencial Especializado",
@@ -272,7 +277,7 @@
    "origen": "negocios-gt · episodio 02",
    "foto": "oportunidades/negocios-gt-ep02-3.jpg",
    "plan": "planes/negocios-gt-ep02-3.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=8"
+   "plan_completo": null
   },
   {
    "area": "Mantenimiento Residencial Especializado",
@@ -286,7 +291,7 @@
    "origen": "negocios-gt · episodio 02",
    "foto": "oportunidades/negocios-gt-ep02-4.jpg",
    "plan": "planes/negocios-gt-ep02-4.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=9"
+   "plan_completo": null
   },
   {
    "area": "Mantenimiento Residencial Especializado",
@@ -300,7 +305,7 @@
    "origen": "negocios-gt · episodio 02",
    "foto": "oportunidades/negocios-gt-ep02-5.jpg",
    "plan": "planes/negocios-gt-ep02-5.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=10"
+   "plan_completo": null
   },
   {
    "area": "Agroindustria y Valor Agregado Rural",
@@ -314,7 +319,7 @@
    "origen": "negocios-gt · episodio 03",
    "foto": "oportunidades/negocios-gt-ep03-1.jpg",
    "plan": "planes/negocios-gt-ep03-1.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=11"
+   "plan_completo": null
   },
   {
    "area": "Agroindustria y Valor Agregado Rural",
@@ -328,7 +333,7 @@
    "origen": "negocios-gt · episodio 03",
    "foto": "oportunidades/negocios-gt-ep03-2.jpg",
    "plan": "planes/negocios-gt-ep03-2.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=12"
+   "plan_completo": null
   },
   {
    "area": "Agroindustria y Valor Agregado Rural",
@@ -342,7 +347,7 @@
    "origen": "negocios-gt · episodio 03",
    "foto": "oportunidades/negocios-gt-ep03-3.jpg",
    "plan": "planes/negocios-gt-ep03-3.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=13"
+   "plan_completo": null
   },
   {
    "area": "Agroindustria y Valor Agregado Rural",
@@ -356,7 +361,7 @@
    "origen": "negocios-gt · episodio 03",
    "foto": "oportunidades/negocios-gt-ep03-4.jpg",
    "plan": "planes/negocios-gt-ep03-4.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=14"
+   "plan_completo": null
   },
   {
    "area": "Agroindustria y Valor Agregado Rural",
@@ -370,7 +375,7 @@
    "origen": "negocios-gt · episodio 03",
    "foto": "oportunidades/negocios-gt-ep03-5.jpg",
    "plan": "planes/negocios-gt-ep03-5.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=15"
+   "plan_completo": null
   },
   {
    "area": "Economía de Mascotas en Crecimiento",
@@ -384,7 +389,7 @@
    "origen": "negocios-gt · episodio 04",
    "foto": "oportunidades/negocios-gt-ep04-1.jpg",
    "plan": "planes/negocios-gt-ep04-1.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=16"
+   "plan_completo": null
   },
   {
    "area": "Economía de Mascotas en Crecimiento",
@@ -398,7 +403,7 @@
    "origen": "negocios-gt · episodio 04",
    "foto": "oportunidades/negocios-gt-ep04-2.jpg",
    "plan": "planes/negocios-gt-ep04-2.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=17"
+   "plan_completo": null
   },
   {
    "area": "Economía de Mascotas en Crecimiento",
@@ -412,7 +417,7 @@
    "origen": "negocios-gt · episodio 04",
    "foto": "oportunidades/negocios-gt-ep04-3.jpg",
    "plan": "planes/negocios-gt-ep04-3.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=18"
+   "plan_completo": null
   },
   {
    "area": "Economía de Mascotas en Crecimiento",
@@ -426,7 +431,7 @@
    "origen": "negocios-gt · episodio 04",
    "foto": "oportunidades/negocios-gt-ep04-4.jpg",
    "plan": "planes/negocios-gt-ep04-4.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=19"
+   "plan_completo": null
   },
   {
    "area": "Economía de Mascotas en Crecimiento",
@@ -440,7 +445,7 @@
    "origen": "negocios-gt · episodio 04",
    "foto": "oportunidades/negocios-gt-ep04-5.jpg",
    "plan": "planes/negocios-gt-ep04-5.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=20"
+   "plan_completo": null
   },
   {
    "area": "Turismo Experiencial y Airbnb",
@@ -454,7 +459,7 @@
    "origen": "negocios-gt · episodio 05",
    "foto": "oportunidades/negocios-gt-ep05-1.jpg",
    "plan": "planes/negocios-gt-ep05-1.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=21"
+   "plan_completo": null
   },
   {
    "area": "Turismo Experiencial y Airbnb",
@@ -468,7 +473,7 @@
    "origen": "negocios-gt · episodio 05",
    "foto": "oportunidades/negocios-gt-ep05-2.jpg",
    "plan": "planes/negocios-gt-ep05-2.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=22"
+   "plan_completo": null
   },
   {
    "area": "Turismo Experiencial y Airbnb",
@@ -482,7 +487,7 @@
    "origen": "negocios-gt · episodio 05",
    "foto": "oportunidades/negocios-gt-ep05-3.jpg",
    "plan": "planes/negocios-gt-ep05-3.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=23"
+   "plan_completo": null
   },
   {
    "area": "Turismo Experiencial y Airbnb",
@@ -496,7 +501,7 @@
    "origen": "negocios-gt · episodio 05",
    "foto": "oportunidades/negocios-gt-ep05-4.jpg",
    "plan": "planes/negocios-gt-ep05-4.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=24"
+   "plan_completo": null
   },
   {
    "area": "Turismo Experiencial y Airbnb",
@@ -510,7 +515,7 @@
    "origen": "negocios-gt · episodio 05",
    "foto": "oportunidades/negocios-gt-ep05-5.jpg",
    "plan": "planes/negocios-gt-ep05-5.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=25"
+   "plan_completo": null
   },
   {
    "area": "Servicios B2B para Pymes Guatemaltecas",
@@ -524,7 +529,7 @@
    "origen": "negocios-gt · episodio 06",
    "foto": "oportunidades/negocios-gt-ep06-1.jpg",
    "plan": "planes/negocios-gt-ep06-1.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=26"
+   "plan_completo": null
   },
   {
    "area": "Servicios B2B para Pymes Guatemaltecas",
@@ -538,7 +543,7 @@
    "origen": "negocios-gt · episodio 06",
    "foto": "oportunidades/negocios-gt-ep06-2.jpg",
    "plan": "planes/negocios-gt-ep06-2.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=27"
+   "plan_completo": null
   },
   {
    "area": "Servicios B2B para Pymes Guatemaltecas",
@@ -552,7 +557,7 @@
    "origen": "negocios-gt · episodio 06",
    "foto": "oportunidades/negocios-gt-ep06-3.jpg",
    "plan": "planes/negocios-gt-ep06-3.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=28"
+   "plan_completo": null
   },
   {
    "area": "Servicios B2B para Pymes Guatemaltecas",
@@ -566,7 +571,7 @@
    "origen": "negocios-gt · episodio 06",
    "foto": "oportunidades/negocios-gt-ep06-4.jpg",
    "plan": "planes/negocios-gt-ep06-4.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=29"
+   "plan_completo": null
   },
   {
    "area": "Servicios B2B para Pymes Guatemaltecas",
@@ -580,7 +585,7 @@
    "origen": "negocios-gt · episodio 06",
    "foto": "oportunidades/negocios-gt-ep06-5.jpg",
    "plan": "planes/negocios-gt-ep06-5.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=30"
+   "plan_completo": null
   },
   {
    "area": "Economía Circular y Reciclaje Rentable",
@@ -594,7 +599,7 @@
    "origen": "negocios-gt · episodio 07",
    "foto": "oportunidades/negocios-gt-ep07-1.jpg",
    "plan": "planes/negocios-gt-ep07-1.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=31"
+   "plan_completo": null
   },
   {
    "area": "Economía Circular y Reciclaje Rentable",
@@ -608,7 +613,7 @@
    "origen": "negocios-gt · episodio 07",
    "foto": "oportunidades/negocios-gt-ep07-2.jpg",
    "plan": "planes/negocios-gt-ep07-2.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=32"
+   "plan_completo": null
   },
   {
    "area": "Economía Circular y Reciclaje Rentable",
@@ -622,7 +627,7 @@
    "origen": "negocios-gt · episodio 07",
    "foto": "oportunidades/negocios-gt-ep07-3.jpg",
    "plan": "planes/negocios-gt-ep07-3.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=33"
+   "plan_completo": null
   },
   {
    "area": "Economía Circular y Reciclaje Rentable",
@@ -636,7 +641,7 @@
    "origen": "negocios-gt · episodio 07",
    "foto": "oportunidades/negocios-gt-ep07-4.jpg",
    "plan": "planes/negocios-gt-ep07-4.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=34"
+   "plan_completo": null
   },
   {
    "area": "Economía Circular y Reciclaje Rentable",
@@ -650,7 +655,7 @@
    "origen": "negocios-gt · episodio 07",
    "foto": "oportunidades/negocios-gt-ep07-5.jpg",
    "plan": "planes/negocios-gt-ep07-5.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=35"
+   "plan_completo": null
   },
   {
    "area": "Cuidado del Adulto Mayor y Salud Preventiva",
@@ -664,7 +669,7 @@
    "origen": "negocios-gt · episodio 08",
    "foto": "oportunidades/negocios-gt-ep08-1.jpg",
    "plan": "planes/negocios-gt-ep08-1.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=36"
+   "plan_completo": null
   },
   {
    "area": "Cuidado del Adulto Mayor y Salud Preventiva",
@@ -678,7 +683,7 @@
    "origen": "negocios-gt · episodio 08",
    "foto": "oportunidades/negocios-gt-ep08-2.jpg",
    "plan": "planes/negocios-gt-ep08-2.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=37"
+   "plan_completo": null
   },
   {
    "area": "Cuidado del Adulto Mayor y Salud Preventiva",
@@ -692,7 +697,7 @@
    "origen": "negocios-gt · episodio 08",
    "foto": "oportunidades/negocios-gt-ep08-3.jpg",
    "plan": "planes/negocios-gt-ep08-3.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=38"
+   "plan_completo": null
   },
   {
    "area": "Cuidado del Adulto Mayor y Salud Preventiva",
@@ -706,7 +711,7 @@
    "origen": "negocios-gt · episodio 08",
    "foto": "oportunidades/negocios-gt-ep08-4.jpg",
    "plan": "planes/negocios-gt-ep08-4.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=39"
+   "plan_completo": null
   },
   {
    "area": "Cuidado del Adulto Mayor y Salud Preventiva",
@@ -720,7 +725,7 @@
    "origen": "negocios-gt · episodio 08",
    "foto": "oportunidades/negocios-gt-ep08-5.jpg",
    "plan": "planes/negocios-gt-ep08-5.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=40"
+   "plan_completo": null
   },
   {
    "area": "Automotriz y Movilidad Urbana",
@@ -734,7 +739,7 @@
    "origen": "negocios-gt · episodio 09",
    "foto": "oportunidades/negocios-gt-ep09-1.jpg",
    "plan": "planes/negocios-gt-ep09-1.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=41"
+   "plan_completo": null
   },
   {
    "area": "Automotriz y Movilidad Urbana",
@@ -748,7 +753,7 @@
    "origen": "negocios-gt · episodio 09",
    "foto": "oportunidades/negocios-gt-ep09-2.jpg",
    "plan": "planes/negocios-gt-ep09-2.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=42"
+   "plan_completo": null
   },
   {
    "area": "Automotriz y Movilidad Urbana",
@@ -762,7 +767,7 @@
    "origen": "negocios-gt · episodio 09",
    "foto": "oportunidades/negocios-gt-ep09-3.jpg",
    "plan": "planes/negocios-gt-ep09-3.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=43"
+   "plan_completo": null
   },
   {
    "area": "Automotriz y Movilidad Urbana",
@@ -776,7 +781,7 @@
    "origen": "negocios-gt · episodio 09",
    "foto": "oportunidades/negocios-gt-ep09-4.jpg",
    "plan": "planes/negocios-gt-ep09-4.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=44"
+   "plan_completo": null
   },
   {
    "area": "Automotriz y Movilidad Urbana",
@@ -790,7 +795,7 @@
    "origen": "negocios-gt · episodio 09",
    "foto": "oportunidades/negocios-gt-ep09-5.jpg",
    "plan": "planes/negocios-gt-ep09-5.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=45"
+   "plan_completo": null
   },
   {
    "area": "Gastronomía de Nicho y Alimentos Especiales",
@@ -804,7 +809,7 @@
    "origen": "negocios-gt · episodio 10",
    "foto": "oportunidades/negocios-gt-ep10-1.jpg",
    "plan": "planes/negocios-gt-ep10-1.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=46"
+   "plan_completo": null
   },
   {
    "area": "Gastronomía de Nicho y Alimentos Especiales",
@@ -818,7 +823,7 @@
    "origen": "negocios-gt · episodio 10",
    "foto": "oportunidades/negocios-gt-ep10-2.jpg",
    "plan": "planes/negocios-gt-ep10-2.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=47"
+   "plan_completo": null
   },
   {
    "area": "Gastronomía de Nicho y Alimentos Especiales",
@@ -832,7 +837,7 @@
    "origen": "negocios-gt · episodio 10",
    "foto": "oportunidades/negocios-gt-ep10-3.jpg",
    "plan": "planes/negocios-gt-ep10-3.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=48"
+   "plan_completo": null
   },
   {
    "area": "Gastronomía de Nicho y Alimentos Especiales",
@@ -846,7 +851,7 @@
    "origen": "negocios-gt · episodio 10",
    "foto": "oportunidades/negocios-gt-ep10-4.jpg",
    "plan": "planes/negocios-gt-ep10-4.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=49"
+   "plan_completo": null
   },
   {
    "area": "Gastronomía de Nicho y Alimentos Especiales",
@@ -860,7 +865,7 @@
    "origen": "negocios-gt · episodio 10",
    "foto": "oportunidades/negocios-gt-ep10-5.jpg",
    "plan": "planes/negocios-gt-ep10-5.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=50"
+   "plan_completo": null
   },
   {
    "area": "Construcción Ligera y Remodelación Exprés",
@@ -874,7 +879,7 @@
    "origen": "negocios-gt · episodio 11",
    "foto": "oportunidades/negocios-gt-ep11-1.jpg",
    "plan": "planes/negocios-gt-ep11-1.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=51"
+   "plan_completo": null
   },
   {
    "area": "Construcción Ligera y Remodelación Exprés",
@@ -888,7 +893,7 @@
    "origen": "negocios-gt · episodio 11",
    "foto": "oportunidades/negocios-gt-ep11-2.jpg",
    "plan": "planes/negocios-gt-ep11-2.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=52"
+   "plan_completo": null
   },
   {
    "area": "Construcción Ligera y Remodelación Exprés",
@@ -902,7 +907,7 @@
    "origen": "negocios-gt · episodio 11",
    "foto": "oportunidades/negocios-gt-ep11-3.jpg",
    "plan": "planes/negocios-gt-ep11-3.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=53"
+   "plan_completo": null
   },
   {
    "area": "Construcción Ligera y Remodelación Exprés",
@@ -916,7 +921,7 @@
    "origen": "negocios-gt · episodio 11",
    "foto": "oportunidades/negocios-gt-ep11-4.jpg",
    "plan": "planes/negocios-gt-ep11-4.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=54"
+   "plan_completo": null
   },
   {
    "area": "Construcción Ligera y Remodelación Exprés",
@@ -930,7 +935,7 @@
    "origen": "negocios-gt · episodio 11",
    "foto": "oportunidades/negocios-gt-ep11-5.jpg",
    "plan": "planes/negocios-gt-ep11-5.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=55"
+   "plan_completo": null
   },
   {
    "area": "Educación Práctica y Capacitación",
@@ -944,7 +949,7 @@
    "origen": "negocios-gt · episodio 12",
    "foto": "oportunidades/negocios-gt-ep12-1.jpg",
    "plan": "planes/negocios-gt-ep12-1.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=56"
+   "plan_completo": null
   },
   {
    "area": "Educación Práctica y Capacitación",
@@ -958,7 +963,7 @@
    "origen": "negocios-gt · episodio 12",
    "foto": "oportunidades/negocios-gt-ep12-2.jpg",
    "plan": "planes/negocios-gt-ep12-2.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=57"
+   "plan_completo": null
   },
   {
    "area": "Educación Práctica y Capacitación",
@@ -972,7 +977,7 @@
    "origen": "negocios-gt · episodio 12",
    "foto": "oportunidades/negocios-gt-ep12-3.jpg",
    "plan": "planes/negocios-gt-ep12-3.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=58"
+   "plan_completo": null
   },
   {
    "area": "Educación Práctica y Capacitación",
@@ -986,7 +991,7 @@
    "origen": "negocios-gt · episodio 12",
    "foto": "oportunidades/negocios-gt-ep12-4.jpg",
    "plan": "planes/negocios-gt-ep12-4.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=59"
+   "plan_completo": null
   },
   {
    "area": "Educación Práctica y Capacitación",
@@ -1000,7 +1005,7 @@
    "origen": "negocios-gt · episodio 12",
    "foto": "oportunidades/negocios-gt-ep12-5.jpg",
    "plan": "planes/negocios-gt-ep12-5.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=60"
+   "plan_completo": null
   },
   {
    "area": "Tecnología Local y Digitalización Práctica",
@@ -1014,7 +1019,7 @@
    "origen": "negocios-gt · episodio 13",
    "foto": "oportunidades/negocios-gt-ep13-1.jpg",
    "plan": "planes/negocios-gt-ep13-1.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=61"
+   "plan_completo": null
   },
   {
    "area": "Tecnología Local y Digitalización Práctica",
@@ -1028,7 +1033,7 @@
    "origen": "negocios-gt · episodio 13",
    "foto": "oportunidades/negocios-gt-ep13-2.jpg",
    "plan": "planes/negocios-gt-ep13-2.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=62"
+   "plan_completo": null
   },
   {
    "area": "Tecnología Local y Digitalización Práctica",
@@ -1042,7 +1047,7 @@
    "origen": "negocios-gt · episodio 13",
    "foto": "oportunidades/negocios-gt-ep13-3.jpg",
    "plan": "planes/negocios-gt-ep13-3.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=63"
+   "plan_completo": null
   },
   {
    "area": "Tecnología Local y Digitalización Práctica",
@@ -1056,7 +1061,7 @@
    "origen": "negocios-gt · episodio 13",
    "foto": "oportunidades/negocios-gt-ep13-4.jpg",
    "plan": "planes/negocios-gt-ep13-4.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=64"
+   "plan_completo": null
   },
   {
    "area": "Tecnología Local y Digitalización Práctica",
@@ -1070,7 +1075,7 @@
    "origen": "negocios-gt · episodio 13",
    "foto": "oportunidades/negocios-gt-ep13-5.jpg",
    "plan": "planes/negocios-gt-ep13-5.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=65"
+   "plan_completo": null
   },
   {
    "area": "Eventos, Bodas y Experiencias Privadas",
@@ -1084,7 +1089,7 @@
    "origen": "negocios-gt · episodio 14",
    "foto": "oportunidades/negocios-gt-ep14-1.jpg",
    "plan": "planes/negocios-gt-ep14-1.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=66"
+   "plan_completo": null
   },
   {
    "area": "Eventos, Bodas y Experiencias Privadas",
@@ -1098,7 +1103,7 @@
    "origen": "negocios-gt · episodio 14",
    "foto": "oportunidades/negocios-gt-ep14-2.jpg",
    "plan": "planes/negocios-gt-ep14-2.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=67"
+   "plan_completo": null
   },
   {
    "area": "Eventos, Bodas y Experiencias Privadas",
@@ -1112,7 +1117,7 @@
    "origen": "negocios-gt · episodio 14",
    "foto": "oportunidades/negocios-gt-ep14-3.jpg",
    "plan": "planes/negocios-gt-ep14-3.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=68"
+   "plan_completo": null
   },
   {
    "area": "Eventos, Bodas y Experiencias Privadas",
@@ -1126,7 +1131,7 @@
    "origen": "negocios-gt · episodio 14",
    "foto": "oportunidades/negocios-gt-ep14-4.jpg",
    "plan": "planes/negocios-gt-ep14-4.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=69"
+   "plan_completo": null
   },
   {
    "area": "Eventos, Bodas y Experiencias Privadas",
@@ -1140,7 +1145,7 @@
    "origen": "negocios-gt · episodio 14",
    "foto": "oportunidades/negocios-gt-ep14-5.jpg",
    "plan": "planes/negocios-gt-ep14-5.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=70"
+   "plan_completo": null
   },
   {
    "area": "Logística de Última Milla y Almacenamiento",
@@ -1154,7 +1159,7 @@
    "origen": "negocios-gt · episodio 15",
    "foto": "oportunidades/negocios-gt-ep15-1.jpg",
    "plan": "planes/negocios-gt-ep15-1.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=71"
+   "plan_completo": null
   },
   {
    "area": "Logística de Última Milla y Almacenamiento",
@@ -1168,7 +1173,7 @@
    "origen": "negocios-gt · episodio 15",
    "foto": "oportunidades/negocios-gt-ep15-2.jpg",
    "plan": "planes/negocios-gt-ep15-2.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=72"
+   "plan_completo": null
   },
   {
    "area": "Logística de Última Milla y Almacenamiento",
@@ -1182,7 +1187,7 @@
    "origen": "negocios-gt · episodio 15",
    "foto": "oportunidades/negocios-gt-ep15-3.jpg",
    "plan": "planes/negocios-gt-ep15-3.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=73"
+   "plan_completo": null
   },
   {
    "area": "Logística de Última Milla y Almacenamiento",
@@ -1196,7 +1201,7 @@
    "origen": "negocios-gt · episodio 15",
    "foto": "oportunidades/negocios-gt-ep15-4.jpg",
    "plan": "planes/negocios-gt-ep15-4.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=74"
+   "plan_completo": null
   },
   {
    "area": "Logística de Última Milla y Almacenamiento",
@@ -1210,7 +1215,7 @@
    "origen": "negocios-gt · episodio 15",
    "foto": "oportunidades/negocios-gt-ep15-5.jpg",
    "plan": "planes/negocios-gt-ep15-5.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=75"
+   "plan_completo": null
   },
   {
    "area": "Moda Circular, Textil y Calzado",
@@ -1224,7 +1229,7 @@
    "origen": "negocios-gt · episodio 16",
    "foto": "oportunidades/negocios-gt-ep16-1.jpg",
    "plan": "planes/negocios-gt-ep16-1.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=76"
+   "plan_completo": null
   },
   {
    "area": "Moda Circular, Textil y Calzado",
@@ -1238,7 +1243,7 @@
    "origen": "negocios-gt · episodio 16",
    "foto": "oportunidades/negocios-gt-ep16-2.jpg",
    "plan": "planes/negocios-gt-ep16-2.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=77"
+   "plan_completo": null
   },
   {
    "area": "Moda Circular, Textil y Calzado",
@@ -1252,7 +1257,7 @@
    "origen": "negocios-gt · episodio 16",
    "foto": "oportunidades/negocios-gt-ep16-3.jpg",
    "plan": "planes/negocios-gt-ep16-3.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=78"
+   "plan_completo": null
   },
   {
    "area": "Moda Circular, Textil y Calzado",
@@ -1266,7 +1271,7 @@
    "origen": "negocios-gt · episodio 16",
    "foto": "oportunidades/negocios-gt-ep16-4.jpg",
    "plan": "planes/negocios-gt-ep16-4.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=79"
+   "plan_completo": null
   },
   {
    "area": "Moda Circular, Textil y Calzado",
@@ -1280,7 +1285,7 @@
    "origen": "negocios-gt · episodio 16",
    "foto": "oportunidades/negocios-gt-ep16-5.jpg",
    "plan": "planes/negocios-gt-ep16-5.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=80"
+   "plan_completo": null
   },
   {
    "area": "Energía, Agua y Sostenibilidad Práctica",
@@ -1294,7 +1299,7 @@
    "origen": "negocios-gt · episodio 17",
    "foto": "oportunidades/negocios-gt-ep17-1.jpg",
    "plan": "planes/negocios-gt-ep17-1.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=81"
+   "plan_completo": null
   },
   {
    "area": "Energía, Agua y Sostenibilidad Práctica",
@@ -1308,7 +1313,7 @@
    "origen": "negocios-gt · episodio 17",
    "foto": "oportunidades/negocios-gt-ep17-2.jpg",
    "plan": "planes/negocios-gt-ep17-2.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=82"
+   "plan_completo": null
   },
   {
    "area": "Energía, Agua y Sostenibilidad Práctica",
@@ -1322,7 +1327,7 @@
    "origen": "negocios-gt · episodio 17",
    "foto": "oportunidades/negocios-gt-ep17-3.jpg",
    "plan": "planes/negocios-gt-ep17-3.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=83"
+   "plan_completo": null
   },
   {
    "area": "Energía, Agua y Sostenibilidad Práctica",
@@ -1336,7 +1341,7 @@
    "origen": "negocios-gt · episodio 17",
    "foto": "oportunidades/negocios-gt-ep17-4.jpg",
    "plan": "planes/negocios-gt-ep17-4.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=84"
+   "plan_completo": null
   },
   {
    "area": "Energía, Agua y Sostenibilidad Práctica",
@@ -1350,7 +1355,7 @@
    "origen": "negocios-gt · episodio 17",
    "foto": "oportunidades/negocios-gt-ep17-5.jpg",
    "plan": "planes/negocios-gt-ep17-5.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=85"
+   "plan_completo": null
   },
   {
    "area": "Servicios para la Diáspora Guatemalteca en EE. UU.",
@@ -1364,7 +1369,7 @@
    "origen": "negocios-gt · episodio 18",
    "foto": "oportunidades/negocios-gt-ep18-1.jpg",
    "plan": "planes/negocios-gt-ep18-1.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=86"
+   "plan_completo": null
   },
   {
    "area": "Servicios para la Diáspora Guatemalteca en EE. UU.",
@@ -1378,7 +1383,7 @@
    "origen": "negocios-gt · episodio 18",
    "foto": "oportunidades/negocios-gt-ep18-2.jpg",
    "plan": "planes/negocios-gt-ep18-2.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=87"
+   "plan_completo": null
   },
   {
    "area": "Servicios para la Diáspora Guatemalteca en EE. UU.",
@@ -1392,7 +1397,7 @@
    "origen": "negocios-gt · episodio 18",
    "foto": "oportunidades/negocios-gt-ep18-3.jpg",
    "plan": "planes/negocios-gt-ep18-3.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=88"
+   "plan_completo": null
   },
   {
    "area": "Servicios para la Diáspora Guatemalteca en EE. UU.",
@@ -1406,7 +1411,7 @@
    "origen": "negocios-gt · episodio 18",
    "foto": "oportunidades/negocios-gt-ep18-4.jpg",
    "plan": "planes/negocios-gt-ep18-4.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=89"
+   "plan_completo": null
   },
   {
    "area": "Servicios para la Diáspora Guatemalteca en EE. UU.",
@@ -1420,7 +1425,7 @@
    "origen": "negocios-gt · episodio 18",
    "foto": "oportunidades/negocios-gt-ep18-5.jpg",
    "plan": "planes/negocios-gt-ep18-5.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=90"
+   "plan_completo": null
   },
   {
    "area": "Deporte, Bienestar y Tiempo Libre",
@@ -1434,7 +1439,7 @@
    "origen": "negocios-gt · episodio 19",
    "foto": "oportunidades/negocios-gt-ep19-1.jpg",
    "plan": "planes/negocios-gt-ep19-1.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=91"
+   "plan_completo": null
   },
   {
    "area": "Deporte, Bienestar y Tiempo Libre",
@@ -1448,7 +1453,7 @@
    "origen": "negocios-gt · episodio 19",
    "foto": "oportunidades/negocios-gt-ep19-2.jpg",
    "plan": "planes/negocios-gt-ep19-2.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=92"
+   "plan_completo": null
   },
   {
    "area": "Deporte, Bienestar y Tiempo Libre",
@@ -1462,7 +1467,7 @@
    "origen": "negocios-gt · episodio 19",
    "foto": "oportunidades/negocios-gt-ep19-3.jpg",
    "plan": "planes/negocios-gt-ep19-3.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=93"
+   "plan_completo": null
   },
   {
    "area": "Deporte, Bienestar y Tiempo Libre",
@@ -1476,7 +1481,7 @@
    "origen": "negocios-gt · episodio 19",
    "foto": "oportunidades/negocios-gt-ep19-4.jpg",
    "plan": "planes/negocios-gt-ep19-4.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=94"
+   "plan_completo": null
   },
   {
    "area": "Deporte, Bienestar y Tiempo Libre",
@@ -1490,7 +1495,7 @@
    "origen": "negocios-gt · episodio 19",
    "foto": "oportunidades/negocios-gt-ep19-5.jpg",
    "plan": "planes/negocios-gt-ep19-5.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=95"
+   "plan_completo": null
   },
   {
    "area": "Infancia, Familia y Padres Ocupados",
@@ -1504,7 +1509,7 @@
    "origen": "negocios-gt · episodio 20",
    "foto": "oportunidades/negocios-gt-ep20-1.jpg",
    "plan": "planes/negocios-gt-ep20-1.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=96"
+   "plan_completo": null
   },
   {
    "area": "Infancia, Familia y Padres Ocupados",
@@ -1518,7 +1523,7 @@
    "origen": "negocios-gt · episodio 20",
    "foto": "oportunidades/negocios-gt-ep20-2.jpg",
    "plan": "planes/negocios-gt-ep20-2.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=97"
+   "plan_completo": null
   },
   {
    "area": "Infancia, Familia y Padres Ocupados",
@@ -1532,7 +1537,7 @@
    "origen": "negocios-gt · episodio 20",
    "foto": "oportunidades/negocios-gt-ep20-3.jpg",
    "plan": "planes/negocios-gt-ep20-3.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=98"
+   "plan_completo": null
   },
   {
    "area": "Infancia, Familia y Padres Ocupados",
@@ -1546,7 +1551,7 @@
    "origen": "negocios-gt · episodio 20",
    "foto": "oportunidades/negocios-gt-ep20-4.jpg",
    "plan": "planes/negocios-gt-ep20-4.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=99"
+   "plan_completo": null
   },
   {
    "area": "Infancia, Familia y Padres Ocupados",
@@ -1560,7 +1565,7 @@
    "origen": "negocios-gt · episodio 20",
    "foto": "oportunidades/negocios-gt-ep20-5.jpg",
    "plan": "planes/negocios-gt-ep20-5.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=100"
+   "plan_completo": null
   },
   {
    "area": "Comercio Exterior y Exportación Artesanal",
@@ -1574,7 +1579,7 @@
    "origen": "negocios-gt · episodio 21",
    "foto": "oportunidades/negocios-gt-ep21-1.jpg",
    "plan": "planes/negocios-gt-ep21-1.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=101"
+   "plan_completo": null
   },
   {
    "area": "Comercio Exterior y Exportación Artesanal",
@@ -1588,7 +1593,7 @@
    "origen": "negocios-gt · episodio 21",
    "foto": "oportunidades/negocios-gt-ep21-2.jpg",
    "plan": "planes/negocios-gt-ep21-2.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=102"
+   "plan_completo": null
   },
   {
    "area": "Comercio Exterior y Exportación Artesanal",
@@ -1602,7 +1607,7 @@
    "origen": "negocios-gt · episodio 21",
    "foto": "oportunidades/negocios-gt-ep21-3.jpg",
    "plan": "planes/negocios-gt-ep21-3.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=103"
+   "plan_completo": null
   },
   {
    "area": "Comercio Exterior y Exportación Artesanal",
@@ -1616,7 +1621,7 @@
    "origen": "negocios-gt · episodio 21",
    "foto": "oportunidades/negocios-gt-ep21-4.jpg",
    "plan": "planes/negocios-gt-ep21-4.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=104"
+   "plan_completo": null
   },
   {
    "area": "Comercio Exterior y Exportación Artesanal",
@@ -1630,7 +1635,7 @@
    "origen": "negocios-gt · episodio 21",
    "foto": "oportunidades/negocios-gt-ep21-5.jpg",
    "plan": "planes/negocios-gt-ep21-5.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=105"
+   "plan_completo": null
   },
   {
    "area": "Mantenimiento Industrial y Comercial",
@@ -1644,7 +1649,7 @@
    "origen": "negocios-gt · episodio 22",
    "foto": "oportunidades/negocios-gt-ep22-1.jpg",
    "plan": "planes/negocios-gt-ep22-1.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=106"
+   "plan_completo": null
   },
   {
    "area": "Mantenimiento Industrial y Comercial",
@@ -1658,7 +1663,7 @@
    "origen": "negocios-gt · episodio 22",
    "foto": "oportunidades/negocios-gt-ep22-2.jpg",
    "plan": "planes/negocios-gt-ep22-2.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=107"
+   "plan_completo": null
   },
   {
    "area": "Mantenimiento Industrial y Comercial",
@@ -1672,7 +1677,7 @@
    "origen": "negocios-gt · episodio 22",
    "foto": "oportunidades/negocios-gt-ep22-3.jpg",
    "plan": "planes/negocios-gt-ep22-3.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=108"
+   "plan_completo": null
   },
   {
    "area": "Mantenimiento Industrial y Comercial",
@@ -1686,7 +1691,7 @@
    "origen": "negocios-gt · episodio 22",
    "foto": "oportunidades/negocios-gt-ep22-4.jpg",
    "plan": "planes/negocios-gt-ep22-4.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=109"
+   "plan_completo": null
   },
   {
    "area": "Mantenimiento Industrial y Comercial",
@@ -1700,7 +1705,7 @@
    "origen": "negocios-gt · episodio 22",
    "foto": "oportunidades/negocios-gt-ep22-5.jpg",
    "plan": "planes/negocios-gt-ep22-5.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=110"
+   "plan_completo": null
   },
   {
    "area": "Inmobiliaria y Propiedades",
@@ -1714,7 +1719,7 @@
    "origen": "negocios-gt · episodio 23",
    "foto": "oportunidades/negocios-gt-ep23-1.jpg",
    "plan": "planes/negocios-gt-ep23-1.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=111"
+   "plan_completo": null
   },
   {
    "area": "Inmobiliaria y Propiedades",
@@ -1728,7 +1733,7 @@
    "origen": "negocios-gt · episodio 23",
    "foto": "oportunidades/negocios-gt-ep23-2.jpg",
    "plan": "planes/negocios-gt-ep23-2.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=112"
+   "plan_completo": null
   },
   {
    "area": "Inmobiliaria y Propiedades",
@@ -1742,7 +1747,7 @@
    "origen": "negocios-gt · episodio 23",
    "foto": "oportunidades/negocios-gt-ep23-3.jpg",
    "plan": "planes/negocios-gt-ep23-3.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=113"
+   "plan_completo": null
   },
   {
    "area": "Inmobiliaria y Propiedades",
@@ -1756,7 +1761,7 @@
    "origen": "negocios-gt · episodio 23",
    "foto": "oportunidades/negocios-gt-ep23-4.jpg",
    "plan": "planes/negocios-gt-ep23-4.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=114"
+   "plan_completo": null
   },
   {
    "area": "Inmobiliaria y Propiedades",
@@ -1770,7 +1775,7 @@
    "origen": "negocios-gt · episodio 23",
    "foto": "oportunidades/negocios-gt-ep23-5.jpg",
    "plan": "planes/negocios-gt-ep23-5.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=115"
+   "plan_completo": null
   },
   {
    "area": "Belleza, Estética y Cuidado Personal Moderno",
@@ -1784,7 +1789,7 @@
    "origen": "negocios-gt · episodio 24",
    "foto": "oportunidades/negocios-gt-ep24-1.jpg",
    "plan": "planes/negocios-gt-ep24-1.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=116"
+   "plan_completo": null
   },
   {
    "area": "Belleza, Estética y Cuidado Personal Moderno",
@@ -1798,7 +1803,7 @@
    "origen": "negocios-gt · episodio 24",
    "foto": "oportunidades/negocios-gt-ep24-2.jpg",
    "plan": "planes/negocios-gt-ep24-2.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=117"
+   "plan_completo": null
   },
   {
    "area": "Belleza, Estética y Cuidado Personal Moderno",
@@ -1812,7 +1817,7 @@
    "origen": "negocios-gt · episodio 24",
    "foto": "oportunidades/negocios-gt-ep24-3.jpg",
    "plan": "planes/negocios-gt-ep24-3.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=118"
+   "plan_completo": null
   },
   {
    "area": "Belleza, Estética y Cuidado Personal Moderno",
@@ -1826,7 +1831,7 @@
    "origen": "negocios-gt · episodio 24",
    "foto": "oportunidades/negocios-gt-ep24-4.jpg",
    "plan": "planes/negocios-gt-ep24-4.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=119"
+   "plan_completo": null
   },
   {
    "area": "Belleza, Estética y Cuidado Personal Moderno",
@@ -1840,7 +1845,7 @@
    "origen": "negocios-gt · episodio 24",
    "foto": "oportunidades/negocios-gt-ep24-5.jpg",
    "plan": "planes/negocios-gt-ep24-5.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=120"
+   "plan_completo": null
   },
   {
    "area": "Oficios Técnicos Modernizados",
@@ -1854,7 +1859,7 @@
    "origen": "negocios-gt · episodio 25",
    "foto": "oportunidades/negocios-gt-ep25-1.jpg",
    "plan": "planes/negocios-gt-ep25-1.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=121"
+   "plan_completo": null
   },
   {
    "area": "Oficios Técnicos Modernizados",
@@ -1868,7 +1873,7 @@
    "origen": "negocios-gt · episodio 25",
    "foto": "oportunidades/negocios-gt-ep25-2.jpg",
    "plan": "planes/negocios-gt-ep25-2.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=122"
+   "plan_completo": null
   },
   {
    "area": "Oficios Técnicos Modernizados",
@@ -1882,7 +1887,7 @@
    "origen": "negocios-gt · episodio 25",
    "foto": "oportunidades/negocios-gt-ep25-3.jpg",
    "plan": "planes/negocios-gt-ep25-3.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=123"
+   "plan_completo": null
   },
   {
    "area": "Oficios Técnicos Modernizados",
@@ -1896,7 +1901,7 @@
    "origen": "negocios-gt · episodio 25",
    "foto": "oportunidades/negocios-gt-ep25-4.jpg",
    "plan": "planes/negocios-gt-ep25-4.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=124"
+   "plan_completo": null
   },
   {
    "area": "Oficios Técnicos Modernizados",
@@ -1910,7 +1915,7 @@
    "origen": "negocios-gt · episodio 25",
    "foto": "oportunidades/negocios-gt-ep25-5.jpg",
    "plan": "planes/negocios-gt-ep25-5.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=125"
+   "plan_completo": null
   },
   {
    "area": "Economía Creativa y Contenido Local",
@@ -1924,7 +1929,7 @@
    "origen": "negocios-gt · episodio 26",
    "foto": "oportunidades/negocios-gt-ep26-1.jpg",
    "plan": "planes/negocios-gt-ep26-1.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=126"
+   "plan_completo": null
   },
   {
    "area": "Economía Creativa y Contenido Local",
@@ -1938,7 +1943,7 @@
    "origen": "negocios-gt · episodio 26",
    "foto": "oportunidades/negocios-gt-ep26-2.jpg",
    "plan": "planes/negocios-gt-ep26-2.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=127"
+   "plan_completo": null
   },
   {
    "area": "Economía Creativa y Contenido Local",
@@ -1952,7 +1957,7 @@
    "origen": "negocios-gt · episodio 26",
    "foto": "oportunidades/negocios-gt-ep26-3.jpg",
    "plan": "planes/negocios-gt-ep26-3.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=128"
+   "plan_completo": null
   },
   {
    "area": "Economía Creativa y Contenido Local",
@@ -1966,7 +1971,7 @@
    "origen": "negocios-gt · episodio 26",
    "foto": "oportunidades/negocios-gt-ep26-4.jpg",
    "plan": "planes/negocios-gt-ep26-4.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=129"
+   "plan_completo": null
   },
   {
    "area": "Economía Creativa y Contenido Local",
@@ -1980,7 +1985,7 @@
    "origen": "negocios-gt · episodio 26",
    "foto": "oportunidades/negocios-gt-ep26-5.jpg",
    "plan": "planes/negocios-gt-ep26-5.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=130"
+   "plan_completo": null
   },
   {
    "area": "Oportunidades en Departamentos y Ciudades Intermedias",
@@ -1994,7 +1999,7 @@
    "origen": "negocios-gt · episodio 27",
    "foto": "oportunidades/negocios-gt-ep27-1.jpg",
    "plan": "planes/negocios-gt-ep27-1.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=131"
+   "plan_completo": null
   },
   {
    "area": "Oportunidades en Departamentos y Ciudades Intermedias",
@@ -2008,7 +2013,7 @@
    "origen": "negocios-gt · episodio 27",
    "foto": "oportunidades/negocios-gt-ep27-2.jpg",
    "plan": "planes/negocios-gt-ep27-2.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=132"
+   "plan_completo": null
   },
   {
    "area": "Oportunidades en Departamentos y Ciudades Intermedias",
@@ -2022,7 +2027,7 @@
    "origen": "negocios-gt · episodio 27",
    "foto": "oportunidades/negocios-gt-ep27-3.jpg",
    "plan": "planes/negocios-gt-ep27-3.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=133"
+   "plan_completo": null
   },
   {
    "area": "Oportunidades en Departamentos y Ciudades Intermedias",
@@ -2036,7 +2041,7 @@
    "origen": "negocios-gt · episodio 27",
    "foto": "oportunidades/negocios-gt-ep27-4.jpg",
    "plan": "planes/negocios-gt-ep27-4.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=134"
+   "plan_completo": null
   },
   {
    "area": "Oportunidades en Departamentos y Ciudades Intermedias",
@@ -2050,7 +2055,7 @@
    "origen": "negocios-gt · episodio 27",
    "foto": "oportunidades/negocios-gt-ep27-5.jpg",
    "plan": "planes/negocios-gt-ep27-5.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=135"
+   "plan_completo": null
   },
   {
    "area": "Seguridad, Prevención y Protección",
@@ -2064,7 +2069,7 @@
    "origen": "negocios-gt · episodio 28",
    "foto": "oportunidades/negocios-gt-ep28-1.jpg",
    "plan": "planes/negocios-gt-ep28-1.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=136"
+   "plan_completo": null
   },
   {
    "area": "Seguridad, Prevención y Protección",
@@ -2078,7 +2083,7 @@
    "origen": "negocios-gt · episodio 28",
    "foto": "oportunidades/negocios-gt-ep28-2.jpg",
    "plan": "planes/negocios-gt-ep28-2.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=137"
+   "plan_completo": null
   },
   {
    "area": "Seguridad, Prevención y Protección",
@@ -2092,7 +2097,7 @@
    "origen": "negocios-gt · episodio 28",
    "foto": "oportunidades/negocios-gt-ep28-3.jpg",
    "plan": "planes/negocios-gt-ep28-3.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=138"
+   "plan_completo": null
   },
   {
    "area": "Seguridad, Prevención y Protección",
@@ -2106,7 +2111,7 @@
    "origen": "negocios-gt · episodio 28",
    "foto": "oportunidades/negocios-gt-ep28-4.jpg",
    "plan": "planes/negocios-gt-ep28-4.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=139"
+   "plan_completo": null
   },
   {
    "area": "Seguridad, Prevención y Protección",
@@ -2120,7 +2125,7 @@
    "origen": "negocios-gt · episodio 28",
    "foto": "oportunidades/negocios-gt-ep28-5.jpg",
    "plan": "planes/negocios-gt-ep28-5.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=140"
+   "plan_completo": null
   },
   {
    "area": "Negocios de Bajo Capital (Menos de Q15,000)",
@@ -2134,7 +2139,7 @@
    "origen": "negocios-gt · episodio 29",
    "foto": "oportunidades/negocios-gt-ep29-1.jpg",
    "plan": "planes/negocios-gt-ep29-1.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=141"
+   "plan_completo": null
   },
   {
    "area": "Negocios de Bajo Capital (Menos de Q15,000)",
@@ -2148,7 +2153,7 @@
    "origen": "negocios-gt · episodio 29",
    "foto": "oportunidades/negocios-gt-ep29-2.jpg",
    "plan": "planes/negocios-gt-ep29-2.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=142"
+   "plan_completo": null
   },
   {
    "area": "Negocios de Bajo Capital (Menos de Q15,000)",
@@ -2162,7 +2167,7 @@
    "origen": "negocios-gt · episodio 29",
    "foto": "oportunidades/negocios-gt-ep29-3.jpg",
    "plan": "planes/negocios-gt-ep29-3.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=143"
+   "plan_completo": null
   },
   {
    "area": "Negocios de Bajo Capital (Menos de Q15,000)",
@@ -2176,7 +2181,7 @@
    "origen": "negocios-gt · episodio 29",
    "foto": "oportunidades/negocios-gt-ep29-4.jpg",
    "plan": "planes/negocios-gt-ep29-4.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=144"
+   "plan_completo": null
   },
   {
    "area": "Negocios de Bajo Capital (Menos de Q15,000)",
@@ -2190,7 +2195,7 @@
    "origen": "negocios-gt · episodio 29",
    "foto": "oportunidades/negocios-gt-ep29-5.jpg",
    "plan": "planes/negocios-gt-ep29-5.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=145"
+   "plan_completo": null
   },
   {
    "area": "Tendencias del Futuro Próximo en Guatemala",
@@ -2204,7 +2209,7 @@
    "origen": "negocios-gt · episodio 30",
    "foto": "oportunidades/negocios-gt-ep30-1.jpg",
    "plan": "planes/negocios-gt-ep30-1.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=146"
+   "plan_completo": null
   },
   {
    "area": "Tendencias del Futuro Próximo en Guatemala",
@@ -2218,7 +2223,7 @@
    "origen": "negocios-gt · episodio 30",
    "foto": "oportunidades/negocios-gt-ep30-2.jpg",
    "plan": "planes/negocios-gt-ep30-2.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=147"
+   "plan_completo": null
   },
   {
    "area": "Tendencias del Futuro Próximo en Guatemala",
@@ -2232,7 +2237,7 @@
    "origen": "negocios-gt · episodio 30",
    "foto": "oportunidades/negocios-gt-ep30-3.jpg",
    "plan": "planes/negocios-gt-ep30-3.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=148"
+   "plan_completo": null
   },
   {
    "area": "Tendencias del Futuro Próximo en Guatemala",
@@ -2246,7 +2251,7 @@
    "origen": "negocios-gt · episodio 30",
    "foto": "oportunidades/negocios-gt-ep30-4.jpg",
    "plan": "planes/negocios-gt-ep30-4.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=149"
+   "plan_completo": null
   },
   {
    "area": "Tendencias del Futuro Próximo en Guatemala",
@@ -2260,7 +2265,7 @@
    "origen": "negocios-gt · episodio 30",
    "foto": "oportunidades/negocios-gt-ep30-5.jpg",
    "plan": "planes/negocios-gt-ep30-5.pdf",
-   "plan_completo": "https://oportunidades-gt.vercel.app/estudio-planes.html?ficha=150"
+   "plan_completo": null
   }
  ]
 }
