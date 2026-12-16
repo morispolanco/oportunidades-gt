@@ -9,7 +9,7 @@ inversión inicial, ganancia estimada del año 1, retorno y el problema de merca
   son plausibles, no son estudios de mercado ni asesoría financiera, y no respondemos por el éxito
   de su implementación (nuestro campo es la IA, no los negocios).
 - Para pedir un plan de negocios detallado o la página web de un negocio publicado, escribe al
-  administrador: <https://wa.me/50237648910> (3764 8910).
+  administrador: <https://wa.me/50237648910> (+502 3764 8910).
 
 ## Cómo se actualiza
 
