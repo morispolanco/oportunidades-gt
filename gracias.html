@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tu plan de negocios · Oportunidades de Negocio Guatemala</title>
+<style>
+  :root{--bg:#070b14;--panel:#0d1524;--border:#1e293b;--emerald:#10b981;--text:#e2e8f0;--muted:#94a3b8}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:"Segoe UI",system-ui,-apple-system,sans-serif;
+       min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}
+  .caja{background:var(--panel);border:1px solid var(--border);border-radius:16px;padding:28px 26px;max-width:560px;width:100%}
+  h1{font-size:22px;margin:0 0 8px}
+  p{color:var(--muted);font-size:14px;line-height:1.65;margin:0 0 14px}
+  .estado{font-size:13px;padding:10px 12px;border-radius:10px;background:rgba(16,185,129,.12);
+          border:1px solid rgba(16,185,129,.35);color:#a7f3d0;margin-bottom:16px}
+  .error{background:rgba(244,63,94,.12);border-color:rgba(244,63,94,.35);color:#fecdd3}
+  a.boton{display:inline-flex;align-items:center;gap:8px;background:var(--emerald);color:#052e1f;font-weight:700;
+          text-decoration:none;padding:12px 18px;border-radius:10px;font-size:15px}
+  a.boton:hover{filter:brightness(1.08)}
+  .wa{display:block;margin-top:14px;font-size:13px;color:var(--muted)}
+  .wa a{color:#bbf7d0}
+</style>
+</head>
+<body>
+  <main class="caja">
+    <h1>Gracias por tu compra</h1>
+    <p>Tu plan de negocios completo está listo. Si la descarga no empieza sola, usa el botón.</p>
+    <div class="estado" id="estado">Comprobando el pago…</div>
+    <a class="boton" id="descarga" href="#" hidden>Descargar plan completo (PDF)</a>
+    <p class="wa">¿Algún problema? Escríbeme al <a href="https://wa.me/50237648910" target="_blank" rel="noopener">+502 3764 8910</a>
+      con el comprobante de Stripe y te lo envío a mano.</p>
+  </main>
+
+<script>
+  const id = new URLSearchParams(location.search).get("session_id") || "";
+  const estado = document.getElementById("estado");
+  const descarga = document.getElementById("descarga");
+
+  if (!id) {
+    estado.textContent = "Falta el identificador de tu compra. Abre el enlace que te dio Stripe después de pagar.";
+    estado.classList.add("error");
+  } else {
+    const destino = "/api/entrega?session_id=" + encodeURIComponent(id);
+    descarga.href = destino;
+    descarga.hidden = false;
+    // descarga inmediata; si el navegador la bloquea, el botón queda a la vista
+    const iframe = document.createElement("iframe");
+    iframe.style.display = "none";
+    iframe.src = destino;
+    document.body.appendChild(iframe);
+    estado.textContent = "Pago confirmado. Tu PDF se está descargando…";
+    fetch(destino, { method: "GET" }).then((r) => {
+      if (r.status === 200) {
+        estado.textContent = "Pago confirmado. Si no ves la descarga, pulsa el botón.";
+      } else {
+        return r.text().then((t) => {
+          estado.textContent = t || "No pude confirmar el pago.";
+          estado.classList.add("error");
+        });
+      }
+    }).catch(() => { estado.textContent = "No pude confirmar el pago ahora mismo; usa el botón o escríbeme."; });
+  }
+</script>
+</body>
+</html>
