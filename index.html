@@ -82,6 +82,8 @@
   .mini.wa:hover{background:rgba(37,211,102,.12)}
   .mini.plan{border-color:var(--emerald);color:#a7f3d0;background:rgba(16,185,129,.12);font-weight:600}
   .mini.plan:hover{background:rgba(16,185,129,.22)}
+  .mini.completo{border-color:#3b82f6;color:#bfdbfe;background:rgba(59,130,246,.12);font-weight:600}
+  .mini.completo:hover{background:rgba(59,130,246,.24)}
   .vacio{background:var(--panel);border:1px dashed #334155;border-radius:14px;padding:18px;color:var(--muted);font-size:13px}
 
   /* Cierre */
@@ -177,14 +179,12 @@
 "use strict";
 const estado = { oportunidades: [], areas: [], admin: "50237648910", moneda: "Q",
                  monedaNombre: "quetzales", marcaWhatsapp: "Oportunidades de Negocio Guatemala",
-                 tel: "+502 3764 8910" };
+                 tel: "+502 3764 8910", planCompleto: "" };
 const $ = (s) => document.querySelector(s);
 let q = new Intl.NumberFormat("es-GT");
 
 const waPlan = (titulo) => `https://wa.me/${estado.admin}?text=` + encodeURIComponent(
   `Hola, vi en ${estado.marcaWhatsapp} la oportunidad «${titulo}» y quiero un plan de negocios detallado.`);
-const waWeb = (titulo) => `https://wa.me/${estado.admin}?text=` + encodeURIComponent(
-  `Hola, vi en ${estado.marcaWhatsapp} la oportunidad «${titulo}» y quiero la landing page del negocio.`);
 
 function tarjeta(o, indice) {
   const art = document.createElement("article");
@@ -206,9 +206,10 @@ function tarjeta(o, indice) {
       </div>
       <div class="acciones">
         ${o.plan
-          ? `<a class="mini plan" href="${o.plan}" download>Generar plan de negocios</a>`
+          ? `<a class="mini plan" href="${o.plan}" download>Plan de negocios básico</a>`
           : `<a class="mini wa" href="${waPlan(o.titulo)}" target="_blank" rel="noopener">Pedir plan de negocios</a>`}
-        <a class="mini wa" href="${waWeb(o.titulo)}" target="_blank" rel="noopener">Pedir landing page</a>
+        ${estado.planCompleto
+          ? `<a class="mini completo" href="${estado.planCompleto}" target="_blank" rel="noopener">Plan de negocios completo</a>` : ""}
       </div>
     </div>`;
   return art;
@@ -247,6 +248,7 @@ async function cargar() {
     estado.moneda = datos.moneda || estado.moneda;
     estado.monedaNombre = datos.moneda_nombre || estado.monedaNombre;
     estado.marcaWhatsapp = datos.marca_whatsapp || estado.marcaWhatsapp;
+    estado.planCompleto = datos.plan_completo || "";
     q = new Intl.NumberFormat(datos.locale || "es-GT");
     const pais = datos.pais || "Guatemala";
     const marca = datos.marca || "GT";
