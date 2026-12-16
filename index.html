@@ -260,7 +260,6 @@ async function cargar() {
     $("#sub").textContent = `Repositorio abierto · cifras en ${estado.monedaNombre} · ${estado.areas.length} áreas de negocio`;
     $("#hero").textContent = `Las ${datos.total} ideas de negocio de la serie, con inversión inicial, ganancia estimada del año 1 y el problema de mercado que resuelven.`;
     $("#pie").textContent = `Cifras en ${estado.monedaNombre}, estimadas para micro y pequeña empresa en ${pais}. Ideas realistas, con fundamento real: las ordena y proyecta un sistema de inteligencia artificial. No respondemos por los resultados de ponerlas en marcha.`;
-    $("#tel").textContent = estado.tel;
     for (const s of document.querySelectorAll(".pais")) s.textContent = pais;
     for (const a of document.querySelectorAll("a[data-wa]")) a.href = `https://wa.me/${estado.admin}`;
   } catch (e) {
