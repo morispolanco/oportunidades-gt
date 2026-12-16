@@ -171,7 +171,7 @@
 "use strict";
 const estado = { oportunidades: [], areas: [], admin: "50237648910", moneda: "Q",
                  monedaNombre: "quetzales", marcaWhatsapp: "Oportunidades de Negocio Guatemala",
-                 tel: "+502 3764 8910", planCompleto: "", precios: {} };
+                 tel: "+502 3764 8910", planCompleto: "", precios: {}, stripeLink: "" };
 const $ = (s) => document.querySelector(s);
 let q = new Intl.NumberFormat("es-GT");
 
@@ -203,10 +203,12 @@ function tarjeta(o, indice) {
         ${o.plan
           ? `<a class="mini plan" href="${o.plan}" download>Plan de negocios básico</a>`
           : `<a class="mini wa" href="${waPlan(o.titulo)}" target="_blank" rel="noopener">Pedir plan de negocios</a>`}
-        ${estado.precios.plan_completo
-          ? `<a class="mini compra" href="${waComprar(o.titulo)}" target="_blank" rel="noopener">Plan completo · ${precio(estado.precios.plan_completo)}</a>`
-          : (o.plan_completo || estado.planCompleto
-            ? `<a class="mini completo" href="${o.plan_completo || estado.planCompleto}" target="_blank" rel="noopener">Plan de negocios completo</a>` : "")}
+        ${estado.stripeLink
+          ? `<a class="mini compra" href="${estado.stripeLink}?client_reference_id=${encodeURIComponent(o.clave || "")}" target="_blank" rel="noopener">Comprar plan completo · ${precio(estado.precios.plan_completo)}</a>`
+          : (estado.precios.plan_completo
+            ? `<a class="mini compra" href="${waComprar(o.titulo)}" target="_blank" rel="noopener">Plan completo · ${precio(estado.precios.plan_completo)}</a>`
+            : (o.plan_completo || estado.planCompleto
+              ? `<a class="mini completo" href="${o.plan_completo || estado.planCompleto}" target="_blank" rel="noopener">Plan de negocios completo</a>` : ""))}
       </div>
     </div>`;
   return art;
@@ -247,6 +249,7 @@ async function cargar() {
     estado.marcaWhatsapp = datos.marca_whatsapp || estado.marcaWhatsapp;
     estado.planCompleto = datos.plan_completo || "";
     estado.precios = datos.precios || {};
+    estado.stripeLink = datos.stripe_link || "";
     q = new Intl.NumberFormat(datos.locale || "es-GT");
     const pais = datos.pais || "Guatemala";
     const marca = datos.marca || "GT";

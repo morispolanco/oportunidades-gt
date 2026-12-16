@@ -13,6 +13,7 @@
   "landing": 750,
   "paquete_5": 1200
  },
+ "stripe_link": "",
  "total": 150,
  "areas": [
   {
@@ -178,6 +179,7 @@
    "retorno": 9.6,
    "origen": "negocios-gt · episodio 01",
    "foto": "oportunidades/negocios-gt-ep01-1.jpg",
+   "clave": "negocios-gt-ep01-1",
    "plan": "planes/negocios-gt-ep01-1.pdf",
    "plan_completo": null
   },
@@ -192,6 +194,7 @@
    "retorno": 8.1,
    "origen": "negocios-gt · episodio 01",
    "foto": "oportunidades/negocios-gt-ep01-2.jpg",
+   "clave": "negocios-gt-ep01-2",
    "plan": "planes/negocios-gt-ep01-2.pdf",
    "plan_completo": null
   },
@@ -206,6 +209,7 @@
    "retorno": 5.2,
    "origen": "negocios-gt · episodio 01",
    "foto": "oportunidades/negocios-gt-ep01-3.jpg",
+   "clave": "negocios-gt-ep01-3",
    "plan": "planes/negocios-gt-ep01-3.pdf",
    "plan_completo": null
   },
@@ -220,6 +224,7 @@
    "retorno": 8.2,
    "origen": "negocios-gt · episodio 01",
    "foto": "oportunidades/negocios-gt-ep01-4.jpg",
+   "clave": "negocios-gt-ep01-4",
    "plan": "planes/negocios-gt-ep01-4.pdf",
    "plan_completo": null
   },
@@ -234,6 +239,7 @@
    "retorno": 3.7,
    "origen": "negocios-gt · episodio 01",
    "foto": "oportunidades/negocios-gt-ep01-5.jpg",
+   "clave": "negocios-gt-ep01-5",
    "plan": "planes/negocios-gt-ep01-5.pdf",
    "plan_completo": null
   },
@@ -248,6 +254,7 @@
    "retorno": 8.8,
    "origen": "negocios-gt · episodio 02",
    "foto": "oportunidades/negocios-gt-ep02-1.jpg",
+   "clave": "negocios-gt-ep02-1",
    "plan": "planes/negocios-gt-ep02-1.pdf",
    "plan_completo": null
   },
@@ -262,6 +269,7 @@
    "retorno": 7.8,
    "origen": "negocios-gt · episodio 02",
    "foto": "oportunidades/negocios-gt-ep02-2.jpg",
+   "clave": "negocios-gt-ep02-2",
    "plan": "planes/negocios-gt-ep02-2.pdf",
    "plan_completo": null
   },
@@ -276,6 +284,7 @@
    "retorno": 7.9,
    "origen": "negocios-gt · episodio 02",
    "foto": "oportunidades/negocios-gt-ep02-3.jpg",
+   "clave": "negocios-gt-ep02-3",
    "plan": "planes/negocios-gt-ep02-3.pdf",
    "plan_completo": null
   },
@@ -290,6 +299,7 @@
    "retorno": 8.0,
    "origen": "negocios-gt · episodio 02",
    "foto": "oportunidades/negocios-gt-ep02-4.jpg",
+   "clave": "negocios-gt-ep02-4",
    "plan": "planes/negocios-gt-ep02-4.pdf",
    "plan_completo": null
   },
@@ -304,6 +314,7 @@
    "retorno": 11.2,
    "origen": "negocios-gt · episodio 02",
    "foto": "oportunidades/negocios-gt-ep02-5.jpg",
+   "clave": "negocios-gt-ep02-5",
    "plan": "planes/negocios-gt-ep02-5.pdf",
    "plan_completo": null
   },
@@ -318,6 +329,7 @@
    "retorno": 5.0,
    "origen": "negocios-gt · episodio 03",
    "foto": "oportunidades/negocios-gt-ep03-1.jpg",
+   "clave": "negocios-gt-ep03-1",
    "plan": "planes/negocios-gt-ep03-1.pdf",
    "plan_completo": null
   },
@@ -332,6 +344,7 @@
    "retorno": 3.1,
    "origen": "negocios-gt · episodio 03",
    "foto": "oportunidades/negocios-gt-ep03-2.jpg",
+   "clave": "negocios-gt-ep03-2",
    "plan": "planes/negocios-gt-ep03-2.pdf",
    "plan_completo": null
   },
@@ -346,6 +359,7 @@
    "retorno": 5.7,
    "origen": "negocios-gt · episodio 03",
    "foto": "oportunidades/negocios-gt-ep03-3.jpg",
+   "clave": "negocios-gt-ep03-3",
    "plan": "planes/negocios-gt-ep03-3.pdf",
    "plan_completo": null
   },
@@ -360,6 +374,7 @@
    "retorno": 3.2,
    "origen": "negocios-gt · episodio 03",
    "foto": "oportunidades/negocios-gt-ep03-4.jpg",
+   "clave": "negocios-gt-ep03-4",
    "plan": "planes/negocios-gt-ep03-4.pdf",
    "plan_completo": null
   },
@@ -374,6 +389,7 @@
    "retorno": 4.1,
    "origen": "negocios-gt · episodio 03",
    "foto": "oportunidades/negocios-gt-ep03-5.jpg",
+   "clave": "negocios-gt-ep03-5",
    "plan": "planes/negocios-gt-ep03-5.pdf",
    "plan_completo": null
   },
@@ -388,6 +404,7 @@
    "retorno": 7.5,
    "origen": "negocios-gt · episodio 04",
    "foto": "oportunidades/negocios-gt-ep04-1.jpg",
+   "clave": "negocios-gt-ep04-1",
    "plan": "planes/negocios-gt-ep04-1.pdf",
    "plan_completo": null
   },
@@ -402,6 +419,7 @@
    "retorno": 3.2,
    "origen": "negocios-gt · episodio 04",
    "foto": "oportunidades/negocios-gt-ep04-2.jpg",
+   "clave": "negocios-gt-ep04-2",
    "plan": "planes/negocios-gt-ep04-2.pdf",
    "plan_completo": null
   },
@@ -416,6 +434,7 @@
    "retorno": 4.2,
    "origen": "negocios-gt · episodio 04",
    "foto": "oportunidades/negocios-gt-ep04-3.jpg",
+   "clave": "negocios-gt-ep04-3",
    "plan": "planes/negocios-gt-ep04-3.pdf",
    "plan_completo": null
   },
@@ -430,6 +449,7 @@
    "retorno": 3.5,
    "origen": "negocios-gt · episodio 04",
    "foto": "oportunidades/negocios-gt-ep04-4.jpg",
+   "clave": "negocios-gt-ep04-4",
    "plan": "planes/negocios-gt-ep04-4.pdf",
    "plan_completo": null
   },
@@ -444,6 +464,7 @@
    "retorno": 10.6,
    "origen": "negocios-gt · episodio 04",
    "foto": "oportunidades/negocios-gt-ep04-5.jpg",
+   "clave": "negocios-gt-ep04-5",
    "plan": "planes/negocios-gt-ep04-5.pdf",
    "plan_completo": null
   },
@@ -458,6 +479,7 @@
    "retorno": 16.0,
    "origen": "negocios-gt · episodio 05",
    "foto": "oportunidades/negocios-gt-ep05-1.jpg",
+   "clave": "negocios-gt-ep05-1",
    "plan": "planes/negocios-gt-ep05-1.pdf",
    "plan_completo": null
   },
@@ -472,6 +494,7 @@
    "retorno": 4.2,
    "origen": "negocios-gt · episodio 05",
    "foto": "oportunidades/negocios-gt-ep05-2.jpg",
+   "clave": "negocios-gt-ep05-2",
    "plan": "planes/negocios-gt-ep05-2.pdf",
    "plan_completo": null
   },
@@ -486,6 +509,7 @@
    "retorno": 4.4,
    "origen": "negocios-gt · episodio 05",
    "foto": "oportunidades/negocios-gt-ep05-3.jpg",
+   "clave": "negocios-gt-ep05-3",
    "plan": "planes/negocios-gt-ep05-3.pdf",
    "plan_completo": null
   },
@@ -500,6 +524,7 @@
    "retorno": 5.4,
    "origen": "negocios-gt · episodio 05",
    "foto": "oportunidades/negocios-gt-ep05-4.jpg",
+   "clave": "negocios-gt-ep05-4",
    "plan": "planes/negocios-gt-ep05-4.pdf",
    "plan_completo": null
   },
@@ -514,6 +539,7 @@
    "retorno": 4.9,
    "origen": "negocios-gt · episodio 05",
    "foto": "oportunidades/negocios-gt-ep05-5.jpg",
+   "clave": "negocios-gt-ep05-5",
    "plan": "planes/negocios-gt-ep05-5.pdf",
    "plan_completo": null
   },
@@ -528,6 +554,7 @@
    "retorno": 8.1,
    "origen": "negocios-gt · episodio 06",
    "foto": "oportunidades/negocios-gt-ep06-1.jpg",
+   "clave": "negocios-gt-ep06-1",
    "plan": "planes/negocios-gt-ep06-1.pdf",
    "plan_completo": null
   },
@@ -542,6 +569,7 @@
    "retorno": 6.6,
    "origen": "negocios-gt · episodio 06",
    "foto": "oportunidades/negocios-gt-ep06-2.jpg",
+   "clave": "negocios-gt-ep06-2",
    "plan": "planes/negocios-gt-ep06-2.pdf",
    "plan_completo": null
   },
@@ -556,6 +584,7 @@
    "retorno": 6.2,
    "origen": "negocios-gt · episodio 06",
    "foto": "oportunidades/negocios-gt-ep06-3.jpg",
+   "clave": "negocios-gt-ep06-3",
    "plan": "planes/negocios-gt-ep06-3.pdf",
    "plan_completo": null
   },
@@ -570,6 +599,7 @@
    "retorno": 6.8,
    "origen": "negocios-gt · episodio 06",
    "foto": "oportunidades/negocios-gt-ep06-4.jpg",
+   "clave": "negocios-gt-ep06-4",
    "plan": "planes/negocios-gt-ep06-4.pdf",
    "plan_completo": null
   },
@@ -584,6 +614,7 @@
    "retorno": 7.8,
    "origen": "negocios-gt · episodio 06",
    "foto": "oportunidades/negocios-gt-ep06-5.jpg",
+   "clave": "negocios-gt-ep06-5",
    "plan": "planes/negocios-gt-ep06-5.pdf",
    "plan_completo": null
   },
@@ -598,6 +629,7 @@
    "retorno": 6.8,
    "origen": "negocios-gt · episodio 07",
    "foto": "oportunidades/negocios-gt-ep07-1.jpg",
+   "clave": "negocios-gt-ep07-1",
    "plan": "planes/negocios-gt-ep07-1.pdf",
    "plan_completo": null
   },
@@ -612,6 +644,7 @@
    "retorno": 6.7,
    "origen": "negocios-gt · episodio 07",
    "foto": "oportunidades/negocios-gt-ep07-2.jpg",
+   "clave": "negocios-gt-ep07-2",
    "plan": "planes/negocios-gt-ep07-2.pdf",
    "plan_completo": null
   },
@@ -626,6 +659,7 @@
    "retorno": 5.7,
    "origen": "negocios-gt · episodio 07",
    "foto": "oportunidades/negocios-gt-ep07-3.jpg",
+   "clave": "negocios-gt-ep07-3",
    "plan": "planes/negocios-gt-ep07-3.pdf",
    "plan_completo": null
   },
@@ -640,6 +674,7 @@
    "retorno": 3.4,
    "origen": "negocios-gt · episodio 07",
    "foto": "oportunidades/negocios-gt-ep07-4.jpg",
+   "clave": "negocios-gt-ep07-4",
    "plan": "planes/negocios-gt-ep07-4.pdf",
    "plan_completo": null
   },
@@ -654,6 +689,7 @@
    "retorno": 6.0,
    "origen": "negocios-gt · episodio 07",
    "foto": "oportunidades/negocios-gt-ep07-5.jpg",
+   "clave": "negocios-gt-ep07-5",
    "plan": "planes/negocios-gt-ep07-5.pdf",
    "plan_completo": null
   },
@@ -668,6 +704,7 @@
    "retorno": 8.8,
    "origen": "negocios-gt · episodio 08",
    "foto": "oportunidades/negocios-gt-ep08-1.jpg",
+   "clave": "negocios-gt-ep08-1",
    "plan": "planes/negocios-gt-ep08-1.pdf",
    "plan_completo": null
   },
@@ -682,6 +719,7 @@
    "retorno": 7.8,
    "origen": "negocios-gt · episodio 08",
    "foto": "oportunidades/negocios-gt-ep08-2.jpg",
+   "clave": "negocios-gt-ep08-2",
    "plan": "planes/negocios-gt-ep08-2.pdf",
    "plan_completo": null
   },
@@ -696,6 +734,7 @@
    "retorno": 8.7,
    "origen": "negocios-gt · episodio 08",
    "foto": "oportunidades/negocios-gt-ep08-3.jpg",
+   "clave": "negocios-gt-ep08-3",
    "plan": "planes/negocios-gt-ep08-3.pdf",
    "plan_completo": null
   },
@@ -710,6 +749,7 @@
    "retorno": 7.8,
    "origen": "negocios-gt · episodio 08",
    "foto": "oportunidades/negocios-gt-ep08-4.jpg",
+   "clave": "negocios-gt-ep08-4",
    "plan": "planes/negocios-gt-ep08-4.pdf",
    "plan_completo": null
   },
@@ -724,6 +764,7 @@
    "retorno": 4.1,
    "origen": "negocios-gt · episodio 08",
    "foto": "oportunidades/negocios-gt-ep08-5.jpg",
+   "clave": "negocios-gt-ep08-5",
    "plan": "planes/negocios-gt-ep08-5.pdf",
    "plan_completo": null
   },
@@ -738,6 +779,7 @@
    "retorno": 9.3,
    "origen": "negocios-gt · episodio 09",
    "foto": "oportunidades/negocios-gt-ep09-1.jpg",
+   "clave": "negocios-gt-ep09-1",
    "plan": "planes/negocios-gt-ep09-1.pdf",
    "plan_completo": null
   },
@@ -752,6 +794,7 @@
    "retorno": 11.5,
    "origen": "negocios-gt · episodio 09",
    "foto": "oportunidades/negocios-gt-ep09-2.jpg",
+   "clave": "negocios-gt-ep09-2",
    "plan": "planes/negocios-gt-ep09-2.pdf",
    "plan_completo": null
   },
@@ -766,6 +809,7 @@
    "retorno": 10.0,
    "origen": "negocios-gt · episodio 09",
    "foto": "oportunidades/negocios-gt-ep09-3.jpg",
+   "clave": "negocios-gt-ep09-3",
    "plan": "planes/negocios-gt-ep09-3.pdf",
    "plan_completo": null
   },
@@ -780,6 +824,7 @@
    "retorno": 8.8,
    "origen": "negocios-gt · episodio 09",
    "foto": "oportunidades/negocios-gt-ep09-4.jpg",
+   "clave": "negocios-gt-ep09-4",
    "plan": "planes/negocios-gt-ep09-4.pdf",
    "plan_completo": null
   },
@@ -794,6 +839,7 @@
    "retorno": 9.1,
    "origen": "negocios-gt · episodio 09",
    "foto": "oportunidades/negocios-gt-ep09-5.jpg",
+   "clave": "negocios-gt-ep09-5",
    "plan": "planes/negocios-gt-ep09-5.pdf",
    "plan_completo": null
   },
@@ -808,6 +854,7 @@
    "retorno": 4.3,
    "origen": "negocios-gt · episodio 10",
    "foto": "oportunidades/negocios-gt-ep10-1.jpg",
+   "clave": "negocios-gt-ep10-1",
    "plan": "planes/negocios-gt-ep10-1.pdf",
    "plan_completo": null
   },
@@ -822,6 +869,7 @@
    "retorno": 8.3,
    "origen": "negocios-gt · episodio 10",
    "foto": "oportunidades/negocios-gt-ep10-2.jpg",
+   "clave": "negocios-gt-ep10-2",
    "plan": "planes/negocios-gt-ep10-2.pdf",
    "plan_completo": null
   },
@@ -836,6 +884,7 @@
    "retorno": 6.1,
    "origen": "negocios-gt · episodio 10",
    "foto": "oportunidades/negocios-gt-ep10-3.jpg",
+   "clave": "negocios-gt-ep10-3",
    "plan": "planes/negocios-gt-ep10-3.pdf",
    "plan_completo": null
   },
@@ -850,6 +899,7 @@
    "retorno": 6.7,
    "origen": "negocios-gt · episodio 10",
    "foto": "oportunidades/negocios-gt-ep10-4.jpg",
+   "clave": "negocios-gt-ep10-4",
    "plan": "planes/negocios-gt-ep10-4.pdf",
    "plan_completo": null
   },
@@ -864,6 +914,7 @@
    "retorno": 4.4,
    "origen": "negocios-gt · episodio 10",
    "foto": "oportunidades/negocios-gt-ep10-5.jpg",
+   "clave": "negocios-gt-ep10-5",
    "plan": "planes/negocios-gt-ep10-5.pdf",
    "plan_completo": null
   },
@@ -878,6 +929,7 @@
    "retorno": 7.8,
    "origen": "negocios-gt · episodio 11",
    "foto": "oportunidades/negocios-gt-ep11-1.jpg",
+   "clave": "negocios-gt-ep11-1",
    "plan": "planes/negocios-gt-ep11-1.pdf",
    "plan_completo": null
   },
@@ -892,6 +944,7 @@
    "retorno": 9.7,
    "origen": "negocios-gt · episodio 11",
    "foto": "oportunidades/negocios-gt-ep11-2.jpg",
+   "clave": "negocios-gt-ep11-2",
    "plan": "planes/negocios-gt-ep11-2.pdf",
    "plan_completo": null
   },
@@ -906,6 +959,7 @@
    "retorno": 5.2,
    "origen": "negocios-gt · episodio 11",
    "foto": "oportunidades/negocios-gt-ep11-3.jpg",
+   "clave": "negocios-gt-ep11-3",
    "plan": "planes/negocios-gt-ep11-3.pdf",
    "plan_completo": null
   },
@@ -920,6 +974,7 @@
    "retorno": 8.9,
    "origen": "negocios-gt · episodio 11",
    "foto": "oportunidades/negocios-gt-ep11-4.jpg",
+   "clave": "negocios-gt-ep11-4",
    "plan": "planes/negocios-gt-ep11-4.pdf",
    "plan_completo": null
   },
@@ -934,6 +989,7 @@
    "retorno": 7.3,
    "origen": "negocios-gt · episodio 11",
    "foto": "oportunidades/negocios-gt-ep11-5.jpg",
+   "clave": "negocios-gt-ep11-5",
    "plan": "planes/negocios-gt-ep11-5.pdf",
    "plan_completo": null
   },
@@ -948,6 +1004,7 @@
    "retorno": 13.5,
    "origen": "negocios-gt · episodio 12",
    "foto": "oportunidades/negocios-gt-ep12-1.jpg",
+   "clave": "negocios-gt-ep12-1",
    "plan": "planes/negocios-gt-ep12-1.pdf",
    "plan_completo": null
   },
@@ -962,6 +1019,7 @@
    "retorno": 14.4,
    "origen": "negocios-gt · episodio 12",
    "foto": "oportunidades/negocios-gt-ep12-2.jpg",
+   "clave": "negocios-gt-ep12-2",
    "plan": "planes/negocios-gt-ep12-2.pdf",
    "plan_completo": null
   },
@@ -976,6 +1034,7 @@
    "retorno": 13.3,
    "origen": "negocios-gt · episodio 12",
    "foto": "oportunidades/negocios-gt-ep12-3.jpg",
+   "clave": "negocios-gt-ep12-3",
    "plan": "planes/negocios-gt-ep12-3.pdf",
    "plan_completo": null
   },
@@ -990,6 +1049,7 @@
    "retorno": 5.9,
    "origen": "negocios-gt · episodio 12",
    "foto": "oportunidades/negocios-gt-ep12-4.jpg",
+   "clave": "negocios-gt-ep12-4",
    "plan": "planes/negocios-gt-ep12-4.pdf",
    "plan_completo": null
   },
@@ -1004,6 +1064,7 @@
    "retorno": 4.9,
    "origen": "negocios-gt · episodio 12",
    "foto": "oportunidades/negocios-gt-ep12-5.jpg",
+   "clave": "negocios-gt-ep12-5",
    "plan": "planes/negocios-gt-ep12-5.pdf",
    "plan_completo": null
   },
@@ -1018,6 +1079,7 @@
    "retorno": 18.1,
    "origen": "negocios-gt · episodio 13",
    "foto": "oportunidades/negocios-gt-ep13-1.jpg",
+   "clave": "negocios-gt-ep13-1",
    "plan": "planes/negocios-gt-ep13-1.pdf",
    "plan_completo": null
   },
@@ -1032,6 +1094,7 @@
    "retorno": 18.3,
    "origen": "negocios-gt · episodio 13",
    "foto": "oportunidades/negocios-gt-ep13-2.jpg",
+   "clave": "negocios-gt-ep13-2",
    "plan": "planes/negocios-gt-ep13-2.pdf",
    "plan_completo": null
   },
@@ -1046,6 +1109,7 @@
    "retorno": 9.3,
    "origen": "negocios-gt · episodio 13",
    "foto": "oportunidades/negocios-gt-ep13-3.jpg",
+   "clave": "negocios-gt-ep13-3",
    "plan": "planes/negocios-gt-ep13-3.pdf",
    "plan_completo": null
   },
@@ -1060,6 +1124,7 @@
    "retorno": 5.8,
    "origen": "negocios-gt · episodio 13",
    "foto": "oportunidades/negocios-gt-ep13-4.jpg",
+   "clave": "negocios-gt-ep13-4",
    "plan": "planes/negocios-gt-ep13-4.pdf",
    "plan_completo": null
   },
@@ -1074,6 +1139,7 @@
    "retorno": 12.8,
    "origen": "negocios-gt · episodio 13",
    "foto": "oportunidades/negocios-gt-ep13-5.jpg",
+   "clave": "negocios-gt-ep13-5",
    "plan": "planes/negocios-gt-ep13-5.pdf",
    "plan_completo": null
   },
@@ -1088,6 +1154,7 @@
    "retorno": 3.2,
    "origen": "negocios-gt · episodio 14",
    "foto": "oportunidades/negocios-gt-ep14-1.jpg",
+   "clave": "negocios-gt-ep14-1",
    "plan": "planes/negocios-gt-ep14-1.pdf",
    "plan_completo": null
   },
@@ -1102,6 +1169,7 @@
    "retorno": 7.5,
    "origen": "negocios-gt · episodio 14",
    "foto": "oportunidades/negocios-gt-ep14-2.jpg",
+   "clave": "negocios-gt-ep14-2",
    "plan": "planes/negocios-gt-ep14-2.pdf",
    "plan_completo": null
   },
@@ -1116,6 +1184,7 @@
    "retorno": 9.2,
    "origen": "negocios-gt · episodio 14",
    "foto": "oportunidades/negocios-gt-ep14-3.jpg",
+   "clave": "negocios-gt-ep14-3",
    "plan": "planes/negocios-gt-ep14-3.pdf",
    "plan_completo": null
   },
@@ -1130,6 +1199,7 @@
    "retorno": 5.4,
    "origen": "negocios-gt · episodio 14",
    "foto": "oportunidades/negocios-gt-ep14-4.jpg",
+   "clave": "negocios-gt-ep14-4",
    "plan": "planes/negocios-gt-ep14-4.pdf",
    "plan_completo": null
   },
@@ -1144,6 +1214,7 @@
    "retorno": 10.5,
    "origen": "negocios-gt · episodio 14",
    "foto": "oportunidades/negocios-gt-ep14-5.jpg",
+   "clave": "negocios-gt-ep14-5",
    "plan": "planes/negocios-gt-ep14-5.pdf",
    "plan_completo": null
   },
@@ -1158,6 +1229,7 @@
    "retorno": 5.5,
    "origen": "negocios-gt · episodio 15",
    "foto": "oportunidades/negocios-gt-ep15-1.jpg",
+   "clave": "negocios-gt-ep15-1",
    "plan": "planes/negocios-gt-ep15-1.pdf",
    "plan_completo": null
   },
@@ -1172,6 +1244,7 @@
    "retorno": 4.6,
    "origen": "negocios-gt · episodio 15",
    "foto": "oportunidades/negocios-gt-ep15-2.jpg",
+   "clave": "negocios-gt-ep15-2",
    "plan": "planes/negocios-gt-ep15-2.pdf",
    "plan_completo": null
   },
@@ -1186,6 +1259,7 @@
    "retorno": 3.3,
    "origen": "negocios-gt · episodio 15",
    "foto": "oportunidades/negocios-gt-ep15-3.jpg",
+   "clave": "negocios-gt-ep15-3",
    "plan": "planes/negocios-gt-ep15-3.pdf",
    "plan_completo": null
   },
@@ -1200,6 +1274,7 @@
    "retorno": 6.8,
    "origen": "negocios-gt · episodio 15",
    "foto": "oportunidades/negocios-gt-ep15-4.jpg",
+   "clave": "negocios-gt-ep15-4",
    "plan": "planes/negocios-gt-ep15-4.pdf",
    "plan_completo": null
   },
@@ -1214,6 +1289,7 @@
    "retorno": 6.7,
    "origen": "negocios-gt · episodio 15",
    "foto": "oportunidades/negocios-gt-ep15-5.jpg",
+   "clave": "negocios-gt-ep15-5",
    "plan": "planes/negocios-gt-ep15-5.pdf",
    "plan_completo": null
   },
@@ -1228,6 +1304,7 @@
    "retorno": 10.4,
    "origen": "negocios-gt · episodio 16",
    "foto": "oportunidades/negocios-gt-ep16-1.jpg",
+   "clave": "negocios-gt-ep16-1",
    "plan": "planes/negocios-gt-ep16-1.pdf",
    "plan_completo": null
   },
@@ -1242,6 +1319,7 @@
    "retorno": 8.2,
    "origen": "negocios-gt · episodio 16",
    "foto": "oportunidades/negocios-gt-ep16-2.jpg",
+   "clave": "negocios-gt-ep16-2",
    "plan": "planes/negocios-gt-ep16-2.pdf",
    "plan_completo": null
   },
@@ -1256,6 +1334,7 @@
    "retorno": 4.2,
    "origen": "negocios-gt · episodio 16",
    "foto": "oportunidades/negocios-gt-ep16-3.jpg",
+   "clave": "negocios-gt-ep16-3",
    "plan": "planes/negocios-gt-ep16-3.pdf",
    "plan_completo": null
   },
@@ -1270,6 +1349,7 @@
    "retorno": 6.2,
    "origen": "negocios-gt · episodio 16",
    "foto": "oportunidades/negocios-gt-ep16-4.jpg",
+   "clave": "negocios-gt-ep16-4",
    "plan": "planes/negocios-gt-ep16-4.pdf",
    "plan_completo": null
   },
@@ -1284,6 +1364,7 @@
    "retorno": 7.3,
    "origen": "negocios-gt · episodio 16",
    "foto": "oportunidades/negocios-gt-ep16-5.jpg",
+   "clave": "negocios-gt-ep16-5",
    "plan": "planes/negocios-gt-ep16-5.pdf",
    "plan_completo": null
   },
@@ -1298,6 +1379,7 @@
    "retorno": 6.2,
    "origen": "negocios-gt · episodio 17",
    "foto": "oportunidades/negocios-gt-ep17-1.jpg",
+   "clave": "negocios-gt-ep17-1",
    "plan": "planes/negocios-gt-ep17-1.pdf",
    "plan_completo": null
   },
@@ -1312,6 +1394,7 @@
    "retorno": 5.1,
    "origen": "negocios-gt · episodio 17",
    "foto": "oportunidades/negocios-gt-ep17-2.jpg",
+   "clave": "negocios-gt-ep17-2",
    "plan": "planes/negocios-gt-ep17-2.pdf",
    "plan_completo": null
   },
@@ -1326,6 +1409,7 @@
    "retorno": 5.7,
    "origen": "negocios-gt · episodio 17",
    "foto": "oportunidades/negocios-gt-ep17-3.jpg",
+   "clave": "negocios-gt-ep17-3",
    "plan": "planes/negocios-gt-ep17-3.pdf",
    "plan_completo": null
   },
@@ -1340,6 +1424,7 @@
    "retorno": 5.2,
    "origen": "negocios-gt · episodio 17",
    "foto": "oportunidades/negocios-gt-ep17-4.jpg",
+   "clave": "negocios-gt-ep17-4",
    "plan": "planes/negocios-gt-ep17-4.pdf",
    "plan_completo": null
   },
@@ -1354,6 +1439,7 @@
    "retorno": 7.9,
    "origen": "negocios-gt · episodio 17",
    "foto": "oportunidades/negocios-gt-ep17-5.jpg",
+   "clave": "negocios-gt-ep17-5",
    "plan": "planes/negocios-gt-ep17-5.pdf",
    "plan_completo": null
   },
@@ -1368,6 +1454,7 @@
    "retorno": 16.5,
    "origen": "negocios-gt · episodio 18",
    "foto": "oportunidades/negocios-gt-ep18-1.jpg",
+   "clave": "negocios-gt-ep18-1",
    "plan": "planes/negocios-gt-ep18-1.pdf",
    "plan_completo": null
   },
@@ -1382,6 +1469,7 @@
    "retorno": 11.7,
    "origen": "negocios-gt · episodio 18",
    "foto": "oportunidades/negocios-gt-ep18-2.jpg",
+   "clave": "negocios-gt-ep18-2",
    "plan": "planes/negocios-gt-ep18-2.pdf",
    "plan_completo": null
   },
@@ -1396,6 +1484,7 @@
    "retorno": 11.3,
    "origen": "negocios-gt · episodio 18",
    "foto": "oportunidades/negocios-gt-ep18-3.jpg",
+   "clave": "negocios-gt-ep18-3",
    "plan": "planes/negocios-gt-ep18-3.pdf",
    "plan_completo": null
   },
@@ -1410,6 +1499,7 @@
    "retorno": 8.4,
    "origen": "negocios-gt · episodio 18",
    "foto": "oportunidades/negocios-gt-ep18-4.jpg",
+   "clave": "negocios-gt-ep18-4",
    "plan": "planes/negocios-gt-ep18-4.pdf",
    "plan_completo": null
   },
@@ -1424,6 +1514,7 @@
    "retorno": 8.9,
    "origen": "negocios-gt · episodio 18",
    "foto": "oportunidades/negocios-gt-ep18-5.jpg",
+   "clave": "negocios-gt-ep18-5",
    "plan": "planes/negocios-gt-ep18-5.pdf",
    "plan_completo": null
   },
@@ -1438,6 +1529,7 @@
    "retorno": 8.6,
    "origen": "negocios-gt · episodio 19",
    "foto": "oportunidades/negocios-gt-ep19-1.jpg",
+   "clave": "negocios-gt-ep19-1",
    "plan": "planes/negocios-gt-ep19-1.pdf",
    "plan_completo": null
   },
@@ -1452,6 +1544,7 @@
    "retorno": 5.6,
    "origen": "negocios-gt · episodio 19",
    "foto": "oportunidades/negocios-gt-ep19-2.jpg",
+   "clave": "negocios-gt-ep19-2",
    "plan": "planes/negocios-gt-ep19-2.pdf",
    "plan_completo": null
   },
@@ -1466,6 +1559,7 @@
    "retorno": 4.6,
    "origen": "negocios-gt · episodio 19",
    "foto": "oportunidades/negocios-gt-ep19-3.jpg",
+   "clave": "negocios-gt-ep19-3",
    "plan": "planes/negocios-gt-ep19-3.pdf",
    "plan_completo": null
   },
@@ -1480,6 +1574,7 @@
    "retorno": 3.4,
    "origen": "negocios-gt · episodio 19",
    "foto": "oportunidades/negocios-gt-ep19-4.jpg",
+   "clave": "negocios-gt-ep19-4",
    "plan": "planes/negocios-gt-ep19-4.pdf",
    "plan_completo": null
   },
@@ -1494,6 +1589,7 @@
    "retorno": 10.8,
    "origen": "negocios-gt · episodio 19",
    "foto": "oportunidades/negocios-gt-ep19-5.jpg",
+   "clave": "negocios-gt-ep19-5",
    "plan": "planes/negocios-gt-ep19-5.pdf",
    "plan_completo": null
   },
@@ -1508,6 +1604,7 @@
    "retorno": 9.1,
    "origen": "negocios-gt · episodio 20",
    "foto": "oportunidades/negocios-gt-ep20-1.jpg",
+   "clave": "negocios-gt-ep20-1",
    "plan": "planes/negocios-gt-ep20-1.pdf",
    "plan_completo": null
   },
@@ -1522,6 +1619,7 @@
    "retorno": 5.4,
    "origen": "negocios-gt · episodio 20",
    "foto": "oportunidades/negocios-gt-ep20-2.jpg",
+   "clave": "negocios-gt-ep20-2",
    "plan": "planes/negocios-gt-ep20-2.pdf",
    "plan_completo": null
   },
@@ -1536,6 +1634,7 @@
    "retorno": 8.4,
    "origen": "negocios-gt · episodio 20",
    "foto": "oportunidades/negocios-gt-ep20-3.jpg",
+   "clave": "negocios-gt-ep20-3",
    "plan": "planes/negocios-gt-ep20-3.pdf",
    "plan_completo": null
   },
@@ -1550,6 +1649,7 @@
    "retorno": 11.5,
    "origen": "negocios-gt · episodio 20",
    "foto": "oportunidades/negocios-gt-ep20-4.jpg",
+   "clave": "negocios-gt-ep20-4",
    "plan": "planes/negocios-gt-ep20-4.pdf",
    "plan_completo": null
   },
@@ -1564,6 +1664,7 @@
    "retorno": 3.2,
    "origen": "negocios-gt · episodio 20",
    "foto": "oportunidades/negocios-gt-ep20-5.jpg",
+   "clave": "negocios-gt-ep20-5",
    "plan": "planes/negocios-gt-ep20-5.pdf",
    "plan_completo": null
   },
@@ -1578,6 +1679,7 @@
    "retorno": 7.8,
    "origen": "negocios-gt · episodio 21",
    "foto": "oportunidades/negocios-gt-ep21-1.jpg",
+   "clave": "negocios-gt-ep21-1",
    "plan": "planes/negocios-gt-ep21-1.pdf",
    "plan_completo": null
   },
@@ -1592,6 +1694,7 @@
    "retorno": 5.5,
    "origen": "negocios-gt · episodio 21",
    "foto": "oportunidades/negocios-gt-ep21-2.jpg",
+   "clave": "negocios-gt-ep21-2",
    "plan": "planes/negocios-gt-ep21-2.pdf",
    "plan_completo": null
   },
@@ -1606,6 +1709,7 @@
    "retorno": 6.8,
    "origen": "negocios-gt · episodio 21",
    "foto": "oportunidades/negocios-gt-ep21-3.jpg",
+   "clave": "negocios-gt-ep21-3",
    "plan": "planes/negocios-gt-ep21-3.pdf",
    "plan_completo": null
   },
@@ -1620,6 +1724,7 @@
    "retorno": 14.4,
    "origen": "negocios-gt · episodio 21",
    "foto": "oportunidades/negocios-gt-ep21-4.jpg",
+   "clave": "negocios-gt-ep21-4",
    "plan": "planes/negocios-gt-ep21-4.pdf",
    "plan_completo": null
   },
@@ -1634,6 +1739,7 @@
    "retorno": 6.2,
    "origen": "negocios-gt · episodio 21",
    "foto": "oportunidades/negocios-gt-ep21-5.jpg",
+   "clave": "negocios-gt-ep21-5",
    "plan": "planes/negocios-gt-ep21-5.pdf",
    "plan_completo": null
   },
@@ -1648,6 +1754,7 @@
    "retorno": 5.4,
    "origen": "negocios-gt · episodio 22",
    "foto": "oportunidades/negocios-gt-ep22-1.jpg",
+   "clave": "negocios-gt-ep22-1",
    "plan": "planes/negocios-gt-ep22-1.pdf",
    "plan_completo": null
   },
@@ -1662,6 +1769,7 @@
    "retorno": 4.0,
    "origen": "negocios-gt · episodio 22",
    "foto": "oportunidades/negocios-gt-ep22-2.jpg",
+   "clave": "negocios-gt-ep22-2",
    "plan": "planes/negocios-gt-ep22-2.pdf",
    "plan_completo": null
   },
@@ -1676,6 +1784,7 @@
    "retorno": 6.7,
    "origen": "negocios-gt · episodio 22",
    "foto": "oportunidades/negocios-gt-ep22-3.jpg",
+   "clave": "negocios-gt-ep22-3",
    "plan": "planes/negocios-gt-ep22-3.pdf",
    "plan_completo": null
   },
@@ -1690,6 +1799,7 @@
    "retorno": 5.4,
    "origen": "negocios-gt · episodio 22",
    "foto": "oportunidades/negocios-gt-ep22-4.jpg",
+   "clave": "negocios-gt-ep22-4",
    "plan": "planes/negocios-gt-ep22-4.pdf",
    "plan_completo": null
   },
@@ -1704,6 +1814,7 @@
    "retorno": 7.5,
    "origen": "negocios-gt · episodio 22",
    "foto": "oportunidades/negocios-gt-ep22-5.jpg",
+   "clave": "negocios-gt-ep22-5",
    "plan": "planes/negocios-gt-ep22-5.pdf",
    "plan_completo": null
   },
@@ -1718,6 +1829,7 @@
    "retorno": 4.3,
    "origen": "negocios-gt · episodio 23",
    "foto": "oportunidades/negocios-gt-ep23-1.jpg",
+   "clave": "negocios-gt-ep23-1",
    "plan": "planes/negocios-gt-ep23-1.pdf",
    "plan_completo": null
   },
@@ -1732,6 +1844,7 @@
    "retorno": 10.8,
    "origen": "negocios-gt · episodio 23",
    "foto": "oportunidades/negocios-gt-ep23-2.jpg",
+   "clave": "negocios-gt-ep23-2",
    "plan": "planes/negocios-gt-ep23-2.pdf",
    "plan_completo": null
   },
@@ -1746,6 +1859,7 @@
    "retorno": 8.6,
    "origen": "negocios-gt · episodio 23",
    "foto": "oportunidades/negocios-gt-ep23-3.jpg",
+   "clave": "negocios-gt-ep23-3",
    "plan": "planes/negocios-gt-ep23-3.pdf",
    "plan_completo": null
   },
@@ -1760,6 +1874,7 @@
    "retorno": 5.8,
    "origen": "negocios-gt · episodio 23",
    "foto": "oportunidades/negocios-gt-ep23-4.jpg",
+   "clave": "negocios-gt-ep23-4",
    "plan": "planes/negocios-gt-ep23-4.pdf",
    "plan_completo": null
   },
@@ -1774,6 +1889,7 @@
    "retorno": 14.5,
    "origen": "negocios-gt · episodio 23",
    "foto": "oportunidades/negocios-gt-ep23-5.jpg",
+   "clave": "negocios-gt-ep23-5",
    "plan": "planes/negocios-gt-ep23-5.pdf",
    "plan_completo": null
   },
@@ -1788,6 +1904,7 @@
    "retorno": 6.4,
    "origen": "negocios-gt · episodio 24",
    "foto": "oportunidades/negocios-gt-ep24-1.jpg",
+   "clave": "negocios-gt-ep24-1",
    "plan": "planes/negocios-gt-ep24-1.pdf",
    "plan_completo": null
   },
@@ -1802,6 +1919,7 @@
    "retorno": 11.5,
    "origen": "negocios-gt · episodio 24",
    "foto": "oportunidades/negocios-gt-ep24-2.jpg",
+   "clave": "negocios-gt-ep24-2",
    "plan": "planes/negocios-gt-ep24-2.pdf",
    "plan_completo": null
   },
@@ -1816,6 +1934,7 @@
    "retorno": 6.4,
    "origen": "negocios-gt · episodio 24",
    "foto": "oportunidades/negocios-gt-ep24-3.jpg",
+   "clave": "negocios-gt-ep24-3",
    "plan": "planes/negocios-gt-ep24-3.pdf",
    "plan_completo": null
   },
@@ -1830,6 +1949,7 @@
    "retorno": 4.7,
    "origen": "negocios-gt · episodio 24",
    "foto": "oportunidades/negocios-gt-ep24-4.jpg",
+   "clave": "negocios-gt-ep24-4",
    "plan": "planes/negocios-gt-ep24-4.pdf",
    "plan_completo": null
   },
@@ -1844,6 +1964,7 @@
    "retorno": 6.9,
    "origen": "negocios-gt · episodio 24",
    "foto": "oportunidades/negocios-gt-ep24-5.jpg",
+   "clave": "negocios-gt-ep24-5",
    "plan": "planes/negocios-gt-ep24-5.pdf",
    "plan_completo": null
   },
@@ -1858,6 +1979,7 @@
    "retorno": 9.2,
    "origen": "negocios-gt · episodio 25",
    "foto": "oportunidades/negocios-gt-ep25-1.jpg",
+   "clave": "negocios-gt-ep25-1",
    "plan": "planes/negocios-gt-ep25-1.pdf",
    "plan_completo": null
   },
@@ -1872,6 +1994,7 @@
    "retorno": 4.6,
    "origen": "negocios-gt · episodio 25",
    "foto": "oportunidades/negocios-gt-ep25-2.jpg",
+   "clave": "negocios-gt-ep25-2",
    "plan": "planes/negocios-gt-ep25-2.pdf",
    "plan_completo": null
   },
@@ -1886,6 +2009,7 @@
    "retorno": 7.3,
    "origen": "negocios-gt · episodio 25",
    "foto": "oportunidades/negocios-gt-ep25-3.jpg",
+   "clave": "negocios-gt-ep25-3",
    "plan": "planes/negocios-gt-ep25-3.pdf",
    "plan_completo": null
   },
@@ -1900,6 +2024,7 @@
    "retorno": 7.2,
    "origen": "negocios-gt · episodio 25",
    "foto": "oportunidades/negocios-gt-ep25-4.jpg",
+   "clave": "negocios-gt-ep25-4",
    "plan": "planes/negocios-gt-ep25-4.pdf",
    "plan_completo": null
   },
@@ -1914,6 +2039,7 @@
    "retorno": 8.2,
    "origen": "negocios-gt · episodio 25",
    "foto": "oportunidades/negocios-gt-ep25-5.jpg",
+   "clave": "negocios-gt-ep25-5",
    "plan": "planes/negocios-gt-ep25-5.pdf",
    "plan_completo": null
   },
@@ -1928,6 +2054,7 @@
    "retorno": 4.5,
    "origen": "negocios-gt · episodio 26",
    "foto": "oportunidades/negocios-gt-ep26-1.jpg",
+   "clave": "negocios-gt-ep26-1",
    "plan": "planes/negocios-gt-ep26-1.pdf",
    "plan_completo": null
   },
@@ -1942,6 +2069,7 @@
    "retorno": 8.6,
    "origen": "negocios-gt · episodio 26",
    "foto": "oportunidades/negocios-gt-ep26-2.jpg",
+   "clave": "negocios-gt-ep26-2",
    "plan": "planes/negocios-gt-ep26-2.pdf",
    "plan_completo": null
   },
@@ -1956,6 +2084,7 @@
    "retorno": 12.0,
    "origen": "negocios-gt · episodio 26",
    "foto": "oportunidades/negocios-gt-ep26-3.jpg",
+   "clave": "negocios-gt-ep26-3",
    "plan": "planes/negocios-gt-ep26-3.pdf",
    "plan_completo": null
   },
@@ -1970,6 +2099,7 @@
    "retorno": 5.6,
    "origen": "negocios-gt · episodio 26",
    "foto": "oportunidades/negocios-gt-ep26-4.jpg",
+   "clave": "negocios-gt-ep26-4",
    "plan": "planes/negocios-gt-ep26-4.pdf",
    "plan_completo": null
   },
@@ -1984,6 +2114,7 @@
    "retorno": 5.7,
    "origen": "negocios-gt · episodio 26",
    "foto": "oportunidades/negocios-gt-ep26-5.jpg",
+   "clave": "negocios-gt-ep26-5",
    "plan": "planes/negocios-gt-ep26-5.pdf",
    "plan_completo": null
   },
@@ -1998,6 +2129,7 @@
    "retorno": 3.8,
    "origen": "negocios-gt · episodio 27",
    "foto": "oportunidades/negocios-gt-ep27-1.jpg",
+   "clave": "negocios-gt-ep27-1",
    "plan": "planes/negocios-gt-ep27-1.pdf",
    "plan_completo": null
   },
@@ -2012,6 +2144,7 @@
    "retorno": 2.8,
    "origen": "negocios-gt · episodio 27",
    "foto": "oportunidades/negocios-gt-ep27-2.jpg",
+   "clave": "negocios-gt-ep27-2",
    "plan": "planes/negocios-gt-ep27-2.pdf",
    "plan_completo": null
   },
@@ -2026,6 +2159,7 @@
    "retorno": 6.1,
    "origen": "negocios-gt · episodio 27",
    "foto": "oportunidades/negocios-gt-ep27-3.jpg",
+   "clave": "negocios-gt-ep27-3",
    "plan": "planes/negocios-gt-ep27-3.pdf",
    "plan_completo": null
   },
@@ -2040,6 +2174,7 @@
    "retorno": 4.1,
    "origen": "negocios-gt · episodio 27",
    "foto": "oportunidades/negocios-gt-ep27-4.jpg",
+   "clave": "negocios-gt-ep27-4",
    "plan": "planes/negocios-gt-ep27-4.pdf",
    "plan_completo": null
   },
@@ -2054,6 +2189,7 @@
    "retorno": 6.0,
    "origen": "negocios-gt · episodio 27",
    "foto": "oportunidades/negocios-gt-ep27-5.jpg",
+   "clave": "negocios-gt-ep27-5",
    "plan": "planes/negocios-gt-ep27-5.pdf",
    "plan_completo": null
   },
@@ -2068,6 +2204,7 @@
    "retorno": 8.8,
    "origen": "negocios-gt · episodio 28",
    "foto": "oportunidades/negocios-gt-ep28-1.jpg",
+   "clave": "negocios-gt-ep28-1",
    "plan": "planes/negocios-gt-ep28-1.pdf",
    "plan_completo": null
   },
@@ -2082,6 +2219,7 @@
    "retorno": 9.0,
    "origen": "negocios-gt · episodio 28",
    "foto": "oportunidades/negocios-gt-ep28-2.jpg",
+   "clave": "negocios-gt-ep28-2",
    "plan": "planes/negocios-gt-ep28-2.pdf",
    "plan_completo": null
   },
@@ -2096,6 +2234,7 @@
    "retorno": 7.5,
    "origen": "negocios-gt · episodio 28",
    "foto": "oportunidades/negocios-gt-ep28-3.jpg",
+   "clave": "negocios-gt-ep28-3",
    "plan": "planes/negocios-gt-ep28-3.pdf",
    "plan_completo": null
   },
@@ -2110,6 +2249,7 @@
    "retorno": 12.0,
    "origen": "negocios-gt · episodio 28",
    "foto": "oportunidades/negocios-gt-ep28-4.jpg",
+   "clave": "negocios-gt-ep28-4",
    "plan": "planes/negocios-gt-ep28-4.pdf",
    "plan_completo": null
   },
@@ -2124,6 +2264,7 @@
    "retorno": 8.9,
    "origen": "negocios-gt · episodio 28",
    "foto": "oportunidades/negocios-gt-ep28-5.jpg",
+   "clave": "negocios-gt-ep28-5",
    "plan": "planes/negocios-gt-ep28-5.pdf",
    "plan_completo": null
   },
@@ -2138,6 +2279,7 @@
    "retorno": 12.4,
    "origen": "negocios-gt · episodio 29",
    "foto": "oportunidades/negocios-gt-ep29-1.jpg",
+   "clave": "negocios-gt-ep29-1",
    "plan": "planes/negocios-gt-ep29-1.pdf",
    "plan_completo": null
   },
@@ -2152,6 +2294,7 @@
    "retorno": 14.6,
    "origen": "negocios-gt · episodio 29",
    "foto": "oportunidades/negocios-gt-ep29-2.jpg",
+   "clave": "negocios-gt-ep29-2",
    "plan": "planes/negocios-gt-ep29-2.pdf",
    "plan_completo": null
   },
@@ -2166,6 +2309,7 @@
    "retorno": 10.5,
    "origen": "negocios-gt · episodio 29",
    "foto": "oportunidades/negocios-gt-ep29-3.jpg",
+   "clave": "negocios-gt-ep29-3",
    "plan": "planes/negocios-gt-ep29-3.pdf",
    "plan_completo": null
   },
@@ -2180,6 +2324,7 @@
    "retorno": 10.0,
    "origen": "negocios-gt · episodio 29",
    "foto": "oportunidades/negocios-gt-ep29-4.jpg",
+   "clave": "negocios-gt-ep29-4",
    "plan": "planes/negocios-gt-ep29-4.pdf",
    "plan_completo": null
   },
@@ -2194,6 +2339,7 @@
    "retorno": 15.7,
    "origen": "negocios-gt · episodio 29",
    "foto": "oportunidades/negocios-gt-ep29-5.jpg",
+   "clave": "negocios-gt-ep29-5",
    "plan": "planes/negocios-gt-ep29-5.pdf",
    "plan_completo": null
   },
@@ -2208,6 +2354,7 @@
    "retorno": 6.2,
    "origen": "negocios-gt · episodio 30",
    "foto": "oportunidades/negocios-gt-ep30-1.jpg",
+   "clave": "negocios-gt-ep30-1",
    "plan": "planes/negocios-gt-ep30-1.pdf",
    "plan_completo": null
   },
@@ -2222,6 +2369,7 @@
    "retorno": 7.0,
    "origen": "negocios-gt · episodio 30",
    "foto": "oportunidades/negocios-gt-ep30-2.jpg",
+   "clave": "negocios-gt-ep30-2",
    "plan": "planes/negocios-gt-ep30-2.pdf",
    "plan_completo": null
   },
@@ -2236,6 +2384,7 @@
    "retorno": 3.9,
    "origen": "negocios-gt · episodio 30",
    "foto": "oportunidades/negocios-gt-ep30-3.jpg",
+   "clave": "negocios-gt-ep30-3",
    "plan": "planes/negocios-gt-ep30-3.pdf",
    "plan_completo": null
   },
@@ -2250,6 +2399,7 @@
    "retorno": 8.1,
    "origen": "negocios-gt · episodio 30",
    "foto": "oportunidades/negocios-gt-ep30-4.jpg",
+   "clave": "negocios-gt-ep30-4",
    "plan": "planes/negocios-gt-ep30-4.pdf",
    "plan_completo": null
   },
@@ -2264,6 +2414,7 @@
    "retorno": 16.5,
    "origen": "negocios-gt · episodio 30",
    "foto": "oportunidades/negocios-gt-ep30-5.jpg",
+   "clave": "negocios-gt-ep30-5",
    "plan": "planes/negocios-gt-ep30-5.pdf",
    "plan_completo": null
   }
