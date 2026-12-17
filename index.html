@@ -122,6 +122,17 @@
       problema de mercado que resuelven. Cada episodio las explica en video vertical con voz y fotografías.</p>
   </section>
 
+  <section class="aviso" aria-label="Plan de negocio y página web">
+    <div>
+      <b>¿Quiere desarrollar una idea y hacer el plan de negocio completo?</b>
+      <p>Nosotros podemos ayudarle. También hacemos la página web de su negocio. Le acompañamos en
+        todo el proceso. Escríbanos al WhatsApp <span data-tel>+502 3764 8910</span>.</p>
+    </div>
+    <div class="acciones">
+      <a class="btn wa" data-wa href="https://wa.me/50237648910" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+    </div>
+  </section>
+
   <div class="filtros">
     <label for="buscar">Buscar
       <input id="buscar" type="search" placeholder="Ej. drones, café, cisternas, mascotas…" autocomplete="off" />
@@ -264,6 +275,7 @@ async function cargar() {
     $("#pie").textContent = `Cifras en ${estado.monedaNombre}, estimadas para micro y pequeña empresa en ${pais}. Ideas realistas, con fundamento real: las ordena y proyecta un sistema de inteligencia artificial. No respondemos por los resultados de ponerlas en marcha.`;
     for (const s of document.querySelectorAll(".pais")) s.textContent = pais;
     for (const a of document.querySelectorAll("a[data-wa]")) a.href = `https://wa.me/${estado.admin}`;
+    for (const t of document.querySelectorAll("[data-tel]")) t.textContent = estado.tel;
   } catch (e) {
     $("#vacio").hidden = false;
     $("#vacio").textContent = "No pude leer oportunidades.json: " + e.message;
