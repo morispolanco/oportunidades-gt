@@ -99,7 +99,7 @@
   {
    "nombre": "Energía, Agua y Sostenibilidad Práctica",
    "cuantas": 5,
-   "clave": null
+   "clave": "guatemala-energia-agua-y-sostenibilidad-practica"
   },
   {
    "nombre": "Servicios para la Diáspora Guatemalteca en EE. UU.",
@@ -181,7 +181,8 @@
    "foto": "oportunidades/negocios-gt-ep01-1.jpg",
    "clave": "negocios-gt-ep01-1",
    "plan": "planes/negocios-gt-ep01-1.pdf",
-   "plan_completo": null
+   "plan_completo": "planes-completos/negocios-gt-ep01-1.pdf",
+   "completo_gratis": true
   },
   {
    "area": "Servicios Técnicos Urbanos de Alta Demanda",
@@ -196,7 +197,8 @@
    "foto": "oportunidades/negocios-gt-ep01-2.jpg",
    "clave": "negocios-gt-ep01-2",
    "plan": "planes/negocios-gt-ep01-2.pdf",
-   "plan_completo": null
+   "plan_completo": "planes-completos/negocios-gt-ep01-2.pdf",
+   "completo_gratis": true
   },
   {
    "area": "Servicios Técnicos Urbanos de Alta Demanda",
@@ -211,7 +213,8 @@
    "foto": "oportunidades/negocios-gt-ep01-3.jpg",
    "clave": "negocios-gt-ep01-3",
    "plan": "planes/negocios-gt-ep01-3.pdf",
-   "plan_completo": null
+   "plan_completo": "planes-completos/negocios-gt-ep01-3.pdf",
+   "completo_gratis": true
   },
   {
    "area": "Servicios Técnicos Urbanos de Alta Demanda",
@@ -226,7 +229,8 @@
    "foto": "oportunidades/negocios-gt-ep01-4.jpg",
    "clave": "negocios-gt-ep01-4",
    "plan": "planes/negocios-gt-ep01-4.pdf",
-   "plan_completo": null
+   "plan_completo": "planes-completos/negocios-gt-ep01-4.pdf",
+   "completo_gratis": true
   },
   {
    "area": "Servicios Técnicos Urbanos de Alta Demanda",
@@ -241,7 +245,8 @@
    "foto": "oportunidades/negocios-gt-ep01-5.jpg",
    "clave": "negocios-gt-ep01-5",
    "plan": "planes/negocios-gt-ep01-5.pdf",
-   "plan_completo": null
+   "plan_completo": "planes-completos/negocios-gt-ep01-5.pdf",
+   "completo_gratis": true
   },
   {
    "area": "Mantenimiento Residencial Especializado",
@@ -256,7 +261,8 @@
    "foto": "oportunidades/negocios-gt-ep02-1.jpg",
    "clave": "negocios-gt-ep02-1",
    "plan": "planes/negocios-gt-ep02-1.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Mantenimiento Residencial Especializado",
@@ -271,7 +277,8 @@
    "foto": "oportunidades/negocios-gt-ep02-2.jpg",
    "clave": "negocios-gt-ep02-2",
    "plan": "planes/negocios-gt-ep02-2.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Mantenimiento Residencial Especializado",
@@ -286,7 +293,8 @@
    "foto": "oportunidades/negocios-gt-ep02-3.jpg",
    "clave": "negocios-gt-ep02-3",
    "plan": "planes/negocios-gt-ep02-3.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Mantenimiento Residencial Especializado",
@@ -301,7 +309,8 @@
    "foto": "oportunidades/negocios-gt-ep02-4.jpg",
    "clave": "negocios-gt-ep02-4",
    "plan": "planes/negocios-gt-ep02-4.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Mantenimiento Residencial Especializado",
@@ -316,7 +325,8 @@
    "foto": "oportunidades/negocios-gt-ep02-5.jpg",
    "clave": "negocios-gt-ep02-5",
    "plan": "planes/negocios-gt-ep02-5.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Agroindustria y Valor Agregado Rural",
@@ -331,7 +341,8 @@
    "foto": "oportunidades/negocios-gt-ep03-1.jpg",
    "clave": "negocios-gt-ep03-1",
    "plan": "planes/negocios-gt-ep03-1.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Agroindustria y Valor Agregado Rural",
@@ -346,7 +357,8 @@
    "foto": "oportunidades/negocios-gt-ep03-2.jpg",
    "clave": "negocios-gt-ep03-2",
    "plan": "planes/negocios-gt-ep03-2.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Agroindustria y Valor Agregado Rural",
@@ -361,7 +373,8 @@
    "foto": "oportunidades/negocios-gt-ep03-3.jpg",
    "clave": "negocios-gt-ep03-3",
    "plan": "planes/negocios-gt-ep03-3.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Agroindustria y Valor Agregado Rural",
@@ -376,7 +389,8 @@
    "foto": "oportunidades/negocios-gt-ep03-4.jpg",
    "clave": "negocios-gt-ep03-4",
    "plan": "planes/negocios-gt-ep03-4.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Agroindustria y Valor Agregado Rural",
@@ -391,7 +405,8 @@
    "foto": "oportunidades/negocios-gt-ep03-5.jpg",
    "clave": "negocios-gt-ep03-5",
    "plan": "planes/negocios-gt-ep03-5.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Economía de Mascotas en Crecimiento",
@@ -406,7 +421,8 @@
    "foto": "oportunidades/negocios-gt-ep04-1.jpg",
    "clave": "negocios-gt-ep04-1",
    "plan": "planes/negocios-gt-ep04-1.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Economía de Mascotas en Crecimiento",
@@ -421,7 +437,8 @@
    "foto": "oportunidades/negocios-gt-ep04-2.jpg",
    "clave": "negocios-gt-ep04-2",
    "plan": "planes/negocios-gt-ep04-2.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Economía de Mascotas en Crecimiento",
@@ -436,7 +453,8 @@
    "foto": "oportunidades/negocios-gt-ep04-3.jpg",
    "clave": "negocios-gt-ep04-3",
    "plan": "planes/negocios-gt-ep04-3.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Economía de Mascotas en Crecimiento",
@@ -451,7 +469,8 @@
    "foto": "oportunidades/negocios-gt-ep04-4.jpg",
    "clave": "negocios-gt-ep04-4",
    "plan": "planes/negocios-gt-ep04-4.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Economía de Mascotas en Crecimiento",
@@ -466,7 +485,8 @@
    "foto": "oportunidades/negocios-gt-ep04-5.jpg",
    "clave": "negocios-gt-ep04-5",
    "plan": "planes/negocios-gt-ep04-5.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Turismo Experiencial y Airbnb",
@@ -481,7 +501,8 @@
    "foto": "oportunidades/negocios-gt-ep05-1.jpg",
    "clave": "negocios-gt-ep05-1",
    "plan": "planes/negocios-gt-ep05-1.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Turismo Experiencial y Airbnb",
@@ -496,7 +517,8 @@
    "foto": "oportunidades/negocios-gt-ep05-2.jpg",
    "clave": "negocios-gt-ep05-2",
    "plan": "planes/negocios-gt-ep05-2.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Turismo Experiencial y Airbnb",
@@ -511,7 +533,8 @@
    "foto": "oportunidades/negocios-gt-ep05-3.jpg",
    "clave": "negocios-gt-ep05-3",
    "plan": "planes/negocios-gt-ep05-3.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Turismo Experiencial y Airbnb",
@@ -526,7 +549,8 @@
    "foto": "oportunidades/negocios-gt-ep05-4.jpg",
    "clave": "negocios-gt-ep05-4",
    "plan": "planes/negocios-gt-ep05-4.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Turismo Experiencial y Airbnb",
@@ -541,7 +565,8 @@
    "foto": "oportunidades/negocios-gt-ep05-5.jpg",
    "clave": "negocios-gt-ep05-5",
    "plan": "planes/negocios-gt-ep05-5.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Servicios B2B para Pymes Guatemaltecas",
@@ -556,7 +581,8 @@
    "foto": "oportunidades/negocios-gt-ep06-1.jpg",
    "clave": "negocios-gt-ep06-1",
    "plan": "planes/negocios-gt-ep06-1.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Servicios B2B para Pymes Guatemaltecas",
@@ -571,7 +597,8 @@
    "foto": "oportunidades/negocios-gt-ep06-2.jpg",
    "clave": "negocios-gt-ep06-2",
    "plan": "planes/negocios-gt-ep06-2.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Servicios B2B para Pymes Guatemaltecas",
@@ -586,7 +613,8 @@
    "foto": "oportunidades/negocios-gt-ep06-3.jpg",
    "clave": "negocios-gt-ep06-3",
    "plan": "planes/negocios-gt-ep06-3.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Servicios B2B para Pymes Guatemaltecas",
@@ -601,7 +629,8 @@
    "foto": "oportunidades/negocios-gt-ep06-4.jpg",
    "clave": "negocios-gt-ep06-4",
    "plan": "planes/negocios-gt-ep06-4.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Servicios B2B para Pymes Guatemaltecas",
@@ -616,7 +645,8 @@
    "foto": "oportunidades/negocios-gt-ep06-5.jpg",
    "clave": "negocios-gt-ep06-5",
    "plan": "planes/negocios-gt-ep06-5.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Economía Circular y Reciclaje Rentable",
@@ -631,7 +661,8 @@
    "foto": "oportunidades/negocios-gt-ep07-1.jpg",
    "clave": "negocios-gt-ep07-1",
    "plan": "planes/negocios-gt-ep07-1.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Economía Circular y Reciclaje Rentable",
@@ -646,7 +677,8 @@
    "foto": "oportunidades/negocios-gt-ep07-2.jpg",
    "clave": "negocios-gt-ep07-2",
    "plan": "planes/negocios-gt-ep07-2.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Economía Circular y Reciclaje Rentable",
@@ -661,7 +693,8 @@
    "foto": "oportunidades/negocios-gt-ep07-3.jpg",
    "clave": "negocios-gt-ep07-3",
    "plan": "planes/negocios-gt-ep07-3.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Economía Circular y Reciclaje Rentable",
@@ -676,7 +709,8 @@
    "foto": "oportunidades/negocios-gt-ep07-4.jpg",
    "clave": "negocios-gt-ep07-4",
    "plan": "planes/negocios-gt-ep07-4.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Economía Circular y Reciclaje Rentable",
@@ -691,7 +725,8 @@
    "foto": "oportunidades/negocios-gt-ep07-5.jpg",
    "clave": "negocios-gt-ep07-5",
    "plan": "planes/negocios-gt-ep07-5.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Cuidado del Adulto Mayor y Salud Preventiva",
@@ -706,7 +741,8 @@
    "foto": "oportunidades/negocios-gt-ep08-1.jpg",
    "clave": "negocios-gt-ep08-1",
    "plan": "planes/negocios-gt-ep08-1.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Cuidado del Adulto Mayor y Salud Preventiva",
@@ -721,7 +757,8 @@
    "foto": "oportunidades/negocios-gt-ep08-2.jpg",
    "clave": "negocios-gt-ep08-2",
    "plan": "planes/negocios-gt-ep08-2.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Cuidado del Adulto Mayor y Salud Preventiva",
@@ -736,7 +773,8 @@
    "foto": "oportunidades/negocios-gt-ep08-3.jpg",
    "clave": "negocios-gt-ep08-3",
    "plan": "planes/negocios-gt-ep08-3.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Cuidado del Adulto Mayor y Salud Preventiva",
@@ -751,7 +789,8 @@
    "foto": "oportunidades/negocios-gt-ep08-4.jpg",
    "clave": "negocios-gt-ep08-4",
    "plan": "planes/negocios-gt-ep08-4.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Cuidado del Adulto Mayor y Salud Preventiva",
@@ -766,7 +805,8 @@
    "foto": "oportunidades/negocios-gt-ep08-5.jpg",
    "clave": "negocios-gt-ep08-5",
    "plan": "planes/negocios-gt-ep08-5.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Automotriz y Movilidad Urbana",
@@ -781,7 +821,8 @@
    "foto": "oportunidades/negocios-gt-ep09-1.jpg",
    "clave": "negocios-gt-ep09-1",
    "plan": "planes/negocios-gt-ep09-1.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Automotriz y Movilidad Urbana",
@@ -796,7 +837,8 @@
    "foto": "oportunidades/negocios-gt-ep09-2.jpg",
    "clave": "negocios-gt-ep09-2",
    "plan": "planes/negocios-gt-ep09-2.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Automotriz y Movilidad Urbana",
@@ -811,7 +853,8 @@
    "foto": "oportunidades/negocios-gt-ep09-3.jpg",
    "clave": "negocios-gt-ep09-3",
    "plan": "planes/negocios-gt-ep09-3.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Automotriz y Movilidad Urbana",
@@ -826,7 +869,8 @@
    "foto": "oportunidades/negocios-gt-ep09-4.jpg",
    "clave": "negocios-gt-ep09-4",
    "plan": "planes/negocios-gt-ep09-4.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Automotriz y Movilidad Urbana",
@@ -841,7 +885,8 @@
    "foto": "oportunidades/negocios-gt-ep09-5.jpg",
    "clave": "negocios-gt-ep09-5",
    "plan": "planes/negocios-gt-ep09-5.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Gastronomía de Nicho y Alimentos Especiales",
@@ -856,7 +901,8 @@
    "foto": "oportunidades/negocios-gt-ep10-1.jpg",
    "clave": "negocios-gt-ep10-1",
    "plan": "planes/negocios-gt-ep10-1.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Gastronomía de Nicho y Alimentos Especiales",
@@ -871,7 +917,8 @@
    "foto": "oportunidades/negocios-gt-ep10-2.jpg",
    "clave": "negocios-gt-ep10-2",
    "plan": "planes/negocios-gt-ep10-2.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Gastronomía de Nicho y Alimentos Especiales",
@@ -886,7 +933,8 @@
    "foto": "oportunidades/negocios-gt-ep10-3.jpg",
    "clave": "negocios-gt-ep10-3",
    "plan": "planes/negocios-gt-ep10-3.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Gastronomía de Nicho y Alimentos Especiales",
@@ -901,7 +949,8 @@
    "foto": "oportunidades/negocios-gt-ep10-4.jpg",
    "clave": "negocios-gt-ep10-4",
    "plan": "planes/negocios-gt-ep10-4.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Gastronomía de Nicho y Alimentos Especiales",
@@ -916,7 +965,8 @@
    "foto": "oportunidades/negocios-gt-ep10-5.jpg",
    "clave": "negocios-gt-ep10-5",
    "plan": "planes/negocios-gt-ep10-5.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Construcción Ligera y Remodelación Exprés",
@@ -931,7 +981,8 @@
    "foto": "oportunidades/negocios-gt-ep11-1.jpg",
    "clave": "negocios-gt-ep11-1",
    "plan": "planes/negocios-gt-ep11-1.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Construcción Ligera y Remodelación Exprés",
@@ -946,7 +997,8 @@
    "foto": "oportunidades/negocios-gt-ep11-2.jpg",
    "clave": "negocios-gt-ep11-2",
    "plan": "planes/negocios-gt-ep11-2.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Construcción Ligera y Remodelación Exprés",
@@ -961,7 +1013,8 @@
    "foto": "oportunidades/negocios-gt-ep11-3.jpg",
    "clave": "negocios-gt-ep11-3",
    "plan": "planes/negocios-gt-ep11-3.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Construcción Ligera y Remodelación Exprés",
@@ -976,7 +1029,8 @@
    "foto": "oportunidades/negocios-gt-ep11-4.jpg",
    "clave": "negocios-gt-ep11-4",
    "plan": "planes/negocios-gt-ep11-4.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Construcción Ligera y Remodelación Exprés",
@@ -991,7 +1045,8 @@
    "foto": "oportunidades/negocios-gt-ep11-5.jpg",
    "clave": "negocios-gt-ep11-5",
    "plan": "planes/negocios-gt-ep11-5.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Educación Práctica y Capacitación",
@@ -1006,7 +1061,8 @@
    "foto": "oportunidades/negocios-gt-ep12-1.jpg",
    "clave": "negocios-gt-ep12-1",
    "plan": "planes/negocios-gt-ep12-1.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Educación Práctica y Capacitación",
@@ -1021,7 +1077,8 @@
    "foto": "oportunidades/negocios-gt-ep12-2.jpg",
    "clave": "negocios-gt-ep12-2",
    "plan": "planes/negocios-gt-ep12-2.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Educación Práctica y Capacitación",
@@ -1036,7 +1093,8 @@
    "foto": "oportunidades/negocios-gt-ep12-3.jpg",
    "clave": "negocios-gt-ep12-3",
    "plan": "planes/negocios-gt-ep12-3.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Educación Práctica y Capacitación",
@@ -1051,7 +1109,8 @@
    "foto": "oportunidades/negocios-gt-ep12-4.jpg",
    "clave": "negocios-gt-ep12-4",
    "plan": "planes/negocios-gt-ep12-4.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Educación Práctica y Capacitación",
@@ -1066,7 +1125,8 @@
    "foto": "oportunidades/negocios-gt-ep12-5.jpg",
    "clave": "negocios-gt-ep12-5",
    "plan": "planes/negocios-gt-ep12-5.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Tecnología Local y Digitalización Práctica",
@@ -1081,7 +1141,8 @@
    "foto": "oportunidades/negocios-gt-ep13-1.jpg",
    "clave": "negocios-gt-ep13-1",
    "plan": "planes/negocios-gt-ep13-1.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Tecnología Local y Digitalización Práctica",
@@ -1096,7 +1157,8 @@
    "foto": "oportunidades/negocios-gt-ep13-2.jpg",
    "clave": "negocios-gt-ep13-2",
    "plan": "planes/negocios-gt-ep13-2.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Tecnología Local y Digitalización Práctica",
@@ -1111,7 +1173,8 @@
    "foto": "oportunidades/negocios-gt-ep13-3.jpg",
    "clave": "negocios-gt-ep13-3",
    "plan": "planes/negocios-gt-ep13-3.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Tecnología Local y Digitalización Práctica",
@@ -1126,7 +1189,8 @@
    "foto": "oportunidades/negocios-gt-ep13-4.jpg",
    "clave": "negocios-gt-ep13-4",
    "plan": "planes/negocios-gt-ep13-4.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Tecnología Local y Digitalización Práctica",
@@ -1141,7 +1205,8 @@
    "foto": "oportunidades/negocios-gt-ep13-5.jpg",
    "clave": "negocios-gt-ep13-5",
    "plan": "planes/negocios-gt-ep13-5.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Eventos, Bodas y Experiencias Privadas",
@@ -1156,7 +1221,8 @@
    "foto": "oportunidades/negocios-gt-ep14-1.jpg",
    "clave": "negocios-gt-ep14-1",
    "plan": "planes/negocios-gt-ep14-1.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Eventos, Bodas y Experiencias Privadas",
@@ -1171,7 +1237,8 @@
    "foto": "oportunidades/negocios-gt-ep14-2.jpg",
    "clave": "negocios-gt-ep14-2",
    "plan": "planes/negocios-gt-ep14-2.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Eventos, Bodas y Experiencias Privadas",
@@ -1186,7 +1253,8 @@
    "foto": "oportunidades/negocios-gt-ep14-3.jpg",
    "clave": "negocios-gt-ep14-3",
    "plan": "planes/negocios-gt-ep14-3.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Eventos, Bodas y Experiencias Privadas",
@@ -1201,7 +1269,8 @@
    "foto": "oportunidades/negocios-gt-ep14-4.jpg",
    "clave": "negocios-gt-ep14-4",
    "plan": "planes/negocios-gt-ep14-4.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Eventos, Bodas y Experiencias Privadas",
@@ -1216,7 +1285,8 @@
    "foto": "oportunidades/negocios-gt-ep14-5.jpg",
    "clave": "negocios-gt-ep14-5",
    "plan": "planes/negocios-gt-ep14-5.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Logística de Última Milla y Almacenamiento",
@@ -1231,7 +1301,8 @@
    "foto": "oportunidades/negocios-gt-ep15-1.jpg",
    "clave": "negocios-gt-ep15-1",
    "plan": "planes/negocios-gt-ep15-1.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Logística de Última Milla y Almacenamiento",
@@ -1246,7 +1317,8 @@
    "foto": "oportunidades/negocios-gt-ep15-2.jpg",
    "clave": "negocios-gt-ep15-2",
    "plan": "planes/negocios-gt-ep15-2.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Logística de Última Milla y Almacenamiento",
@@ -1261,7 +1333,8 @@
    "foto": "oportunidades/negocios-gt-ep15-3.jpg",
    "clave": "negocios-gt-ep15-3",
    "plan": "planes/negocios-gt-ep15-3.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Logística de Última Milla y Almacenamiento",
@@ -1276,7 +1349,8 @@
    "foto": "oportunidades/negocios-gt-ep15-4.jpg",
    "clave": "negocios-gt-ep15-4",
    "plan": "planes/negocios-gt-ep15-4.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Logística de Última Milla y Almacenamiento",
@@ -1291,7 +1365,8 @@
    "foto": "oportunidades/negocios-gt-ep15-5.jpg",
    "clave": "negocios-gt-ep15-5",
    "plan": "planes/negocios-gt-ep15-5.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Moda Circular, Textil y Calzado",
@@ -1306,7 +1381,8 @@
    "foto": "oportunidades/negocios-gt-ep16-1.jpg",
    "clave": "negocios-gt-ep16-1",
    "plan": "planes/negocios-gt-ep16-1.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Moda Circular, Textil y Calzado",
@@ -1321,7 +1397,8 @@
    "foto": "oportunidades/negocios-gt-ep16-2.jpg",
    "clave": "negocios-gt-ep16-2",
    "plan": "planes/negocios-gt-ep16-2.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Moda Circular, Textil y Calzado",
@@ -1336,7 +1413,8 @@
    "foto": "oportunidades/negocios-gt-ep16-3.jpg",
    "clave": "negocios-gt-ep16-3",
    "plan": "planes/negocios-gt-ep16-3.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Moda Circular, Textil y Calzado",
@@ -1351,7 +1429,8 @@
    "foto": "oportunidades/negocios-gt-ep16-4.jpg",
    "clave": "negocios-gt-ep16-4",
    "plan": "planes/negocios-gt-ep16-4.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Moda Circular, Textil y Calzado",
@@ -1366,11 +1445,12 @@
    "foto": "oportunidades/negocios-gt-ep16-5.jpg",
    "clave": "negocios-gt-ep16-5",
    "plan": "planes/negocios-gt-ep16-5.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Energía, Agua y Sostenibilidad Práctica",
-   "area_clave": null,
+   "area_clave": "guatemala-energia-agua-y-sostenibilidad-practica",
    "numero": 1,
    "titulo": "Instalación de sistemas de captación de lluvia",
    "brecha": "En época lluviosa sobra agua y en verano falta; filtros de primera lluvia + tanque ahorran pipas caras.",
@@ -1381,11 +1461,12 @@
    "foto": "oportunidades/negocios-gt-ep17-1.jpg",
    "clave": "negocios-gt-ep17-1",
    "plan": "planes/negocios-gt-ep17-1.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Energía, Agua y Sostenibilidad Práctica",
-   "area_clave": null,
+   "area_clave": "guatemala-energia-agua-y-sostenibilidad-practica",
    "numero": 2,
    "titulo": "Calentadores solares térmicos para casas y hoteles",
    "brecha": "Se pagan solos en 14 meses frente al gas propano o electricidad en climas templados y fríos.",
@@ -1396,11 +1477,12 @@
    "foto": "oportunidades/negocios-gt-ep17-2.jpg",
    "clave": "negocios-gt-ep17-2",
    "plan": "planes/negocios-gt-ep17-2.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Energía, Agua y Sostenibilidad Práctica",
-   "area_clave": null,
+   "area_clave": "guatemala-energia-agua-y-sostenibilidad-practica",
    "numero": 3,
    "titulo": "Mantenimiento de fosas sépticas con biodigestores",
    "brecha": "Miles de viviendas fuera de alcantarillado sufren malos olores y requieren bacterias y servicio programado.",
@@ -1411,11 +1493,12 @@
    "foto": "oportunidades/negocios-gt-ep17-3.jpg",
    "clave": "negocios-gt-ep17-3",
    "plan": "planes/negocios-gt-ep17-3.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Energía, Agua y Sostenibilidad Práctica",
-   "area_clave": null,
+   "area_clave": "guatemala-energia-agua-y-sostenibilidad-practica",
    "numero": 4,
    "titulo": "Recarga y mantenimiento de extintores móvil",
    "brecha": "Obligatorio para comercios y condominios cada año; unidad móvil ahorra traslados y ofrece préstamo.",
@@ -1426,11 +1509,12 @@
    "foto": "oportunidades/negocios-gt-ep17-4.jpg",
    "clave": "negocios-gt-ep17-4",
    "plan": "planes/negocios-gt-ep17-4.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Energía, Agua y Sostenibilidad Práctica",
-   "area_clave": null,
+   "area_clave": "guatemala-energia-agua-y-sostenibilidad-practica",
    "numero": 5,
    "titulo": "Jardines comestibles y huertos urbanos llave en mano",
    "brecha": "Familias y colegios pagan instalación de camas elevadas con riego por goteo y mantenimiento mensual.",
@@ -1441,7 +1525,8 @@
    "foto": "oportunidades/negocios-gt-ep17-5.jpg",
    "clave": "negocios-gt-ep17-5",
    "plan": "planes/negocios-gt-ep17-5.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Servicios para la Diáspora Guatemalteca en EE. UU.",
@@ -1456,7 +1541,8 @@
    "foto": "oportunidades/negocios-gt-ep18-1.jpg",
    "clave": "negocios-gt-ep18-1",
    "plan": "planes/negocios-gt-ep18-1.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Servicios para la Diáspora Guatemalteca en EE. UU.",
@@ -1471,7 +1557,8 @@
    "foto": "oportunidades/negocios-gt-ep18-2.jpg",
    "clave": "negocios-gt-ep18-2",
    "plan": "planes/negocios-gt-ep18-2.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Servicios para la Diáspora Guatemalteca en EE. UU.",
@@ -1486,7 +1573,8 @@
    "foto": "oportunidades/negocios-gt-ep18-3.jpg",
    "clave": "negocios-gt-ep18-3",
    "plan": "planes/negocios-gt-ep18-3.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Servicios para la Diáspora Guatemalteca en EE. UU.",
@@ -1501,7 +1589,8 @@
    "foto": "oportunidades/negocios-gt-ep18-4.jpg",
    "clave": "negocios-gt-ep18-4",
    "plan": "planes/negocios-gt-ep18-4.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Servicios para la Diáspora Guatemalteca en EE. UU.",
@@ -1516,7 +1605,8 @@
    "foto": "oportunidades/negocios-gt-ep18-5.jpg",
    "clave": "negocios-gt-ep18-5",
    "plan": "planes/negocios-gt-ep18-5.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Deporte, Bienestar y Tiempo Libre",
@@ -1531,7 +1621,8 @@
    "foto": "oportunidades/negocios-gt-ep19-1.jpg",
    "clave": "negocios-gt-ep19-1",
    "plan": "planes/negocios-gt-ep19-1.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Deporte, Bienestar y Tiempo Libre",
@@ -1546,7 +1637,8 @@
    "foto": "oportunidades/negocios-gt-ep19-2.jpg",
    "clave": "negocios-gt-ep19-2",
    "plan": "planes/negocios-gt-ep19-2.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Deporte, Bienestar y Tiempo Libre",
@@ -1561,7 +1653,8 @@
    "foto": "oportunidades/negocios-gt-ep19-3.jpg",
    "clave": "negocios-gt-ep19-3",
    "plan": "planes/negocios-gt-ep19-3.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Deporte, Bienestar y Tiempo Libre",
@@ -1576,7 +1669,8 @@
    "foto": "oportunidades/negocios-gt-ep19-4.jpg",
    "clave": "negocios-gt-ep19-4",
    "plan": "planes/negocios-gt-ep19-4.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Deporte, Bienestar y Tiempo Libre",
@@ -1591,7 +1685,8 @@
    "foto": "oportunidades/negocios-gt-ep19-5.jpg",
    "clave": "negocios-gt-ep19-5",
    "plan": "planes/negocios-gt-ep19-5.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Infancia, Familia y Padres Ocupados",
@@ -1606,7 +1701,8 @@
    "foto": "oportunidades/negocios-gt-ep20-1.jpg",
    "clave": "negocios-gt-ep20-1",
    "plan": "planes/negocios-gt-ep20-1.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Infancia, Familia y Padres Ocupados",
@@ -1621,7 +1717,8 @@
    "foto": "oportunidades/negocios-gt-ep20-2.jpg",
    "clave": "negocios-gt-ep20-2",
    "plan": "planes/negocios-gt-ep20-2.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Infancia, Familia y Padres Ocupados",
@@ -1636,7 +1733,8 @@
    "foto": "oportunidades/negocios-gt-ep20-3.jpg",
    "clave": "negocios-gt-ep20-3",
    "plan": "planes/negocios-gt-ep20-3.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Infancia, Familia y Padres Ocupados",
@@ -1651,7 +1749,8 @@
    "foto": "oportunidades/negocios-gt-ep20-4.jpg",
    "clave": "negocios-gt-ep20-4",
    "plan": "planes/negocios-gt-ep20-4.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Infancia, Familia y Padres Ocupados",
@@ -1666,7 +1765,8 @@
    "foto": "oportunidades/negocios-gt-ep20-5.jpg",
    "clave": "negocios-gt-ep20-5",
    "plan": "planes/negocios-gt-ep20-5.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Comercio Exterior y Exportación Artesanal",
@@ -1681,7 +1781,8 @@
    "foto": "oportunidades/negocios-gt-ep21-1.jpg",
    "clave": "negocios-gt-ep21-1",
    "plan": "planes/negocios-gt-ep21-1.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Comercio Exterior y Exportación Artesanal",
@@ -1696,7 +1797,8 @@
    "foto": "oportunidades/negocios-gt-ep21-2.jpg",
    "clave": "negocios-gt-ep21-2",
    "plan": "planes/negocios-gt-ep21-2.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Comercio Exterior y Exportación Artesanal",
@@ -1711,7 +1813,8 @@
    "foto": "oportunidades/negocios-gt-ep21-3.jpg",
    "clave": "negocios-gt-ep21-3",
    "plan": "planes/negocios-gt-ep21-3.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Comercio Exterior y Exportación Artesanal",
@@ -1726,7 +1829,8 @@
    "foto": "oportunidades/negocios-gt-ep21-4.jpg",
    "clave": "negocios-gt-ep21-4",
    "plan": "planes/negocios-gt-ep21-4.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Comercio Exterior y Exportación Artesanal",
@@ -1741,7 +1845,8 @@
    "foto": "oportunidades/negocios-gt-ep21-5.jpg",
    "clave": "negocios-gt-ep21-5",
    "plan": "planes/negocios-gt-ep21-5.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Mantenimiento Industrial y Comercial",
@@ -1756,7 +1861,8 @@
    "foto": "oportunidades/negocios-gt-ep22-1.jpg",
    "clave": "negocios-gt-ep22-1",
    "plan": "planes/negocios-gt-ep22-1.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Mantenimiento Industrial y Comercial",
@@ -1771,7 +1877,8 @@
    "foto": "oportunidades/negocios-gt-ep22-2.jpg",
    "clave": "negocios-gt-ep22-2",
    "plan": "planes/negocios-gt-ep22-2.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Mantenimiento Industrial y Comercial",
@@ -1786,7 +1893,8 @@
    "foto": "oportunidades/negocios-gt-ep22-3.jpg",
    "clave": "negocios-gt-ep22-3",
    "plan": "planes/negocios-gt-ep22-3.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Mantenimiento Industrial y Comercial",
@@ -1801,7 +1909,8 @@
    "foto": "oportunidades/negocios-gt-ep22-4.jpg",
    "clave": "negocios-gt-ep22-4",
    "plan": "planes/negocios-gt-ep22-4.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Mantenimiento Industrial y Comercial",
@@ -1816,7 +1925,8 @@
    "foto": "oportunidades/negocios-gt-ep22-5.jpg",
    "clave": "negocios-gt-ep22-5",
    "plan": "planes/negocios-gt-ep22-5.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Inmobiliaria y Propiedades",
@@ -1831,7 +1941,8 @@
    "foto": "oportunidades/negocios-gt-ep23-1.jpg",
    "clave": "negocios-gt-ep23-1",
    "plan": "planes/negocios-gt-ep23-1.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Inmobiliaria y Propiedades",
@@ -1846,7 +1957,8 @@
    "foto": "oportunidades/negocios-gt-ep23-2.jpg",
    "clave": "negocios-gt-ep23-2",
    "plan": "planes/negocios-gt-ep23-2.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Inmobiliaria y Propiedades",
@@ -1861,7 +1973,8 @@
    "foto": "oportunidades/negocios-gt-ep23-3.jpg",
    "clave": "negocios-gt-ep23-3",
    "plan": "planes/negocios-gt-ep23-3.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Inmobiliaria y Propiedades",
@@ -1876,7 +1989,8 @@
    "foto": "oportunidades/negocios-gt-ep23-4.jpg",
    "clave": "negocios-gt-ep23-4",
    "plan": "planes/negocios-gt-ep23-4.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Inmobiliaria y Propiedades",
@@ -1891,7 +2005,8 @@
    "foto": "oportunidades/negocios-gt-ep23-5.jpg",
    "clave": "negocios-gt-ep23-5",
    "plan": "planes/negocios-gt-ep23-5.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Belleza, Estética y Cuidado Personal Moderno",
@@ -1906,7 +2021,8 @@
    "foto": "oportunidades/negocios-gt-ep24-1.jpg",
    "clave": "negocios-gt-ep24-1",
    "plan": "planes/negocios-gt-ep24-1.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Belleza, Estética y Cuidado Personal Moderno",
@@ -1921,7 +2037,8 @@
    "foto": "oportunidades/negocios-gt-ep24-2.jpg",
    "clave": "negocios-gt-ep24-2",
    "plan": "planes/negocios-gt-ep24-2.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Belleza, Estética y Cuidado Personal Moderno",
@@ -1936,7 +2053,8 @@
    "foto": "oportunidades/negocios-gt-ep24-3.jpg",
    "clave": "negocios-gt-ep24-3",
    "plan": "planes/negocios-gt-ep24-3.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Belleza, Estética y Cuidado Personal Moderno",
@@ -1951,7 +2069,8 @@
    "foto": "oportunidades/negocios-gt-ep24-4.jpg",
    "clave": "negocios-gt-ep24-4",
    "plan": "planes/negocios-gt-ep24-4.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Belleza, Estética y Cuidado Personal Moderno",
@@ -1966,7 +2085,8 @@
    "foto": "oportunidades/negocios-gt-ep24-5.jpg",
    "clave": "negocios-gt-ep24-5",
    "plan": "planes/negocios-gt-ep24-5.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Oficios Técnicos Modernizados",
@@ -1981,7 +2101,8 @@
    "foto": "oportunidades/negocios-gt-ep25-1.jpg",
    "clave": "negocios-gt-ep25-1",
    "plan": "planes/negocios-gt-ep25-1.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Oficios Técnicos Modernizados",
@@ -1996,7 +2117,8 @@
    "foto": "oportunidades/negocios-gt-ep25-2.jpg",
    "clave": "negocios-gt-ep25-2",
    "plan": "planes/negocios-gt-ep25-2.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Oficios Técnicos Modernizados",
@@ -2011,7 +2133,8 @@
    "foto": "oportunidades/negocios-gt-ep25-3.jpg",
    "clave": "negocios-gt-ep25-3",
    "plan": "planes/negocios-gt-ep25-3.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Oficios Técnicos Modernizados",
@@ -2026,7 +2149,8 @@
    "foto": "oportunidades/negocios-gt-ep25-4.jpg",
    "clave": "negocios-gt-ep25-4",
    "plan": "planes/negocios-gt-ep25-4.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Oficios Técnicos Modernizados",
@@ -2041,7 +2165,8 @@
    "foto": "oportunidades/negocios-gt-ep25-5.jpg",
    "clave": "negocios-gt-ep25-5",
    "plan": "planes/negocios-gt-ep25-5.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Economía Creativa y Contenido Local",
@@ -2056,7 +2181,8 @@
    "foto": "oportunidades/negocios-gt-ep26-1.jpg",
    "clave": "negocios-gt-ep26-1",
    "plan": "planes/negocios-gt-ep26-1.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Economía Creativa y Contenido Local",
@@ -2071,7 +2197,8 @@
    "foto": "oportunidades/negocios-gt-ep26-2.jpg",
    "clave": "negocios-gt-ep26-2",
    "plan": "planes/negocios-gt-ep26-2.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Economía Creativa y Contenido Local",
@@ -2086,7 +2213,8 @@
    "foto": "oportunidades/negocios-gt-ep26-3.jpg",
    "clave": "negocios-gt-ep26-3",
    "plan": "planes/negocios-gt-ep26-3.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Economía Creativa y Contenido Local",
@@ -2101,7 +2229,8 @@
    "foto": "oportunidades/negocios-gt-ep26-4.jpg",
    "clave": "negocios-gt-ep26-4",
    "plan": "planes/negocios-gt-ep26-4.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Economía Creativa y Contenido Local",
@@ -2116,7 +2245,8 @@
    "foto": "oportunidades/negocios-gt-ep26-5.jpg",
    "clave": "negocios-gt-ep26-5",
    "plan": "planes/negocios-gt-ep26-5.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Oportunidades en Departamentos y Ciudades Intermedias",
@@ -2131,7 +2261,8 @@
    "foto": "oportunidades/negocios-gt-ep27-1.jpg",
    "clave": "negocios-gt-ep27-1",
    "plan": "planes/negocios-gt-ep27-1.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Oportunidades en Departamentos y Ciudades Intermedias",
@@ -2146,7 +2277,8 @@
    "foto": "oportunidades/negocios-gt-ep27-2.jpg",
    "clave": "negocios-gt-ep27-2",
    "plan": "planes/negocios-gt-ep27-2.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Oportunidades en Departamentos y Ciudades Intermedias",
@@ -2161,7 +2293,8 @@
    "foto": "oportunidades/negocios-gt-ep27-3.jpg",
    "clave": "negocios-gt-ep27-3",
    "plan": "planes/negocios-gt-ep27-3.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Oportunidades en Departamentos y Ciudades Intermedias",
@@ -2176,7 +2309,8 @@
    "foto": "oportunidades/negocios-gt-ep27-4.jpg",
    "clave": "negocios-gt-ep27-4",
    "plan": "planes/negocios-gt-ep27-4.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Oportunidades en Departamentos y Ciudades Intermedias",
@@ -2191,7 +2325,8 @@
    "foto": "oportunidades/negocios-gt-ep27-5.jpg",
    "clave": "negocios-gt-ep27-5",
    "plan": "planes/negocios-gt-ep27-5.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Seguridad, Prevención y Protección",
@@ -2206,7 +2341,8 @@
    "foto": "oportunidades/negocios-gt-ep28-1.jpg",
    "clave": "negocios-gt-ep28-1",
    "plan": "planes/negocios-gt-ep28-1.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Seguridad, Prevención y Protección",
@@ -2221,7 +2357,8 @@
    "foto": "oportunidades/negocios-gt-ep28-2.jpg",
    "clave": "negocios-gt-ep28-2",
    "plan": "planes/negocios-gt-ep28-2.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Seguridad, Prevención y Protección",
@@ -2236,7 +2373,8 @@
    "foto": "oportunidades/negocios-gt-ep28-3.jpg",
    "clave": "negocios-gt-ep28-3",
    "plan": "planes/negocios-gt-ep28-3.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Seguridad, Prevención y Protección",
@@ -2251,7 +2389,8 @@
    "foto": "oportunidades/negocios-gt-ep28-4.jpg",
    "clave": "negocios-gt-ep28-4",
    "plan": "planes/negocios-gt-ep28-4.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Seguridad, Prevención y Protección",
@@ -2266,7 +2405,8 @@
    "foto": "oportunidades/negocios-gt-ep28-5.jpg",
    "clave": "negocios-gt-ep28-5",
    "plan": "planes/negocios-gt-ep28-5.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Negocios de Bajo Capital (Menos de Q15,000)",
@@ -2281,7 +2421,8 @@
    "foto": "oportunidades/negocios-gt-ep29-1.jpg",
    "clave": "negocios-gt-ep29-1",
    "plan": "planes/negocios-gt-ep29-1.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Negocios de Bajo Capital (Menos de Q15,000)",
@@ -2296,7 +2437,8 @@
    "foto": "oportunidades/negocios-gt-ep29-2.jpg",
    "clave": "negocios-gt-ep29-2",
    "plan": "planes/negocios-gt-ep29-2.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Negocios de Bajo Capital (Menos de Q15,000)",
@@ -2311,7 +2453,8 @@
    "foto": "oportunidades/negocios-gt-ep29-3.jpg",
    "clave": "negocios-gt-ep29-3",
    "plan": "planes/negocios-gt-ep29-3.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Negocios de Bajo Capital (Menos de Q15,000)",
@@ -2326,7 +2469,8 @@
    "foto": "oportunidades/negocios-gt-ep29-4.jpg",
    "clave": "negocios-gt-ep29-4",
    "plan": "planes/negocios-gt-ep29-4.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Negocios de Bajo Capital (Menos de Q15,000)",
@@ -2341,7 +2485,8 @@
    "foto": "oportunidades/negocios-gt-ep29-5.jpg",
    "clave": "negocios-gt-ep29-5",
    "plan": "planes/negocios-gt-ep29-5.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Tendencias del Futuro Próximo en Guatemala",
@@ -2356,7 +2501,8 @@
    "foto": "oportunidades/negocios-gt-ep30-1.jpg",
    "clave": "negocios-gt-ep30-1",
    "plan": "planes/negocios-gt-ep30-1.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Tendencias del Futuro Próximo en Guatemala",
@@ -2371,7 +2517,8 @@
    "foto": "oportunidades/negocios-gt-ep30-2.jpg",
    "clave": "negocios-gt-ep30-2",
    "plan": "planes/negocios-gt-ep30-2.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Tendencias del Futuro Próximo en Guatemala",
@@ -2386,7 +2533,8 @@
    "foto": "oportunidades/negocios-gt-ep30-3.jpg",
    "clave": "negocios-gt-ep30-3",
    "plan": "planes/negocios-gt-ep30-3.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Tendencias del Futuro Próximo en Guatemala",
@@ -2401,7 +2549,8 @@
    "foto": "oportunidades/negocios-gt-ep30-4.jpg",
    "clave": "negocios-gt-ep30-4",
    "plan": "planes/negocios-gt-ep30-4.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   },
   {
    "area": "Tendencias del Futuro Próximo en Guatemala",
@@ -2416,7 +2565,8 @@
    "foto": "oportunidades/negocios-gt-ep30-5.jpg",
    "clave": "negocios-gt-ep30-5",
    "plan": "planes/negocios-gt-ep30-5.pdf",
-   "plan_completo": null
+   "plan_completo": null,
+   "completo_gratis": false
   }
  ]
 }

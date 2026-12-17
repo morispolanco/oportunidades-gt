@@ -7,6 +7,8 @@ inversión inicial, ganancia estimada del año 1, retorno y el problema de merca
 - Cada ficha tiene su fotografía; el buscador y el filtro por área funcionan sin backend.
 - Las fichas con plan propio lo descargan desde `planes/` («Generar plan de negocios»); el resto lo
   pide al administrador.
+- El **plan de negocios completo** de las cinco primeras fichas es gratis: `planes-completos/`. Las
+  demás se compran en la ficha y se entregan al confirmarse el pago (`api/entrega`).
 - Las ideas y los planes de negocio son **realistas y con fundamento real**: se basan en datos del
   mercado y los proyecta un sistema de inteligencia artificial. No respondemos por los resultados de
   ponerlos en marcha: el éxito depende de la ejecución y de quien emprende.

@@ -202,7 +202,9 @@ function tarjeta(o, indice) {
         ${o.plan
           ? `<a class="mini plan" href="${o.plan}" download>Plan de negocios básico</a>`
           : `<a class="mini wa" href="${waPlan(o.titulo)}" target="_blank" rel="noopener">Pedir plan de negocios</a>`}
-        ${estado.stripeLink
+        ${o.completo_gratis && o.plan_completo
+          ? `<a class="mini completo" href="${o.plan_completo}" download>Plan completo gratis</a>`
+          : estado.stripeLink
           ? `<a class="mini compra" href="${estado.stripeLink}?client_reference_id=${encodeURIComponent(o.clave || "")}" target="_blank" rel="noopener">Comprar plan completo · ${precio(estado.precios.plan_completo)}</a>`
           : (estado.precios.plan_completo
             ? `<a class="mini compra" href="${waComprar(o.titulo)}" target="_blank" rel="noopener">Plan completo · ${precio(estado.precios.plan_completo)}</a>`
