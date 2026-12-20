@@ -19,13 +19,17 @@
 // Si algún día otro producto cobra con el `client_reference_id` de una ficha (una landing, un
 // paquete), habrá que filtrar además por `payment_link`: hoy el único enlace con clave de ficha es
 // el del plan completo, y por eso basta la clave.
+//
+// Ojo con `expand[]`: en un listado Stripe no expande el campo directo de cada elemento, exige la
+// ruta con `data.` delante. `expand[]=payment_intent` devuelve 400 («This property cannot be
+// expanded»); el correcto es `expand[]=data.payment_intent`.
 
 const CLAVE = /^negocios-gt-ep\d{2}-[1-5]$/;
 const LIMITE = 100;
 const PAGINAS = 5;      // 500 sesiones completas: de sobra para este catálogo
 
 async function listar(secreto, despues) {
-  const qs = new URLSearchParams({ limit: String(LIMITE), status: 'complete', 'expand[]': 'payment_intent' });
+  const qs = new URLSearchParams({ limit: String(LIMITE), status: 'complete', 'expand[]': 'data.payment_intent' });
   if (despues) qs.set('starting_after', despues);
   const r = await fetch(`https://api.stripe.com/v1/checkout/sessions?${qs}`, {
     headers: { Authorization: `Bearer ${secreto}` }
