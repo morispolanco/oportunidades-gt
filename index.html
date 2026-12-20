@@ -87,6 +87,9 @@
   .mini.completo:hover{background:rgba(59,130,246,.24)}
   .mini.compra{border-color:#f59e0b;color:#fde68a;background:rgba(245,158,11,.14);font-weight:700}
   .mini.compra:hover{background:rgba(245,158,11,.26)}
+  .mini.bloqueado{border-style:dashed;border-color:#475569;color:var(--dim);background:transparent;cursor:default}
+  .op.vendida .foto img{filter:grayscale(.6) brightness(.75)}
+  .op .foto span.vendido{left:10px;top:auto;bottom:10px;background:rgba(46,10,16,.82);color:#fda4af;border-color:rgba(244,63,94,.5)}
   .vacio{background:var(--panel);border:1px dashed #334155;border-radius:14px;padding:18px;color:var(--muted);font-size:13px}
 
   /* Cierre */
@@ -160,6 +163,8 @@
       <li>Pagado, la descarga del plan completo en PDF empieza sola en la página de gracias. Si
         quieres además la <b>landing page</b> del negocio lista para publicar, pídela por WhatsApp.</li>
     </ol>
+    <p><b>Cada plan completo se vende una sola vez:</b> cuando una ficha aparece como vendida, ese
+      plan ya no está disponible para nadie más.</p>
     <a class="btn wa" data-wa href="https://wa.me/50237648910" target="_blank" rel="noopener">Escribir por WhatsApp</a>
   </section>
 
@@ -186,6 +191,7 @@ const estado = { oportunidades: [], areas: [], admin: "50237648910", moneda: "Q"
                  monedaNombre: "quetzales", marcaWhatsapp: "Oportunidades de Negocio Guatemala",
                  tel: "+502 3764 8910", planCompleto: "", precios: {}, stripeLink: "" };
 const $ = (s) => document.querySelector(s);
+const vendidos = new Set();   // claves cuyo plan completo ya se vendió: no se ofrecen otra vez
 let q = new Intl.NumberFormat("es-GT");
 
 const waPlan = (titulo) => `https://wa.me/${estado.admin}?text=` + encodeURIComponent(
@@ -196,14 +202,16 @@ const waComprar = (titulo) => `https://wa.me/${estado.admin}?text=` + encodeURIC
 
 function tarjeta(o, indice) {
   const art = document.createElement("article");
-  art.className = "op";
+  // vendida: alguien ya compró su plan completo y no se vuelve a ofrecer (lo dice la entrega)
+  const vendido = !!o.vendido || vendidos.has(o.clave);
+  art.className = vendido ? "op vendida" : "op";
   // las primeras se cargan de inmediato; el resto, al acercarse (lazy)
   const carga = indice < 8 ? "eager" : "lazy";
   const foto = o.foto
     ? `<img src="${o.foto}" alt="${o.titulo}" loading="${carga}">`
     : `<span>${o.area}</span>`;
   art.innerHTML = `
-    <div class="foto">${o.foto ? `<span>${o.area}</span>${foto}` : foto}</div>
+    <div class="foto">${o.foto ? `<span>${o.area}</span>${foto}` : foto}${vendido ? `<span class="vendido">Vendido</span>` : ""}</div>
     <div class="cuerpo">
       <h3>${o.titulo}</h3>
       <p class="problema">${o.brecha || ""}</p>
@@ -218,6 +226,8 @@ function tarjeta(o, indice) {
           : `<a class="mini wa" href="${waPlan(o.titulo)}" target="_blank" rel="noopener">Pedir plan de negocios</a>`}
         ${o.completo_gratis && o.plan_completo
           ? `<a class="mini completo" href="${o.plan_completo}" download>Plan completo gratis</a>`
+          : vendido
+          ? `<span class="mini bloqueado" title="Este plan completo ya se vendió; no vuelve a estar disponible">Plan completo vendido</span>`
           : estado.stripeLink
           ? `<a class="mini compra" href="${estado.stripeLink}?client_reference_id=${encodeURIComponent(o.clave || "")}" target="_blank" rel="noopener">Comprar plan completo · ${precio(estado.precios.plan_completo)}</a>`
           : (estado.precios.plan_completo
@@ -284,6 +294,16 @@ async function cargar() {
     $("#vacio").textContent = "No pude leer oportunidades.json: " + e.message;
     return;
   }
+  // Qué fichas ya se vendieron: lo dice la función que consulta los pagos (api/vendidos). Si no
+  // contesta —o el país no vende planes por Stripe— la página se pinta igual; el bloqueo lo aplica
+  // la entrega, que es la que no puede fallar.
+  try {
+    const rv = await fetch("api/vendidos", { cache: "no-store" });
+    if (rv.ok) {
+      const dv = await rv.json();
+      for (const c of dv.vendidos || []) vendidos.add(c);
+    }
+  } catch (e) { /* sin la lista de ventas la página sigue sirviendo */ }
   const sel = $("#area");
   sel.innerHTML = `<option value="">Todas las áreas</option>`;
   for (const a of estado.areas) {

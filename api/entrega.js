@@ -5,7 +5,10 @@
 // 1. Pide la sesión a Stripe con la clave secreta (variable STRIPE_SECRET_KEY en Vercel).
 // 2. Exige que esté pagada.
 // 3. La clave de la ficha viene en client_reference_id (la pone el botón de cada tarjeta).
-// 4. Devuelve el PDF generado por StratPlan Studio desde api/_planes/ (carpeta privada:
+// 4. Exige que esa compra sea la dueña de la ficha: un plan completo se vende una sola vez, y la
+//    dueña es la compra pagada más antigua (ver `_ventas.js`). Al segundo comprador se le niega y
+//    se le dice que escriba al administrador: el cobro ya ocurrió y sólo se puede devolver.
+// 5. Devuelve el PDF generado por StratPlan Studio desde api/_planes/ (carpeta privada:
 //    los archivos que empiezan con guion bajo no se publican).
 //
 // El id de la sesión es el único requisito: es largo, aleatorio y no se puede adivinar. No se
@@ -13,6 +16,8 @@
 
 const fs = require('fs');
 const path = require('path');
+
+const { ventas } = require('./_ventas.js');
 
 const CLAVE = /^negocios-gt-ep\d{2}-[1-5]$/;
 
@@ -61,6 +66,20 @@ module.exports = async function handler(req, res) {
   const clave = (sesion.client_reference_id || '').trim();
   if (!CLAVE.test(clave)) {
     return texto(res, 422, 'La compra no trae una ficha válida.');
+  }
+
+  // Un plan completo se vende una sola vez: si otra compra pagada ya se llevó esta ficha, esta no
+  // se entrega. Si Stripe no contesta la lista, se entrega (el comprador ya pagó; negarle el
+  // archivo por un fallo ajeno es peor que el riesgo de entregarlo dos veces) y queda el aviso.
+  let dueno = null;
+  try {
+    dueno = (await ventas(secreto)).get(clave) || null;
+  } catch (e) {
+    console.error('no pude comprobar si la ficha ya estaba vendida', e);
+  }
+  if (dueno && dueno.sessionId !== sessionId) {
+    return texto(res, 409, 'Ese plan de negocios ya se vendió a otra persona y no puede entregarse ' +
+      'dos veces. Escríbele al administrador para que te devuelva el pago.');
   }
 
   const archivo = path.join(__dirname, '_planes', `${clave}.pdf`);
