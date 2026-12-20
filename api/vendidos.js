@@ -22,8 +22,7 @@ module.exports = async function handler(req, res) {
   }
 
   try {
-    responder(200, { vendidos: [...(await ventas(secreto)).keys()].sort(),
-                     modo: /_live_/.test(secreto) ? 'live' : 'test' });
+    responder(200, { vendidos: [...(await ventas(secreto)).keys()].sort() });
   } catch (e) {
     // el motivo queda en el log de la función; al público no se le cuenta nada de Stripe
     console.error('no pude leer las ventas de Stripe', e);
