@@ -30,7 +30,10 @@ async function listar(secreto, despues) {
   const r = await fetch(`https://api.stripe.com/v1/checkout/sessions?${qs}`, {
     headers: { Authorization: `Bearer ${secreto}` }
   });
-  if (!r.ok) throw new Error(`Stripe respondió ${r.status}`);
+  if (!r.ok) {
+    const detalle = String(await r.text()).slice(0, 200).replace(/(sk|rk)_(test|live)_\w+/g, '***');
+    throw new Error(`Stripe respondió ${r.status}: ${detalle}`);
+  }
   return r.json();
 }
 

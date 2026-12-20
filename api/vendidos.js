@@ -25,6 +25,6 @@ module.exports = async function handler(req, res) {
     responder(200, { vendidos: [...(await ventas(secreto)).keys()].sort() });
   } catch (e) {
     console.error('no pude leer las ventas de Stripe', e);
-    responder(502, { error: 'no pude leer las ventas' });
+    responder(502, { error: 'no pude leer las ventas', diagnostico: String(e && e.message || e).slice(0, 300) });
   }
 };
